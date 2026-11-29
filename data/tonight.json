@@ -1,7 +1,7 @@
 {
- "status": "draft",
- "statusNote": "Kevin placed two slips at 8:37 PM: 'With +9.5' (10 legs, +561 boosted to +841) and 'Props only' (the same 9 props without the spread, +370 boosted to +740). No LeBron or Embiid legs on either.",
- "updated": "2026-11-28T20:55:00-05:00",
+ "status": "graded",
+ "statusNote": "Final: Rockets won 131-93 (LeBron, Embiid and Brown sat). 'With +9.5' went 6 of 10 (missed Maxey 30+ pts + reb + ast, VJ 1+ steal, Simons 15+ pts + reb + ast, +9.5). 'Props only' went 6 of 9 (same three props).",
+ "updated": "2026-11-29T09:00:00-05:00",
  "game": {
   "date": "2026-11-28",
   "tip": "8:30 PM ET",
@@ -70,7 +70,9 @@
      "price": -340,
      "priceNote": "FanDuel, 8:37 PM",
      "tag": "Core",
-     "note": "30+ in 13 of 19 games."
+     "note": "30+ in 13 of 19 games.",
+     "actual": 26,
+     "hit": false
     },
     {
      "player": "VJ Edgecombe",
@@ -79,7 +81,9 @@
      "price": -380,
      "priceNote": "FanDuel, 8:37 PM",
      "tag": "Solid",
-     "note": "23+ in 11 of 19 games."
+     "note": "23+ in 11 of 19 games.",
+     "actual": 25,
+     "hit": true
     },
     {
      "player": "Kentavious Caldwell-Pope",
@@ -88,7 +92,9 @@
      "price": -390,
      "priceNote": "FanDuel, 8:37 PM",
      "tag": "Solid",
-     "note": "10+ in 9 of 19 games."
+     "note": "10+ in 9 of 19 games.",
+     "actual": 20,
+     "hit": true
     },
     {
      "player": "Anfernee Simons",
@@ -97,7 +103,9 @@
      "price": -470,
      "priceNote": "FanDuel, 8:37 PM",
      "tag": "Risky",
-     "note": "15+ in 8 of 19 games."
+     "note": "15+ in 8 of 19 games.",
+     "actual": 10,
+     "hit": false
     },
     {
      "player": "Anfernee Simons",
@@ -106,7 +114,9 @@
      "price": -400,
      "priceNote": "FanDuel, 8:37 PM",
      "tag": "Solid",
-     "note": "2+ threes in 9 of 19 games; 5 at Indiana."
+     "note": "2+ threes in 9 of 19 games; 5 at Indiana.",
+     "actual": 3,
+     "hit": true
     },
     {
      "player": "Tyrese Maxey",
@@ -115,7 +125,9 @@
      "price": -330,
      "priceNote": "FanDuel, 8:37 PM",
      "tag": "Solid",
-     "note": "2+ threes in 14 of 19 games."
+     "note": "2+ threes in 14 of 19 games.",
+     "actual": 2,
+     "hit": true
     },
     {
      "player": "VJ Edgecombe",
@@ -124,7 +136,9 @@
      "price": -720,
      "priceNote": "FanDuel, 8:37 PM",
      "tag": "Core",
-     "note": "1+ three in 16 of 18 games."
+     "note": "1+ three in 16 of 18 games.",
+     "actual": 1,
+     "hit": true
     },
     {
      "player": "VJ Edgecombe",
@@ -133,7 +147,9 @@
      "price": -470,
      "priceNote": "FanDuel, 8:37 PM",
      "tag": "Solid",
-     "note": "1+ steal in 18 of 19 games."
+     "note": "1+ steal in 18 of 19 games.",
+     "actual": 0,
+     "hit": false
     },
     {
      "player": "Kentavious Caldwell-Pope",
@@ -142,7 +158,9 @@
      "price": -500,
      "priceNote": "FanDuel, 8:37 PM",
      "tag": "Solid",
-     "note": "1+ three in 16 of 19 games."
+     "note": "1+ three in 16 of 19 games.",
+     "actual": 2,
+     "hit": true
     },
     {
      "player": "76ers",
@@ -151,9 +169,12 @@
      "price": 144,
      "priceNote": "FanDuel, 8:37 PM",
      "tag": "Solid",
-     "note": "Sixers +9.5: they can lose by up to 9."
+     "note": "Sixers +9.5: they can lose by up to 9.",
+     "actual": -38,
+     "hit": false
     }
-   ]
+   ],
+   "statusNote": "6 of 10. Missed: Maxey 26 pts + reb + ast (needed 30), Simons 10 pts + reb + ast (needed 15), VJ 0 steals, lost by 38 (+9.5)."
   },
   {
    "name": "Props only",
@@ -169,7 +190,9 @@
      "price": -340,
      "priceNote": "FanDuel, 8:37 PM",
      "tag": "Core",
-     "note": "30+ in 13 of 19 games."
+     "note": "30+ in 13 of 19 games.",
+     "actual": 26,
+     "hit": false
     },
     {
      "player": "VJ Edgecombe",
@@ -178,7 +201,9 @@
      "price": -380,
      "priceNote": "FanDuel, 8:37 PM",
      "tag": "Solid",
-     "note": "23+ in 11 of 19 games."
+     "note": "23+ in 11 of 19 games.",
+     "actual": 25,
+     "hit": true
     },
     {
      "player": "Kentavious Caldwell-Pope",
@@ -187,7 +212,9 @@
      "price": -390,
      "priceNote": "FanDuel, 8:37 PM",
      "tag": "Solid",
-     "note": "10+ in 9 of 19 games."
+     "note": "10+ in 9 of 19 games.",
+     "actual": 20,
+     "hit": true
     },
     {
      "player": "Anfernee Simons",
@@ -196,7 +223,9 @@
      "price": -470,
      "priceNote": "FanDuel, 8:37 PM",
      "tag": "Risky",
-     "note": "15+ in 8 of 19 games."
+     "note": "15+ in 8 of 19 games.",
+     "actual": 10,
+     "hit": false
     },
     {
      "player": "Anfernee Simons",
@@ -205,7 +234,9 @@
      "price": -400,
      "priceNote": "FanDuel, 8:37 PM",
      "tag": "Solid",
-     "note": "2+ threes in 9 of 19 games; 5 at Indiana."
+     "note": "2+ threes in 9 of 19 games; 5 at Indiana.",
+     "actual": 3,
+     "hit": true
     },
     {
      "player": "Tyrese Maxey",
@@ -214,7 +245,9 @@
      "price": -330,
      "priceNote": "FanDuel, 8:37 PM",
      "tag": "Solid",
-     "note": "2+ threes in 14 of 19 games."
+     "note": "2+ threes in 14 of 19 games.",
+     "actual": 2,
+     "hit": true
     },
     {
      "player": "VJ Edgecombe",
@@ -223,7 +256,9 @@
      "price": -720,
      "priceNote": "FanDuel, 8:37 PM",
      "tag": "Core",
-     "note": "1+ three in 16 of 18 games."
+     "note": "1+ three in 16 of 18 games.",
+     "actual": 1,
+     "hit": true
     },
     {
      "player": "VJ Edgecombe",
@@ -232,7 +267,9 @@
      "price": -470,
      "priceNote": "FanDuel, 8:37 PM",
      "tag": "Solid",
-     "note": "1+ steal in 18 of 19 games."
+     "note": "1+ steal in 18 of 19 games.",
+     "actual": 0,
+     "hit": false
     },
     {
      "player": "Kentavious Caldwell-Pope",
@@ -241,9 +278,12 @@
      "price": -500,
      "priceNote": "FanDuel, 8:37 PM",
      "tag": "Solid",
-     "note": "1+ three in 16 of 19 games."
+     "note": "1+ three in 16 of 19 games.",
+     "actual": 2,
+     "hit": true
     }
-   ]
+   ],
+   "statusNote": "6 of 9. Missed: Maxey 26 pts + reb + ast (needed 30), Simons 10 pts + reb + ast (needed 15), VJ 0 steals."
   }
  ],
  "bench": [

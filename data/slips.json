@@ -2074,6 +2074,165 @@
     }
    ],
    "note": "Lost by one leg: Brown had 8 pts + reb + ast (needed 27) after leaving with a hamstring injury in the second quarter. The +5.5 covered."
+  },
+  {
+   "date": "2026-11-28",
+   "opp": "HOU",
+   "home": false,
+   "final": "L 93-131",
+   "label": "with +9.5",
+   "price": 561,
+   "boost": 50,
+   "boosted": 841,
+   "legs": [
+    {
+     "player": "Tyrese Maxey",
+     "stat": "pra",
+     "line": 30,
+     "actual": 26,
+     "hit": false
+    },
+    {
+     "player": "VJ Edgecombe",
+     "stat": "pra",
+     "line": 23,
+     "actual": 25,
+     "hit": true
+    },
+    {
+     "player": "Kentavious Caldwell-Pope",
+     "stat": "pra",
+     "line": 10,
+     "actual": 20,
+     "hit": true
+    },
+    {
+     "player": "Anfernee Simons",
+     "stat": "pra",
+     "line": 15,
+     "actual": 10,
+     "hit": false
+    },
+    {
+     "player": "Anfernee Simons",
+     "stat": "tpm",
+     "line": 2,
+     "actual": 3,
+     "hit": true
+    },
+    {
+     "player": "Tyrese Maxey",
+     "stat": "tpm",
+     "line": 2,
+     "actual": 2,
+     "hit": true
+    },
+    {
+     "player": "VJ Edgecombe",
+     "stat": "tpm",
+     "line": 1,
+     "actual": 1,
+     "hit": true
+    },
+    {
+     "player": "VJ Edgecombe",
+     "stat": "stl",
+     "line": 1,
+     "actual": 0,
+     "hit": false
+    },
+    {
+     "player": "Kentavious Caldwell-Pope",
+     "stat": "tpm",
+     "line": 1,
+     "actual": 2,
+     "hit": true
+    },
+    {
+     "player": "76ers",
+     "stat": "spread",
+     "line": 9.5,
+     "actual": -38,
+     "hit": false
+    }
+   ],
+   "note": "Went 6 of 10 in a 38-point loss without LeBron, Embiid and Brown; missed Maxey 26 pts + reb + ast (needed 30), Simons 10 pts + reb + ast (needed 15), VJ 0 steals, lost by 38 (+9.5)."
+  },
+  {
+   "date": "2026-11-28",
+   "opp": "HOU",
+   "home": false,
+   "final": "L 93-131",
+   "label": "props only",
+   "price": 370,
+   "boost": 100,
+   "boosted": 740,
+   "legs": [
+    {
+     "player": "Tyrese Maxey",
+     "stat": "pra",
+     "line": 30,
+     "actual": 26,
+     "hit": false
+    },
+    {
+     "player": "VJ Edgecombe",
+     "stat": "pra",
+     "line": 23,
+     "actual": 25,
+     "hit": true
+    },
+    {
+     "player": "Kentavious Caldwell-Pope",
+     "stat": "pra",
+     "line": 10,
+     "actual": 20,
+     "hit": true
+    },
+    {
+     "player": "Anfernee Simons",
+     "stat": "pra",
+     "line": 15,
+     "actual": 10,
+     "hit": false
+    },
+    {
+     "player": "Anfernee Simons",
+     "stat": "tpm",
+     "line": 2,
+     "actual": 3,
+     "hit": true
+    },
+    {
+     "player": "Tyrese Maxey",
+     "stat": "tpm",
+     "line": 2,
+     "actual": 2,
+     "hit": true
+    },
+    {
+     "player": "VJ Edgecombe",
+     "stat": "tpm",
+     "line": 1,
+     "actual": 1,
+     "hit": true
+    },
+    {
+     "player": "VJ Edgecombe",
+     "stat": "stl",
+     "line": 1,
+     "actual": 0,
+     "hit": false
+    },
+    {
+     "player": "Kentavious Caldwell-Pope",
+     "stat": "tpm",
+     "line": 1,
+     "actual": 2,
+     "hit": true
+    }
+   ],
+   "note": "Went 6 of 9 in a 38-point loss without LeBron, Embiid and Brown; missed Maxey 26 pts + reb + ast (needed 30), Simons 10 pts + reb + ast (needed 15), VJ 0 steals."
   }
  ]
 }
