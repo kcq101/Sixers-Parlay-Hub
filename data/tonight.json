@@ -1,7 +1,7 @@
 {
  "status": "draft",
- "statusNote": "Kevin placed two slips at 8:37 PM: a 10-leg slip with the Sixers +9.5 (+561, boosted to +841) and a second slip (+370, boosted to +740) whose full legs are still pending. No LeBron or Embiid legs on either.",
- "updated": "2026-11-28T20:45:00-05:00",
+ "statusNote": "Kevin placed two slips at 8:37 PM: 'With +9.5' (10 legs, +561 boosted to +841) and 'Props only' (the same 9 props without the spread, +370 boosted to +740). No LeBron or Embiid legs on either.",
+ "updated": "2026-11-28T20:55:00-05:00",
  "game": {
   "date": "2026-11-28",
   "tip": "8:30 PM ET",
@@ -156,8 +156,8 @@
    ]
   },
   {
-   "name": "Second slip",
-   "legsCount": null,
+   "name": "Props only",
+   "legsCount": 9,
    "fdPrice": 370,
    "boost": 100,
    "boosted": 740,
@@ -179,9 +179,71 @@
      "priceNote": "FanDuel, 8:37 PM",
      "tag": "Solid",
      "note": "23+ in 11 of 19 games."
+    },
+    {
+     "player": "Kentavious Caldwell-Pope",
+     "stat": "pra",
+     "line": 10,
+     "price": -390,
+     "priceNote": "FanDuel, 8:37 PM",
+     "tag": "Solid",
+     "note": "10+ in 9 of 19 games."
+    },
+    {
+     "player": "Anfernee Simons",
+     "stat": "pra",
+     "line": 15,
+     "price": -470,
+     "priceNote": "FanDuel, 8:37 PM",
+     "tag": "Risky",
+     "note": "15+ in 8 of 19 games."
+    },
+    {
+     "player": "Anfernee Simons",
+     "stat": "tpm",
+     "line": 2,
+     "price": -400,
+     "priceNote": "FanDuel, 8:37 PM",
+     "tag": "Solid",
+     "note": "2+ threes in 9 of 19 games; 5 at Indiana."
+    },
+    {
+     "player": "Tyrese Maxey",
+     "stat": "tpm",
+     "line": 2,
+     "price": -330,
+     "priceNote": "FanDuel, 8:37 PM",
+     "tag": "Solid",
+     "note": "2+ threes in 14 of 19 games."
+    },
+    {
+     "player": "VJ Edgecombe",
+     "stat": "tpm",
+     "line": 1,
+     "price": -720,
+     "priceNote": "FanDuel, 8:37 PM",
+     "tag": "Core",
+     "note": "1+ three in 16 of 18 games."
+    },
+    {
+     "player": "VJ Edgecombe",
+     "stat": "stl",
+     "line": 1,
+     "price": -470,
+     "priceNote": "FanDuel, 8:37 PM",
+     "tag": "Solid",
+     "note": "1+ steal in 18 of 19 games."
+    },
+    {
+     "player": "Kentavious Caldwell-Pope",
+     "stat": "tpm",
+     "line": 1,
+     "price": -500,
+     "priceNote": "FanDuel, 8:37 PM",
+     "tag": "Solid",
+     "note": "1+ three in 16 of 19 games."
     }
-   ],
-   "legsNote": "Only the first two legs are visible in the screenshot; the rest are pending."
+   ]
   }
  ],
  "bench": [
@@ -226,7 +288,7 @@
   "summary": "Kevin's placed slips lean on Maxey, VJ, Caldwell-Pope and Simons, with no LeBron or Embiid legs. The higher lines (Maxey 30+, VJ 23+, Caldwell-Pope 10+ and Simons 15+ pts + reb + ast) hit less often this season than the draft lines did, and Houston has a top-10 defense. The +9.5 gives room if Houston pulls ahead.",
   "slips": {
    "With +9.5": "Ten legs built on Maxey, VJ, Caldwell-Pope and Simons, plus the Sixers +9.5 as underdogs at Houston.",
-   "Second slip": "Placed at +370 (+740 boosted); its full leg list is still to come."
+   "Props only": "The same nine props without the spread, so it doesn't depend on the score."
   },
   "watch": [
    {
