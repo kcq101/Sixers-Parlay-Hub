@@ -13,7 +13,9 @@
    "when": "2026-12-01T18:20:00-05:00",
    "what": "Final check before tip",
    "detail": "Checks the final injury report and starting lineups 40 minutes before tip and swaps any leg whose player is out or limited.",
-   "status": "scheduled"
+   "status": "done",
+   "doneAt": "2026-12-01T18:30:00-05:00",
+   "result": "No changes: both slips already placed; LeBron and Embiid set to play, Brown out, line steady at Sixers -4.5."
   },
   {
    "when": "2026-12-01T21:55:00-05:00",
