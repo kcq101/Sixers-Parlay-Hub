@@ -1,7 +1,7 @@
 {
  "status": "draft",
- "statusNote": "Draft from the Nov 29 watchdog run. The refresh runs today at 12:40 PM ET (prices, injury report, line), then a final check at 6:20 PM. LeBron's back and Brown's hamstring are the big questions.",
- "updated": "2026-11-29T09:15:00-05:00",
+ "statusNote": "Refreshed 12:55 PM ET. Brown is out again; LeBron and Embiid are off the injury report and expected back. FanDuel line moved to Sixers -4.5 (ML -174, total 226.5). Since the Sixers are clear favorites, the second slip now uses the moneyline (was +4.5); the ML at -174 is a riskier leg than our usual -250 to -550, so +4.5 is in the tuner if you'd rather keep it. FanDuel only posts main lines for these props (e.g. VJ pts + reb + ast 24.5, threes 1.5), so the milestone legs stay 'price unknown'. Final check at 6:20 PM.",
+ "updated": "2026-12-01T12:55:00-05:00",
  "game": {
   "date": "2026-12-01",
   "tip": "7:00 PM ET",
@@ -11,78 +11,102 @@
   "venue": "Xfinity Mobile Arena",
   "records": {
    "PHI": "16-5",
-   "MEM": "15-5"
+   "MEM": "15-6"
   },
-  "spread": "no line yet",
-  "line": "No line posted yet (checked Sunday morning).",
-  "lastMeeting": "Not found yet; the refresh will check.",
+  "spread": "Sixers -4.5",
+  "line": "FanDuel: Sixers -4.5, moneyline -174 (Memphis +146), total 226.5 (12:50 PM). Overnight it was -5.5 / -198 / 228.5; BetMGM has -5.5.",
+  "lastMeeting": "First meeting this season; last season's result not confirmed.",
   "notes": [
    "Back home after a 131-93 loss at Houston, where LeBron, Embiid and Brown all sat.",
-   "Memphis comes in 15-5, third in the West.",
-   "First night of a back-to-back: Denver visits Wednesday.",
-   "Two of the East's and West's best records meet in South Philadelphia."
+   "LeBron and Embiid are set to return; Brown misses a third straight game.",
+   "Memphis comes in 15-6 and short-handed, without Edey, Grant, Pippen Jr. and Boozer.",
+   "First night of a back-to-back: Denver visits Wednesday."
   ]
  },
  "injuries": [
   {
    "team": "PHI",
-   "player": "LeBron James",
-   "status": "Day-to-day",
-   "note": "back injury management; sat at Houston, expected back Dec 1"
-  },
-  {
-   "team": "PHI",
-   "player": "Joel Embiid",
-   "status": "Day-to-day",
-   "note": "foot (plantar fascia) management; sat at Houston"
-  },
-  {
-   "team": "PHI",
    "player": "Jaylen Brown",
-   "status": "Day-to-day",
-   "note": "left hamstring; missed the last two games"
+   "status": "Out",
+   "note": "left hamstring management; third straight game missed"
   },
   {
    "team": "PHI",
    "player": "Dean Wade",
-   "status": "Day-to-day",
-   "note": "hamstring"
+   "status": "Out",
+   "note": "left hamstring management"
   },
   {
    "team": "PHI",
    "player": "Ariel Hukporti",
    "status": "Out for season",
-   "note": "Achilles"
+   "note": "right Achilles"
+  },
+  {
+   "team": "PHI",
+   "player": "Justin Edwards",
+   "status": "Out",
+   "note": "G League assignment"
+  },
+  {
+   "team": "PHI",
+   "player": "Dominick Barlow",
+   "status": "Probable",
+   "note": "low back"
+  },
+  {
+   "team": "PHI",
+   "player": "LeBron James",
+   "status": "Expected to play",
+   "note": "off the report after sitting Saturday (low back/sciatica management)"
+  },
+  {
+   "team": "PHI",
+   "player": "Joel Embiid",
+   "status": "Expected to play",
+   "note": "off the report after sitting Saturday (right foot management)"
   },
   {
    "team": "MEM",
    "player": "Zach Edey",
-   "status": "Doubtful (Sunday)",
-   "note": "left ankle soreness"
+   "status": "Out",
+   "note": "left ankle"
   },
   {
    "team": "MEM",
    "player": "Isaiah Stewart",
-   "status": "Questionable (Sunday)",
-   "note": "hip"
+   "status": "Questionable",
+   "note": "right hip"
   },
   {
    "team": "MEM",
    "player": "Jerami Grant",
    "status": "Out",
-   "note": "calf strain, until at least Dec 12"
+   "note": "left calf strain"
   },
   {
    "team": "MEM",
    "player": "Scotty Pippen Jr.",
    "status": "Out",
-   "note": "back, until at least Dec 12"
+   "note": "back"
   },
   {
    "team": "MEM",
    "player": "Cameron Boozer",
    "status": "Out",
-   "note": "ankle, until at least Dec 21"
+   "note": "right ankle sprain"
+  },
+  {
+   "team": "MEM",
+   "player": "GG Jackson",
+   "status": "Out",
+   "note": "left foot fracture"
+  },
+  {
+   "team": "MEM",
+   "player": "Richie Saunders",
+   "status": "Out",
+   "note": "right knee surgery"
   }
  ],
  "slips": [
@@ -174,7 +198,7 @@
    ]
   },
   {
-   "name": "With +4.5",
+   "name": "With ML",
    "legsCount": 10,
    "legs": [
     {
@@ -260,37 +284,37 @@
     },
     {
      "player": "76ers",
-     "stat": "spread",
-     "line": 4.5,
-     "price": null,
-     "priceNote": "price unknown",
+     "stat": "ml",
+     "line": 0,
+     "price": -174,
+     "priceNote": "FanDuel, 12:50 PM",
      "tag": "Solid",
-     "note": "Sixers +4.5: they can lose by up to 4."
+     "note": "Sixers to win. Favored by 4.5 at home."
     }
    ]
   }
  ],
  "bench": [
   {
-   "player": "Jaylen Brown",
-   "stat": "pra",
-   "line": 24,
-   "effect": "Core leg if Brown plays; swap for LeBron's assists.",
-   "note": "24+ in 14 of 16."
+   "player": "Joel Embiid",
+   "stat": "reb",
+   "line": 7,
+   "effect": "Embiid is back; swap for LeBron 5+ assists if you want a big-man leg. Tagged Risky.",
+   "note": "7+ in 11 of 15."
   },
   {
    "player": "Anfernee Simons",
    "stat": "tpm",
    "line": 1,
-   "effect": "Swap for any LeBron leg if LeBron sits.",
+   "effect": "Swap for any LeBron leg if LeBron is ruled out late.",
    "note": "1+ in 17 of 20; 3 at Houston."
   },
   {
-   "player": "Joel Embiid",
+   "player": "VJ Edgecombe",
    "stat": "reb",
-   "line": 7,
-   "effect": "Only if Embiid plays; tagged Risky.",
-   "note": "7+ in 11 of 15."
+   "line": 5,
+   "effect": "Swap for VJ 20+ pts + reb + ast to cut a pts + reb + ast leg.",
+   "note": "5+ in 13 of 20."
   },
   {
    "player": "Tyrese Maxey",
@@ -301,24 +325,24 @@
   }
  ],
  "tuner": [
-  "If Brown plays: Brown 24+ pts + reb + ast for LeBron 5+ assists.",
-  "If LeBron sits: Simons 1+ three and VJ 5+ rebounds (13 of 20) for his three legs, and add Maxey 1+ steal.",
+  "Safer game line: swap the moneyline for Sixers +4.5 (rename the slip 'With +4.5'); FanDuel had the Sixers -4.5.",
+  "If LeBron is ruled out late: Simons 1+ three and VJ 5+ rebounds for his legs, and add Maxey 1+ steal.",
   "Under +800: move Maxey to 28+ pts + reb + ast (15 of 20).",
-  "Game line: if the Sixers are favored by 3 or less, use the moneyline or -1.5; if Memphis is favored, keep +4.5 or go to +6.5."
+  "Over +1400 on the ML slip: drop VJ to 15+ pts + reb + ast."
  ],
  "analysis": {
   "game": "2026-12-01",
-  "written": "2026-11-29T09:15:00-05:00",
-  "summary": "A draft built on Maxey, VJ and LeBron, with lines kept near their 80% marks because Memphis is 15-5. The biggest risk is LeBron's back: he sat at Houston, and three of the nine props are his. Brown and Embiid are question marks too.",
+  "written": "2026-12-01T12:55:00-05:00",
+  "summary": "The slip leans on Maxey, VJ and LeBron, with lines near their 80% marks. LeBron is back, which keeps his three legs alive, and Memphis is thin with four rotation players out. The main risk is LeBron's back on the first night of a back-to-back, since a third of the props are his.",
   "slips": {
-   "Props only": "Nine props leaning on Maxey, VJ and LeBron, with no Brown or Embiid legs until their status is known.",
-   "With +4.5": "The same nine props plus the Sixers +4.5, which lets them lose by up to 4 against a strong Memphis team."
+   "Props only": "Nine props on Maxey, VJ, LeBron and KCP; no Brown (out) or Embiid legs.",
+   "With ML": "The same nine props plus a Sixers win; they're 4.5-point home favorites against a short-handed Memphis."
   },
   "watch": [
    {
     "kind": "Injury",
     "title": "LeBron's back",
-    "text": "LeBron sat Saturday for back management and is expected back Tuesday. If he sits, three legs need swaps from the bench.",
+    "text": "LeBron is off the report after sitting Saturday, but it's the first night of a back-to-back. Three legs ride on him; the final check will confirm he starts.",
     "legs": [
      "LeBron 24+ pts + reb + ast",
      "LeBron 1+ steal",
@@ -327,16 +351,9 @@
     "level": "red"
    },
    {
-    "kind": "Rest",
-    "title": "First night of a back-to-back",
-    "text": "Denver visits Wednesday, so the Sixers may manage Embiid or LeBron across the two nights.",
-    "legs": [],
-    "level": "brass"
-   },
-   {
-    "kind": "Matchup",
-    "title": "A strong opponent",
-    "text": "Memphis is 15-5 but missing Jerami Grant, Scotty Pippen Jr. and Cameron Boozer, which thins its rotation.",
+    "kind": "Overlap",
+    "title": "LeBron and Embiid back",
+    "text": "With LeBron and Embiid returning, Maxey and VJ may get fewer shots than in recent games without them.",
     "legs": [
      "Maxey 26+ pts + reb + ast",
      "VJ 20+ pts + reb + ast"
@@ -344,13 +361,23 @@
     "level": "brass"
    },
    {
-    "kind": "Form",
-    "title": "VJ's steady floor",
-    "text": "VJ has 20+ pts + reb + ast in each of his last five, including 25 at Houston.",
+    "kind": "Matchup",
+    "title": "Memphis is short-handed",
+    "text": "Edey, Grant, Pippen Jr., Boozer and GG Jackson are out and Stewart is questionable, so Memphis is thin up front.",
     "legs": [
-     "VJ 20+ pts + reb + ast"
+     "Sixers moneyline"
     ],
     "level": "good"
+   },
+   {
+    "kind": "Blowout",
+    "title": "Minutes if it gets away",
+    "text": "If the Sixers pull away, starters may sit the fourth with Denver coming Wednesday, which pinches the pts + reb + ast legs.",
+    "legs": [
+     "Maxey 26+ pts + reb + ast",
+     "LeBron 24+ pts + reb + ast"
+    ],
+    "level": "brass"
    }
   ],
   "legs": [
@@ -370,7 +397,7 @@
     "player": "VJ Edgecombe",
     "stat": "pra",
     "line": 20,
-    "why": "20+ in 17 of 20 and in each of his last five (25 at Houston)."
+    "why": "20+ in 17 of 20 and in each of his last five; FanDuel's main line is 24.5, so 20+ sits well under it."
    },
    {
     "player": "VJ Edgecombe",
@@ -388,7 +415,7 @@
     "player": "LeBron James",
     "stat": "pra",
     "line": 24,
-    "why": "24+ in 15 of 16 and 31+ in each of his last five games played. Only if his back is fine."
+    "why": "24+ in 15 of 16 and 31+ in each of his last five games played. Back from his back issue tonight."
    },
    {
     "player": "LeBron James",
@@ -410,15 +437,9 @@
    },
    {
     "player": "76ers",
-    "stat": "spread",
-    "line": 4.5,
-    "why": "No line yet. Two teams with matching records; +4.5 lets the Sixers lose by up to 4 at home."
-   },
-   {
-    "player": "Jaylen Brown",
-    "stat": "pra",
-    "line": 24,
-    "why": "24+ in 14 of 16, but he has missed two games with a hamstring problem."
+    "stat": "ml",
+    "line": 0,
+    "why": "FanDuel has the Sixers -174 (-4.5) at home; the moneyline has hit on 4 of 5 slips, and Memphis is missing four rotation players."
    },
    {
     "player": "Anfernee Simons",
@@ -430,13 +451,19 @@
     "player": "Joel Embiid",
     "stat": "reb",
     "line": 7,
-    "why": "7+ in 11 of 15; 11 at Indiana. Only if he plays."
+    "why": "7+ in 11 of 15; 11 at Indiana. Expected back tonight against a Memphis front line missing Edey."
    },
    {
     "player": "Tyrese Maxey",
     "stat": "stl",
     "line": 1,
     "why": "1+ steal in 12 of 20; 0 in four of his last five."
+   },
+   {
+    "player": "VJ Edgecombe",
+    "stat": "reb",
+    "line": 5,
+    "why": "5+ rebounds in 13 of 20; FanDuel's main line is 5.5."
    }
   ]
  }
