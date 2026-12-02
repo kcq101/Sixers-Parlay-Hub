@@ -1,6 +1,6 @@
 {
  "status": "final",
- "statusNote": "Kevin placed two identical 10-leg slips at 5:55 PM, both with the Sixers +3.5 at +742: one boosted 25% to +928, the other 30% to +966. Changes from our draft: Simons 2+ threes and LeBron 1+ three replace LeBron 5+ assists and KCP 1+ three, Maxey moved to 27+ and VJ to 19+ pts + reb + ast, and +3.5 replaced the moneyline. LeBron's pts + reb + ast line is cut off in the screenshot (24+ assumed).",
+ "statusNote": "Kevin placed two identical 10-leg slips at 5:55 PM, both with the Sixers +3.5 at +742: one boosted 25% to +928, the other 30% to +966. Changes from our draft: Simons 2+ threes and LeBron 1+ three replace LeBron 5+ assists and KCP 1+ three, Maxey moved to 27+ and VJ to 19+ pts + reb + ast, and +3.5 replaced the moneyline. LeBron is 26+ pts + reb + ast (Over 25.5).",
  "updated": "2026-12-01T18:30:00-05:00",
  "game": {
   "date": "2026-12-01",
@@ -165,11 +165,11 @@
     {
      "player": "LeBron James",
      "stat": "pra",
-     "line": 24,
+     "line": 26,
      "price": null,
-     "priceNote": "price not visible in screenshot",
+     "priceNote": "FanDuel slip, 5:55 PM (price not visible in screenshot)",
      "tag": "Solid",
-     "note": "24+ in 15 of 16 games. Line and price cut off in the screenshot; 24+ assumed from the draft."
+     "note": "26+ in 13 of 16 games."
     },
     {
      "player": "LeBron James",
@@ -264,11 +264,11 @@
     {
      "player": "LeBron James",
      "stat": "pra",
-     "line": 24,
+     "line": 26,
      "price": null,
-     "priceNote": "price not visible in screenshot",
+     "priceNote": "FanDuel slip, 5:55 PM (price not visible in screenshot)",
      "tag": "Solid",
-     "note": "24+ in 15 of 16 games. Line and price cut off in the screenshot; 24+ assumed from the draft."
+     "note": "26+ in 13 of 16 games."
     },
     {
      "player": "LeBron James",
@@ -358,7 +358,7 @@
     "title": "LeBron's back",
     "text": "LeBron is off the report after sitting Saturday, but it's the first night of a back-to-back. Four legs ride on him.",
     "legs": [
-     "LeBron 24+ pts + reb + ast",
+     "LeBron 26+ pts + reb + ast",
      "LeBron 1+ steal",
      "LeBron 1+ three"
     ],
@@ -416,8 +416,8 @@
    {
     "player": "LeBron James",
     "stat": "pra",
-    "line": 24,
-    "why": "24+ in 15 of 16 and 31+ in each of his last five games played. Back from his back issue tonight."
+    "line": 26,
+    "why": "26+ in 13 of 16 and 31+ in each of his last five games played. Back from his back issue tonight."
    },
    {
     "player": "LeBron James",
