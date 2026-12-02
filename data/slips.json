@@ -2233,6 +2233,172 @@
     }
    ],
    "note": "Went 6 of 9 in a 38-point loss without LeBron, Embiid and Brown; missed Maxey 26 pts + reb + ast (needed 30), Simons 10 pts + reb + ast (needed 15), VJ 0 steals."
+  },
+  {
+   "date": "2026-12-01",
+   "opp": "MEM",
+   "home": true,
+   "final": "W 103-97",
+   "label": "with +3.5 (25% boost)",
+   "price": 742,
+   "boost": 25,
+   "boosted": 928,
+   "legs": [
+    {
+     "player": "Tyrese Maxey",
+     "stat": "pra",
+     "line": 27,
+     "actual": 35,
+     "hit": true
+    },
+    {
+     "player": "Tyrese Maxey",
+     "stat": "tpm",
+     "line": 2,
+     "actual": 2,
+     "hit": true
+    },
+    {
+     "player": "VJ Edgecombe",
+     "stat": "pra",
+     "line": 19,
+     "actual": 24,
+     "hit": true
+    },
+    {
+     "player": "VJ Edgecombe",
+     "stat": "tpm",
+     "line": 1,
+     "actual": 1,
+     "hit": true
+    },
+    {
+     "player": "VJ Edgecombe",
+     "stat": "stl",
+     "line": 1,
+     "actual": 2,
+     "hit": true
+    },
+    {
+     "player": "LeBron James",
+     "stat": "pra",
+     "line": 26,
+     "actual": 34,
+     "hit": true
+    },
+    {
+     "player": "LeBron James",
+     "stat": "stl",
+     "line": 1,
+     "actual": 1,
+     "hit": true
+    },
+    {
+     "player": "LeBron James",
+     "stat": "tpm",
+     "line": 1,
+     "actual": 2,
+     "hit": true
+    },
+    {
+     "player": "Anfernee Simons",
+     "stat": "tpm",
+     "line": 2,
+     "actual": 0,
+     "hit": false
+    },
+    {
+     "player": "76ers",
+     "stat": "spread",
+     "line": 3.5,
+     "actual": 6,
+     "hit": true
+    }
+   ],
+   "note": "Went 9 of 10 in a 103-97 win; the only miss was Simons 2+ threes (0 on 0-of-2 shooting)."
+  },
+  {
+   "date": "2026-12-01",
+   "opp": "MEM",
+   "home": true,
+   "final": "W 103-97",
+   "label": "with +3.5 (30% boost)",
+   "price": 742,
+   "boost": 30,
+   "boosted": 966,
+   "legs": [
+    {
+     "player": "Tyrese Maxey",
+     "stat": "pra",
+     "line": 27,
+     "actual": 35,
+     "hit": true
+    },
+    {
+     "player": "Tyrese Maxey",
+     "stat": "tpm",
+     "line": 2,
+     "actual": 2,
+     "hit": true
+    },
+    {
+     "player": "VJ Edgecombe",
+     "stat": "pra",
+     "line": 19,
+     "actual": 24,
+     "hit": true
+    },
+    {
+     "player": "VJ Edgecombe",
+     "stat": "tpm",
+     "line": 1,
+     "actual": 1,
+     "hit": true
+    },
+    {
+     "player": "VJ Edgecombe",
+     "stat": "stl",
+     "line": 1,
+     "actual": 2,
+     "hit": true
+    },
+    {
+     "player": "LeBron James",
+     "stat": "pra",
+     "line": 26,
+     "actual": 34,
+     "hit": true
+    },
+    {
+     "player": "LeBron James",
+     "stat": "stl",
+     "line": 1,
+     "actual": 1,
+     "hit": true
+    },
+    {
+     "player": "LeBron James",
+     "stat": "tpm",
+     "line": 1,
+     "actual": 2,
+     "hit": true
+    },
+    {
+     "player": "Anfernee Simons",
+     "stat": "tpm",
+     "line": 2,
+     "actual": 0,
+     "hit": false
+    },
+    {
+     "player": "76ers",
+     "stat": "spread",
+     "line": 3.5,
+     "actual": 6,
+     "hit": true
+    }
+   ],
+   "note": "Went 9 of 10 in a 103-97 win; the only miss was Simons 2+ threes (0 on 0-of-2 shooting)."
   }
  ]
 }

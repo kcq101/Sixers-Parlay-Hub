@@ -1,7 +1,7 @@
 {
- "status": "final",
- "statusNote": "Kevin placed two identical 10-leg slips at 5:55 PM, both with the Sixers +3.5 at +742: one boosted 25% to +928, the other 30% to +966. Changes from our draft: Simons 2+ threes and LeBron 1+ three replace LeBron 5+ assists and KCP 1+ three, Maxey moved to 27+ and VJ to 19+ pts + reb + ast, and +3.5 replaced the moneyline. LeBron is 26+ pts + reb + ast (Over 25.5).",
- "updated": "2026-12-01T18:30:00-05:00",
+ "status": "graded",
+ "statusNote": "Final: Sixers 103, Memphis 97. With +3.5 (25% boost): 9 of 10, lost on Simons 2+ threes (0 points on 0-of-2 in 20 minutes). With +3.5 (30% boost): same 9 of 10, same miss. Everything else hit: Maxey 35 pts + reb + ast and 2 threes, VJ 24 with 1 three and a steal, LeBron 34 with 2 threes and a steal, and the Sixers won by 6.",
+ "updated": "2026-12-01T22:30:00-05:00",
  "game": {
   "date": "2026-12-01",
   "tip": "7:00 PM ET",
@@ -124,7 +124,9 @@
      "price": -470,
      "priceNote": "FanDuel slip, 5:55 PM",
      "tag": "Core",
-     "note": "27+ in 16 of 20 games."
+     "note": "27+ in 16 of 20 games.",
+     "actual": 35,
+     "hit": true
     },
     {
      "player": "Tyrese Maxey",
@@ -133,7 +135,9 @@
      "price": -265,
      "priceNote": "FanDuel slip, 5:55 PM",
      "tag": "Solid",
-     "note": "2+ threes in 15 of 20 games."
+     "note": "2+ threes in 15 of 20 games.",
+     "actual": 2,
+     "hit": true
     },
     {
      "player": "VJ Edgecombe",
@@ -142,7 +146,9 @@
      "price": -490,
      "priceNote": "FanDuel slip, 5:55 PM",
      "tag": "Solid",
-     "note": "19+ in 17 of 20 games."
+     "note": "19+ in 17 of 20 games.",
+     "actual": 24,
+     "hit": true
     },
     {
      "player": "VJ Edgecombe",
@@ -151,7 +157,9 @@
      "price": -460,
      "priceNote": "FanDuel slip, 5:55 PM",
      "tag": "Core",
-     "note": "1+ three in 17 of 19 games."
+     "note": "1+ three in 17 of 19 games.",
+     "actual": 1,
+     "hit": true
     },
     {
      "player": "VJ Edgecombe",
@@ -160,7 +168,9 @@
      "price": -440,
      "priceNote": "FanDuel slip, 5:55 PM",
      "tag": "Solid",
-     "note": "1+ steal in 18 of 20 games."
+     "note": "1+ steal in 18 of 20 games.",
+     "actual": 2,
+     "hit": true
     },
     {
      "player": "LeBron James",
@@ -169,7 +179,9 @@
      "price": null,
      "priceNote": "FanDuel slip, 5:55 PM (price not visible in screenshot)",
      "tag": "Solid",
-     "note": "26+ in 13 of 16 games."
+     "note": "26+ in 13 of 16 games.",
+     "actual": 34,
+     "hit": true
     },
     {
      "player": "LeBron James",
@@ -178,7 +190,9 @@
      "price": -245,
      "priceNote": "FanDuel slip, 5:55 PM",
      "tag": "Core",
-     "note": "1+ steal in 11 of 16 games."
+     "note": "1+ steal in 11 of 16 games.",
+     "actual": 1,
+     "hit": true
     },
     {
      "player": "LeBron James",
@@ -187,7 +201,9 @@
      "price": -480,
      "priceNote": "FanDuel slip, 5:55 PM",
      "tag": "Risky",
-     "note": "1+ three in 10 of 16 games."
+     "note": "1+ three in 10 of 16 games.",
+     "actual": 2,
+     "hit": true
     },
     {
      "player": "Anfernee Simons",
@@ -196,7 +212,9 @@
      "price": -295,
      "priceNote": "FanDuel slip, 5:55 PM",
      "tag": "Risky",
-     "note": "2+ threes in 10 of 20 games."
+     "note": "2+ threes in 10 of 20 games.",
+     "actual": 0,
+     "hit": false
     },
     {
      "player": "76ers",
@@ -205,7 +223,9 @@
      "price": -230,
      "priceNote": "FanDuel slip, 5:55 PM",
      "tag": "Solid",
-     "note": "Sixers +3.5: they can lose by up to 3. Favored by 4.5 at home."
+     "note": "Sixers +3.5: they can lose by up to 3. Favored by 4.5 at home.",
+     "actual": 6,
+     "hit": true
     }
    ]
   },
@@ -223,7 +243,9 @@
      "price": -470,
      "priceNote": "FanDuel slip, 5:55 PM",
      "tag": "Core",
-     "note": "27+ in 16 of 20 games."
+     "note": "27+ in 16 of 20 games.",
+     "actual": 35,
+     "hit": true
     },
     {
      "player": "Tyrese Maxey",
@@ -232,7 +254,9 @@
      "price": -265,
      "priceNote": "FanDuel slip, 5:55 PM",
      "tag": "Solid",
-     "note": "2+ threes in 15 of 20 games."
+     "note": "2+ threes in 15 of 20 games.",
+     "actual": 2,
+     "hit": true
     },
     {
      "player": "VJ Edgecombe",
@@ -241,7 +265,9 @@
      "price": -490,
      "priceNote": "FanDuel slip, 5:55 PM",
      "tag": "Solid",
-     "note": "19+ in 17 of 20 games."
+     "note": "19+ in 17 of 20 games.",
+     "actual": 24,
+     "hit": true
     },
     {
      "player": "VJ Edgecombe",
@@ -250,7 +276,9 @@
      "price": -460,
      "priceNote": "FanDuel slip, 5:55 PM",
      "tag": "Core",
-     "note": "1+ three in 17 of 19 games."
+     "note": "1+ three in 17 of 19 games.",
+     "actual": 1,
+     "hit": true
     },
     {
      "player": "VJ Edgecombe",
@@ -259,7 +287,9 @@
      "price": -440,
      "priceNote": "FanDuel slip, 5:55 PM",
      "tag": "Solid",
-     "note": "1+ steal in 18 of 20 games."
+     "note": "1+ steal in 18 of 20 games.",
+     "actual": 2,
+     "hit": true
     },
     {
      "player": "LeBron James",
@@ -268,7 +298,9 @@
      "price": null,
      "priceNote": "FanDuel slip, 5:55 PM (price not visible in screenshot)",
      "tag": "Solid",
-     "note": "26+ in 13 of 16 games."
+     "note": "26+ in 13 of 16 games.",
+     "actual": 34,
+     "hit": true
     },
     {
      "player": "LeBron James",
@@ -277,7 +309,9 @@
      "price": -245,
      "priceNote": "FanDuel slip, 5:55 PM",
      "tag": "Core",
-     "note": "1+ steal in 11 of 16 games."
+     "note": "1+ steal in 11 of 16 games.",
+     "actual": 1,
+     "hit": true
     },
     {
      "player": "LeBron James",
@@ -286,7 +320,9 @@
      "price": -480,
      "priceNote": "FanDuel slip, 5:55 PM",
      "tag": "Risky",
-     "note": "1+ three in 10 of 16 games."
+     "note": "1+ three in 10 of 16 games.",
+     "actual": 2,
+     "hit": true
     },
     {
      "player": "Anfernee Simons",
@@ -295,7 +331,9 @@
      "price": -295,
      "priceNote": "FanDuel slip, 5:55 PM",
      "tag": "Risky",
-     "note": "2+ threes in 10 of 20 games."
+     "note": "2+ threes in 10 of 20 games.",
+     "actual": 0,
+     "hit": false
     },
     {
      "player": "76ers",
@@ -304,7 +342,9 @@
      "price": -230,
      "priceNote": "FanDuel slip, 5:55 PM",
      "tag": "Solid",
-     "note": "Sixers +3.5: they can lose by up to 3. Favored by 4.5 at home."
+     "note": "Sixers +3.5: they can lose by up to 3. Favored by 4.5 at home.",
+     "actual": 6,
+     "hit": true
     }
    ]
   }
