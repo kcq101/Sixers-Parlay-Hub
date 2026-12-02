@@ -1,6 +1,6 @@
 {
  "status": "final",
- "statusNote": "Final check at 6:30 PM: both slips were already placed at 5:55 PM, so no legs changed. LeBron and Embiid are still off the injury report and set to play; no minutes limit announced, though the Sixers are managing stars' minutes with Denver tomorrow. Brown, Wade and Edwards are out. Memphis is still without Edey, Grant, Pippen Jr., Boozer and GG Jackson; Stewart is questionable. Line unchanged at Sixers -4.5 (DraftKings -4.5, ML -197, total 226.5). Starting lineups weren't posted yet. Placed slips: With +3.5 (10 legs, +742, boosted 25% to +928) and Props only (boosted 30% to +966). LeBron's pts + reb + ast line is cut off in the screenshot (24+ assumed).",
+ "statusNote": "Kevin placed two identical 10-leg slips at 5:55 PM, both with the Sixers +3.5 at +742: one boosted 25% to +928, the other 30% to +966. Changes from our draft: Simons 2+ threes and LeBron 1+ three replace LeBron 5+ assists and KCP 1+ three, Maxey moved to 27+ and VJ to 19+ pts + reb + ast, and +3.5 replaced the moneyline. LeBron's pts + reb + ast line is cut off in the screenshot (24+ assumed).",
  "updated": "2026-12-01T18:30:00-05:00",
  "game": {
   "date": "2026-12-01",
@@ -111,7 +111,7 @@
  ],
  "slips": [
   {
-   "name": "With +3.5",
+   "name": "With +3.5 (25% boost)",
    "legsCount": 10,
    "fdPrice": 742,
    "boost": 25,
@@ -210,8 +210,8 @@
    ]
   },
   {
-   "name": "Props only",
-   "legsCount": 9,
+   "name": "With +3.5 (30% boost)",
+   "legsCount": 10,
    "fdPrice": 742,
    "boost": 30,
    "boosted": 966,
@@ -296,6 +296,15 @@
      "priceNote": "FanDuel slip, 5:55 PM",
      "tag": "Risky",
      "note": "2+ threes in 10 of 20 games."
+    },
+    {
+     "player": "76ers",
+     "stat": "spread",
+     "line": 3.5,
+     "price": -230,
+     "priceNote": "FanDuel slip, 5:55 PM",
+     "tag": "Solid",
+     "note": "Sixers +3.5: they can lose by up to 3. Favored by 4.5 at home."
     }
    ]
   }
@@ -338,10 +347,10 @@
  "analysis": {
   "game": "2026-12-01",
   "written": "2026-12-01T17:58:00-05:00",
-  "summary": "Both placed slips lean on Maxey, VJ and LeBron, with four of the nine props on LeBron or threes. The two threes legs added late (Simons 2+, LeBron 1+) are the weakest, each about 1 in 2 or a bit better this season. The main risk is LeBron's back on the first night of a back-to-back, since four legs ride on him.",
+  "summary": "Both placed slips are the same ten legs, leaning on Maxey, VJ and LeBron plus the Sixers +3.5. The two threes legs added late (Simons 2+, LeBron 1+) are the weakest, each about 1 in 2 or a bit better this season. Since the slips are identical, they win or lose together; the main risk is LeBron's back on the first night of a back-to-back, with four legs riding on him.",
   "slips": {
-   "With +3.5": "The nine props plus the Sixers +3.5; they're 4.5-point home favorites against a short-handed Memphis, so they can lose a close one and still cover.",
-   "Props only": "The same nine props with no game line, boosted 30%."
+   "With +3.5 (25% boost)": "The nine props plus the Sixers +3.5; they're 4.5-point home favorites against a short-handed Memphis, so they can lose a close one and still cover.",
+   "With +3.5 (30% boost)": "Same ten legs as the other slip, with the bigger 30% boost."
   },
   "watch": [
    {
