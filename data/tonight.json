@@ -1,7 +1,7 @@
 {
- "status": "draft",
- "statusNote": "Draft written after the Memphis game, Dec 1 at 10:40 PM. It assumes LeBron and Embiid sit the second night of the back-to-back (neither has played both ends of one this season) and Brown stays out. No line or prop prices are posted yet; the refresh runs Wednesday at 12:40 PM and sets prices, the injury report and the game-line leg.",
- "updated": "2026-12-01T22:40:00-05:00",
+ "status": "final",
+ "statusNote": "Kevin placed two slips at 6:59 PM. Props only (9 legs) is +636, boosted 30% to +827. With +12.5 (the same 9 plus Sixers +12.5) is +705, boosted 25% to +881. Neither slip matches the draft: Kevin picked his own legs, including PRA lines for Simons and Caldwell-Pope, Maxey and VJ steals, and Jabari Walker 8+ points. The midday refresh and final check didn't run because their scheduled tasks were never created, so the injury report and line here are from Dec 1.",
+ "updated": "2026-12-02T19:15:00-05:00",
  "game": {
   "date": "2026-12-02",
   "tip": "7:00 PM ET",
@@ -95,183 +95,189 @@
   {
    "name": "Props only",
    "legsCount": 9,
+   "fdPrice": 636,
+   "boost": 30,
+   "boosted": 827,
    "legs": [
     {
      "player": "Tyrese Maxey",
      "stat": "pra",
-     "line": 28,
-     "price": null,
-     "priceNote": "price unknown",
-     "tag": "Core",
-     "note": "28+ in 16 of 21 games."
-    },
-    {
-     "player": "Tyrese Maxey",
-     "stat": "tpm",
-     "line": 2,
-     "price": null,
-     "priceNote": "price unknown",
+     "line": 32,
+     "price": -360,
+     "priceNote": "FanDuel slip, 6:59 PM",
      "tag": "Solid",
-     "note": "2+ threes in 16 of 21 games."
+     "note": "32+ in 14 of 21 games; 35 vs Memphis."
     },
     {
-     "player": "Tyrese Maxey",
-     "stat": "ast",
-     "line": 5,
-     "price": null,
-     "priceNote": "price unknown",
-     "tag": "Risky",
-     "note": "5+ assists in 12 of 21 games."
-    },
-    {
-     "player": "VJ Edgecombe",
+     "player": "Anfernee Simons",
      "stat": "pra",
-     "line": 19,
-     "price": null,
-     "priceNote": "price unknown",
-     "tag": "Solid",
-     "note": "19+ in 18 of 21 games."
+     "line": 14,
+     "price": -340,
+     "priceNote": "FanDuel slip, 6:59 PM",
+     "tag": "Risky",
+     "note": "14+ in 8 of 20 games."
     },
     {
-     "player": "VJ Edgecombe",
-     "stat": "tpm",
+     "player": "Kentavious Caldwell-Pope",
+     "stat": "pra",
+     "line": 11,
+     "price": -400,
+     "priceNote": "FanDuel slip, 6:59 PM",
+     "tag": "Risky",
+     "note": "11+ in 10 of 20 games."
+    },
+    {
+     "player": "Tyrese Maxey",
+     "stat": "stl",
      "line": 1,
-     "price": null,
-     "priceNote": "price unknown",
-     "tag": "Core",
-     "note": "1+ three in 18 of 20 games."
+     "price": -280,
+     "priceNote": "FanDuel slip, 6:59 PM",
+     "tag": "Risky",
+     "note": "1+ steal in 13 of 21 games."
     },
     {
      "player": "VJ Edgecombe",
      "stat": "stl",
      "line": 1,
-     "price": null,
-     "priceNote": "price unknown",
-     "tag": "Solid",
+     "price": -390,
+     "priceNote": "FanDuel slip, 6:59 PM",
+     "tag": "Core",
      "note": "1+ steal in 19 of 21 games."
     },
     {
-     "player": "VJ Edgecombe",
-     "stat": "reb",
-     "line": 4,
-     "price": null,
-     "priceNote": "price unknown",
-     "tag": "Solid",
-     "note": "4+ rebounds in 18 of 21 games."
-    },
-    {
-     "player": "Anfernee Simons",
+     "player": "Tyrese Maxey",
      "stat": "tpm",
-     "line": 1,
-     "price": null,
-     "priceNote": "price unknown",
+     "line": 2,
+     "price": -400,
+     "priceNote": "FanDuel slip, 6:59 PM",
      "tag": "Solid",
-     "note": "1+ three in 17 of 21 games."
+     "note": "2+ threes in 16 of 21 games."
     },
     {
      "player": "Kentavious Caldwell-Pope",
      "stat": "tpm",
      "line": 1,
-     "price": null,
-     "priceNote": "price unknown",
+     "price": -500,
+     "priceNote": "FanDuel slip, 6:59 PM",
      "tag": "Solid",
      "note": "1+ three in 17 of 20 games."
+    },
+    {
+     "player": "VJ Edgecombe",
+     "stat": "pra",
+     "line": 25,
+     "price": -340,
+     "priceNote": "FanDuel slip, 6:59 PM",
+     "tag": "Risky",
+     "note": "25+ in 9 of 21 games; 21 to 29 in his last five."
+    },
+    {
+     "player": "Jabari Walker",
+     "stat": "pts",
+     "line": 8,
+     "price": -320,
+     "priceNote": "FanDuel slip, 6:59 PM",
+     "tag": "Risky",
+     "note": "8+ in 0 of 2 logged games (7 and 6)."
     }
    ]
   },
   {
-   "name": "With +9.5",
+   "name": "With +12.5",
    "legsCount": 10,
+   "fdPrice": 705,
+   "boost": 25,
+   "boosted": 881,
    "legs": [
     {
      "player": "Tyrese Maxey",
      "stat": "pra",
-     "line": 28,
-     "price": null,
-     "priceNote": "price unknown",
-     "tag": "Core",
-     "note": "28+ in 16 of 21 games."
-    },
-    {
-     "player": "Tyrese Maxey",
-     "stat": "tpm",
-     "line": 2,
-     "price": null,
-     "priceNote": "price unknown",
+     "line": 32,
+     "price": -360,
+     "priceNote": "FanDuel slip, 6:59 PM",
      "tag": "Solid",
-     "note": "2+ threes in 16 of 21 games."
+     "note": "32+ in 14 of 21 games; 35 vs Memphis."
     },
     {
-     "player": "Tyrese Maxey",
-     "stat": "ast",
-     "line": 5,
-     "price": null,
-     "priceNote": "price unknown",
-     "tag": "Risky",
-     "note": "5+ assists in 12 of 21 games."
-    },
-    {
-     "player": "VJ Edgecombe",
+     "player": "Anfernee Simons",
      "stat": "pra",
-     "line": 19,
-     "price": null,
-     "priceNote": "price unknown",
-     "tag": "Solid",
-     "note": "19+ in 18 of 21 games."
+     "line": 14,
+     "price": -340,
+     "priceNote": "FanDuel slip, 6:59 PM",
+     "tag": "Risky",
+     "note": "14+ in 8 of 20 games."
     },
     {
-     "player": "VJ Edgecombe",
-     "stat": "tpm",
+     "player": "Kentavious Caldwell-Pope",
+     "stat": "pra",
+     "line": 11,
+     "price": -400,
+     "priceNote": "FanDuel slip, 6:59 PM",
+     "tag": "Risky",
+     "note": "11+ in 10 of 20 games."
+    },
+    {
+     "player": "Tyrese Maxey",
+     "stat": "stl",
      "line": 1,
-     "price": null,
-     "priceNote": "price unknown",
-     "tag": "Core",
-     "note": "1+ three in 18 of 20 games."
+     "price": -280,
+     "priceNote": "FanDuel slip, 6:59 PM",
+     "tag": "Risky",
+     "note": "1+ steal in 13 of 21 games."
     },
     {
      "player": "VJ Edgecombe",
      "stat": "stl",
      "line": 1,
-     "price": null,
-     "priceNote": "price unknown",
-     "tag": "Solid",
+     "price": -390,
+     "priceNote": "FanDuel slip, 6:59 PM",
+     "tag": "Core",
      "note": "1+ steal in 19 of 21 games."
     },
     {
-     "player": "VJ Edgecombe",
-     "stat": "reb",
-     "line": 4,
-     "price": null,
-     "priceNote": "price unknown",
-     "tag": "Solid",
-     "note": "4+ rebounds in 18 of 21 games."
-    },
-    {
-     "player": "Anfernee Simons",
+     "player": "Tyrese Maxey",
      "stat": "tpm",
-     "line": 1,
-     "price": null,
-     "priceNote": "price unknown",
+     "line": 2,
+     "price": -400,
+     "priceNote": "FanDuel slip, 6:59 PM",
      "tag": "Solid",
-     "note": "1+ three in 17 of 21 games."
+     "note": "2+ threes in 16 of 21 games."
     },
     {
      "player": "Kentavious Caldwell-Pope",
      "stat": "tpm",
      "line": 1,
-     "price": null,
-     "priceNote": "price unknown",
+     "price": -500,
+     "priceNote": "FanDuel slip, 6:59 PM",
      "tag": "Solid",
      "note": "1+ three in 17 of 20 games."
     },
     {
+     "player": "VJ Edgecombe",
+     "stat": "pra",
+     "line": 25,
+     "price": -340,
+     "priceNote": "FanDuel slip, 6:59 PM",
+     "tag": "Risky",
+     "note": "25+ in 9 of 21 games; 21 to 29 in his last five."
+    },
+    {
+     "player": "Jabari Walker",
+     "stat": "pts",
+     "line": 8,
+     "price": -320,
+     "priceNote": "FanDuel slip, 6:59 PM",
+     "tag": "Risky",
+     "note": "8+ in 0 of 2 logged games (7 and 6)."
+    },
+    {
      "player": "76ers",
      "stat": "spread",
-     "line": 9.5,
-     "price": null,
-     "priceNote": "price unknown",
+     "line": 12.5,
+     "price": -205,
+     "priceNote": "FanDuel slip, 6:59 PM",
      "tag": "Solid",
-     "note": "Sixers +9.5: they can lose by up to 9. Placeholder until a line is posted; the refresh sets it."
+     "note": "Sixers +12.5 (alternate spread): they can lose by up to 12."
     }
    ]
   }
@@ -307,67 +313,93 @@
   }
  ],
  "tuner": [
-  "If the slips come in well short of +1000, Maxey 30+ pts + reb + ast (14 of 21) is the next step up.",
-  "Without LeBron, Maxey has 26 to 46 pts + reb + ast in five games, so 28+ fits.",
-  "Keep Simons at 1+ three: he went 0 for 2 from the field Tuesday and 2+ is a coin flip (10 of 21).",
-  "Set the game line once a spread posts; the +9.5 is a placeholder."
+  "Both slips are placed, so these are reference only.",
+  "Simons 14+ and Caldwell-Pope 11+ pts + reb + ast have each hit in about half their games; those are the swing legs tonight.",
+  "Maxey and VJ steals are new legs; VJ has a steal in 19 of 21 games, Maxey in 13 of 21."
  ],
  "analysis": {
   "game": "2026-12-02",
-  "written": "2026-12-01T22:40:00-05:00",
-  "summary": "A draft built for a night without LeBron, Embiid and Brown, so it leans on Maxey and VJ, who both pick up shots and touches when the stars sit. Every leg except Maxey's assists has hit in at least 16 of 20 or so games. The big unknowns are who plays on the second night of the back-to-back and where the line lands.",
+  "written": "2026-12-02T19:15:00-05:00",
+  "summary": "Kevin built these slips himself, and they're riskier than the draft. Six legs hit in at least 13 of about 20 games, but four have hit in about half their games or fewer: Simons 14+ and Caldwell-Pope 11+ pts + reb + ast, VJ 25+ pts + reb + ast, and Jabari Walker 8+ points. The other big unknown is who plays on the second night of a back-to-back.",
   "slips": {
-   "Props only": "Nine props, seven of them on Maxey and VJ, plus a three each for Simons and Caldwell-Pope.",
-   "With +9.5": "The same nine plus Sixers +9.5; that number is a placeholder until Denver's line posts."
+   "Props only": "Nine props. Maxey and VJ carry five of them, and Simons, Caldwell-Pope and Walker carry the rest.",
+   "With +12.5": "The same nine props plus Sixers +12.5, so the Sixers can lose by up to 12 and the leg still hits."
   },
   "watch": [
    {
+    "kind": "Thin legs",
+    "title": "Four legs near a coin flip",
+    "text": "Simons 14+ (8 of 20), Caldwell-Pope 11+ (10 of 20), VJ 25+ (9 of 21) and Walker 8+ (0 of 2 logged) each need an above-average night.",
+    "legs": [
+     "Simons 14+ pts + reb + ast",
+     "Caldwell-Pope 11+ pts + reb + ast",
+     "VJ 25+ pts + reb + ast",
+     "Walker 8+ points"
+    ],
+    "level": "red"
+   },
+   {
     "kind": "Rest",
     "title": "Second night of a back-to-back",
-    "text": "LeBron and Embiid haven't played both ends of a back-to-back this season. If either plays, the refresh adds his legs from the bench.",
+    "text": "If LeBron and Embiid sit, Simons, Caldwell-Pope and Walker should get more shots and minutes. That's the case these legs are built for.",
     "legs": [
-     "Maxey 5+ assists"
+     "Simons 14+ pts + reb + ast",
+     "Walker 8+ points"
     ],
     "level": "brass"
    },
    {
     "kind": "Overlap",
-    "title": "Seven legs on two players",
-    "text": "Maxey and VJ carry seven legs, so a quiet night from either hurts several legs at once.",
+    "title": "Maxey and VJ carry five legs",
+    "text": "A quiet night from either one hurts several legs at once.",
     "legs": [
-     "Maxey 28+ pts + reb + ast",
-     "VJ 19+ pts + reb + ast",
-     "Maxey 2+ threes"
+     "Maxey 32+ pts + reb + ast",
+     "Maxey 2+ threes",
+     "VJ 25+ pts + reb + ast"
     ],
-    "level": "red"
+    "level": "brass"
    },
    {
     "kind": "Matchup",
     "title": "Denver's defense is middling",
-    "text": "Denver allows 115 points a game, 19th in the league, and has lost two straight on a long road trip.",
+    "text": "Denver allows 115 points a game, 19th in the league, and is on its fourth road game in six days.",
     "legs": [
-     "Maxey 28+ pts + reb + ast",
-     "VJ 19+ pts + reb + ast"
+     "Maxey 32+ pts + reb + ast",
+     "VJ 25+ pts + reb + ast"
     ],
     "level": "good"
-   },
-   {
-    "kind": "Shooting",
-    "title": "Cold night Tuesday",
-    "text": "The Sixers went 6 for 26 from three against Memphis and Simons was 0 for 2 from the field, which is why his leg drops to 1+.",
-    "legs": [
-     "Simons 1+ three",
-     "Caldwell-Pope 1+ three"
-    ],
-    "level": "brass"
    }
   ],
   "legs": [
    {
     "player": "Tyrese Maxey",
     "stat": "pra",
-    "line": 28,
-    "why": "28+ in 16 of 21; 26 to 46 in his five games without LeBron, and 35 vs Memphis."
+    "line": 32,
+    "why": "32+ in 14 of 21; 26 to 46 in his games without LeBron, and 35 vs Memphis."
+   },
+   {
+    "player": "Anfernee Simons",
+    "stat": "pra",
+    "line": 14,
+    "why": "14+ in 8 of 20, ranging from 3 to 24 in his last five. Needs the extra shots he gets if LeBron sits."
+   },
+   {
+    "player": "Kentavious Caldwell-Pope",
+    "stat": "pra",
+    "line": 11,
+    "why": "11+ in 10 of 20; 20 vs Memphis but 6 to 9 in three of the four before that."
+   },
+   {
+    "player": "Tyrese Maxey",
+    "stat": "stl",
+    "line": 1,
+    "why": "1+ steal in 13 of 21, but only 2 of his last 5."
+   },
+   {
+    "player": "VJ Edgecombe",
+    "stat": "stl",
+    "line": 1,
+    "why": "1+ steal in 19 of 21, including 4 of his last 5."
    },
    {
     "player": "Tyrese Maxey",
@@ -376,76 +408,28 @@
     "why": "2+ threes in 16 of 21, including the last three games."
    },
    {
-    "player": "Tyrese Maxey",
-    "stat": "ast",
-    "line": 5,
-    "why": "5+ assists in 12 of 21, but 7 to 9 in three of his last four without LeBron; only 4 vs Memphis."
+    "player": "Kentavious Caldwell-Pope",
+    "stat": "tpm",
+    "line": 1,
+    "why": "1+ three in 17 of 20, and 4 of his last 5."
    },
    {
     "player": "VJ Edgecombe",
     "stat": "pra",
-    "line": 19,
-    "why": "19+ in 18 of 21 and in every game without LeBron (21 to 32); 24 vs Memphis."
+    "line": 25,
+    "why": "25+ in 9 of 21, but 21 to 29 in his last five, and he gets more of the ball without LeBron."
    },
    {
-    "player": "VJ Edgecombe",
-    "stat": "tpm",
-    "line": 1,
-    "why": "1+ three in 18 of 20; he's hit it on every placed slip but went 1 of 5 Tuesday."
-   },
-   {
-    "player": "VJ Edgecombe",
-    "stat": "stl",
-    "line": 1,
-    "why": "1+ steal in 19 of 21; 2 vs Memphis."
-   },
-   {
-    "player": "VJ Edgecombe",
-    "stat": "reb",
-    "line": 4,
-    "why": "4+ rebounds in 18 of 21; 6 vs Memphis."
-   },
-   {
-    "player": "Anfernee Simons",
-    "stat": "tpm",
-    "line": 1,
-    "why": "1+ three in 17 of 21, but 0 in two of his last five, including Tuesday."
-   },
-   {
-    "player": "Kentavious Caldwell-Pope",
-    "stat": "tpm",
-    "line": 1,
-    "why": "1+ three in 17 of 20; 2 in each of his last two logged games."
+    "player": "Jabari Walker",
+    "stat": "pts",
+    "line": 8,
+    "why": "Only two logged games (7 and 6 points). This leg depends on minutes from the frontcourt players resting."
    },
    {
     "player": "76ers",
     "stat": "spread",
-    "line": 9.5,
-    "why": "Placeholder: no line is posted yet. Without LeBron, Embiid and Brown they lost by 38 at Houston, so the refresh will set this from the real number."
-   },
-   {
-    "player": "LeBron James",
-    "stat": "stl",
-    "line": 1,
-    "why": "1+ steal in 12 of 17; only if he plays."
-   },
-   {
-    "player": "Tyrese Maxey",
-    "stat": "stl",
-    "line": 1,
-    "why": "1+ steal in 13 of 21; 2 vs Memphis."
-   },
-   {
-    "player": "VJ Edgecombe",
-    "stat": "ast",
-    "line": 5,
-    "why": "5+ assists in 12 of 21, but 7 in four of his last five."
-   },
-   {
-    "player": "Joel Embiid",
-    "stat": "reb",
-    "line": 7,
-    "why": "7+ in 12 of 16; 11 vs Memphis, but he usually sits back-to-backs."
+    "line": 12.5,
+    "why": "Sixers +12.5: they can lose by up to 12. They are 17-5, and Denver beat them by 28 last March."
    }
   ]
  }
