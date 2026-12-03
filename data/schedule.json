@@ -2,26 +2,22 @@
  "note": "Claude does the research on a schedule. Kevin builds and locks the final slip in FanDuel.",
  "updates": [
   {
-   "when": "2026-12-02T12:40:00-05:00",
+   "when": "2026-12-04T12:40:00-05:00",
    "what": "Refresh the picks",
-   "detail": "Adds FanDuel prices, the injury report and the line, and sets the game-line leg (watch whether LeBron and Embiid play the second night of the back-to-back).",
-   "status": "failed",
-   "result": "Didn't run: the scheduled task was never created (scheduled runs can't create tasks without Kevin's approval)."
+   "detail": "Adds FanDuel prices, the injury report and the line, and sets the game-line leg (watch whether LeBron and Embiid are back). Waiting on Kevin's OK: scheduled runs can't create this task themselves.",
+   "status": "scheduled"
   },
   {
-   "when": "2026-12-02T18:20:00-05:00",
+   "when": "2026-12-04T18:20:00-05:00",
    "what": "Final check before tip",
-   "detail": "Checks the final injury report and starting lineups 40 minutes before tip and swaps any leg whose player is out or limited.",
-   "status": "failed",
-   "result": "Didn't run: the scheduled task was never created (scheduled runs can't create tasks without Kevin's approval)."
+   "detail": "Checks the final injury report and starting lineups 40 minutes before tip and swaps any leg whose player is out or limited. Waiting on Kevin's OK: scheduled runs can't create this task themselves.",
+   "status": "scheduled"
   },
   {
-   "when": "2026-12-02T21:55:00-05:00",
+   "when": "2026-12-04T21:55:00-05:00",
    "what": "Grade the slip",
-   "detail": "Pulls the final box score, grades each leg, and adds the game to the season logs.",
-   "status": "done",
-   "doneAt": "2026-12-02T22:00:00-05:00",
-   "result": "Graded: Sixers won 119-103; both slips missed Caldwell-Pope pts + reb + ast, Maxey 2+ threes and Walker 8+ points."
+   "detail": "Pulls the final box score, grades each leg, adds the game to the season logs, and drafts the next game. Waiting on Kevin's OK: scheduled runs can't create this task themselves.",
+   "status": "scheduled"
   }
  ]
 }
