@@ -1,7 +1,7 @@
 {
- "status": "final",
- "statusNote": "Kevin placed two slips at 6:59 PM. Props only (9 legs) is +636, boosted 30% to +827. With +12.5 (the same 9 plus Sixers +12.5) is +705, boosted 25% to +881. Neither slip matches the draft: Kevin picked his own legs, including PRA lines for Simons and Caldwell-Pope, Maxey and VJ steals, and Jabari Walker 8+ points. The midday refresh and final check didn't run because their scheduled tasks were never created, so the injury report and line here are from Dec 1.",
- "updated": "2026-12-02T19:15:00-05:00",
+ "status": "graded",
+ "statusNote": "Final: Sixers 119, Denver 103, without LeBron, Embiid and Brown. Props only: 6 of 9, lost on Caldwell-Pope 11+ pts + reb + ast (10), Maxey 2+ threes (1) and Walker 8+ points (6). With +12.5: same three misses, 7 of 10; the Sixers won by 16. Everything else hit: Maxey 44 pts + reb + ast with 4 steals, VJ 33 with 5 threes and 2 steals, Simons exactly 14, and Caldwell-Pope 2 threes.",
+ "updated": "2026-12-02T22:00:00-05:00",
  "game": {
   "date": "2026-12-02",
   "tip": "7:00 PM ET",
@@ -106,7 +106,9 @@
      "price": -360,
      "priceNote": "FanDuel slip, 6:59 PM",
      "tag": "Solid",
-     "note": "32+ in 14 of 21 games; 35 vs Memphis."
+     "note": "32+ in 14 of 21 games; 35 vs Memphis.",
+     "actual": 44,
+     "hit": true
     },
     {
      "player": "Anfernee Simons",
@@ -115,7 +117,9 @@
      "price": -340,
      "priceNote": "FanDuel slip, 6:59 PM",
      "tag": "Risky",
-     "note": "14+ in 8 of 20 games."
+     "note": "14+ in 8 of 20 games.",
+     "actual": 14,
+     "hit": true
     },
     {
      "player": "Kentavious Caldwell-Pope",
@@ -124,7 +128,9 @@
      "price": -400,
      "priceNote": "FanDuel slip, 6:59 PM",
      "tag": "Risky",
-     "note": "11+ in 10 of 20 games."
+     "note": "11+ in 10 of 20 games.",
+     "actual": 10,
+     "hit": false
     },
     {
      "player": "Tyrese Maxey",
@@ -133,7 +139,9 @@
      "price": -280,
      "priceNote": "FanDuel slip, 6:59 PM",
      "tag": "Risky",
-     "note": "1+ steal in 13 of 21 games."
+     "note": "1+ steal in 13 of 21 games.",
+     "actual": 4,
+     "hit": true
     },
     {
      "player": "VJ Edgecombe",
@@ -142,7 +150,9 @@
      "price": -390,
      "priceNote": "FanDuel slip, 6:59 PM",
      "tag": "Core",
-     "note": "1+ steal in 19 of 21 games."
+     "note": "1+ steal in 19 of 21 games.",
+     "actual": 2,
+     "hit": true
     },
     {
      "player": "Tyrese Maxey",
@@ -151,7 +161,9 @@
      "price": -400,
      "priceNote": "FanDuel slip, 6:59 PM",
      "tag": "Solid",
-     "note": "2+ threes in 16 of 21 games."
+     "note": "2+ threes in 16 of 21 games.",
+     "actual": 1,
+     "hit": false
     },
     {
      "player": "Kentavious Caldwell-Pope",
@@ -160,7 +172,9 @@
      "price": -500,
      "priceNote": "FanDuel slip, 6:59 PM",
      "tag": "Solid",
-     "note": "1+ three in 17 of 20 games."
+     "note": "1+ three in 17 of 20 games.",
+     "actual": 2,
+     "hit": true
     },
     {
      "player": "VJ Edgecombe",
@@ -169,7 +183,9 @@
      "price": -340,
      "priceNote": "FanDuel slip, 6:59 PM",
      "tag": "Risky",
-     "note": "25+ in 9 of 21 games; 21 to 29 in his last five."
+     "note": "25+ in 9 of 21 games; 21 to 29 in his last five.",
+     "actual": 33,
+     "hit": true
     },
     {
      "player": "Jabari Walker",
@@ -178,7 +194,9 @@
      "price": -320,
      "priceNote": "FanDuel slip, 6:59 PM",
      "tag": "Risky",
-     "note": "8+ in 0 of 2 logged games (7 and 6)."
+     "note": "8+ in 0 of 2 logged games (7 and 6).",
+     "actual": 6,
+     "hit": false
     }
    ]
   },
@@ -196,7 +214,9 @@
      "price": -360,
      "priceNote": "FanDuel slip, 6:59 PM",
      "tag": "Solid",
-     "note": "32+ in 14 of 21 games; 35 vs Memphis."
+     "note": "32+ in 14 of 21 games; 35 vs Memphis.",
+     "actual": 44,
+     "hit": true
     },
     {
      "player": "Anfernee Simons",
@@ -205,7 +225,9 @@
      "price": -340,
      "priceNote": "FanDuel slip, 6:59 PM",
      "tag": "Risky",
-     "note": "14+ in 8 of 20 games."
+     "note": "14+ in 8 of 20 games.",
+     "actual": 14,
+     "hit": true
     },
     {
      "player": "Kentavious Caldwell-Pope",
@@ -214,7 +236,9 @@
      "price": -400,
      "priceNote": "FanDuel slip, 6:59 PM",
      "tag": "Risky",
-     "note": "11+ in 10 of 20 games."
+     "note": "11+ in 10 of 20 games.",
+     "actual": 10,
+     "hit": false
     },
     {
      "player": "Tyrese Maxey",
@@ -223,7 +247,9 @@
      "price": -280,
      "priceNote": "FanDuel slip, 6:59 PM",
      "tag": "Risky",
-     "note": "1+ steal in 13 of 21 games."
+     "note": "1+ steal in 13 of 21 games.",
+     "actual": 4,
+     "hit": true
     },
     {
      "player": "VJ Edgecombe",
@@ -232,7 +258,9 @@
      "price": -390,
      "priceNote": "FanDuel slip, 6:59 PM",
      "tag": "Core",
-     "note": "1+ steal in 19 of 21 games."
+     "note": "1+ steal in 19 of 21 games.",
+     "actual": 2,
+     "hit": true
     },
     {
      "player": "Tyrese Maxey",
@@ -241,7 +269,9 @@
      "price": -400,
      "priceNote": "FanDuel slip, 6:59 PM",
      "tag": "Solid",
-     "note": "2+ threes in 16 of 21 games."
+     "note": "2+ threes in 16 of 21 games.",
+     "actual": 1,
+     "hit": false
     },
     {
      "player": "Kentavious Caldwell-Pope",
@@ -250,7 +280,9 @@
      "price": -500,
      "priceNote": "FanDuel slip, 6:59 PM",
      "tag": "Solid",
-     "note": "1+ three in 17 of 20 games."
+     "note": "1+ three in 17 of 20 games.",
+     "actual": 2,
+     "hit": true
     },
     {
      "player": "VJ Edgecombe",
@@ -259,7 +291,9 @@
      "price": -340,
      "priceNote": "FanDuel slip, 6:59 PM",
      "tag": "Risky",
-     "note": "25+ in 9 of 21 games; 21 to 29 in his last five."
+     "note": "25+ in 9 of 21 games; 21 to 29 in his last five.",
+     "actual": 33,
+     "hit": true
     },
     {
      "player": "Jabari Walker",
@@ -268,7 +302,9 @@
      "price": -320,
      "priceNote": "FanDuel slip, 6:59 PM",
      "tag": "Risky",
-     "note": "8+ in 0 of 2 logged games (7 and 6)."
+     "note": "8+ in 0 of 2 logged games (7 and 6).",
+     "actual": 6,
+     "hit": false
     },
     {
      "player": "76ers",
@@ -277,7 +313,9 @@
      "price": -205,
      "priceNote": "FanDuel slip, 6:59 PM",
      "tag": "Solid",
-     "note": "Sixers +12.5 (alternate spread): they can lose by up to 12."
+     "note": "Sixers +12.5 (alternate spread): they can lose by up to 12.",
+     "actual": 16,
+     "hit": true
     }
    ]
   }

@@ -19,7 +19,9 @@
    "when": "2026-12-02T21:55:00-05:00",
    "what": "Grade the slip",
    "detail": "Pulls the final box score, grades each leg, and adds the game to the season logs.",
-   "status": "scheduled"
+   "status": "done",
+   "doneAt": "2026-12-02T22:00:00-05:00",
+   "result": "Graded: Sixers won 119-103; both slips missed Caldwell-Pope pts + reb + ast, Maxey 2+ threes and Walker 8+ points."
   }
  ]
 }

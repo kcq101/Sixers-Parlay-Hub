@@ -2399,6 +2399,165 @@
     }
    ],
    "note": "Went 9 of 10 in a 103-97 win; the only miss was Simons 2+ threes (0 on 0-of-2 shooting)."
+  },
+  {
+   "date": "2026-12-02",
+   "opp": "DEN",
+   "home": true,
+   "final": "W 119-103",
+   "label": "props only",
+   "price": 636,
+   "boost": 30,
+   "boosted": 827,
+   "legs": [
+    {
+     "player": "Tyrese Maxey",
+     "stat": "pra",
+     "line": 32,
+     "actual": 44,
+     "hit": true
+    },
+    {
+     "player": "Anfernee Simons",
+     "stat": "pra",
+     "line": 14,
+     "actual": 14,
+     "hit": true
+    },
+    {
+     "player": "Kentavious Caldwell-Pope",
+     "stat": "pra",
+     "line": 11,
+     "actual": 10,
+     "hit": false
+    },
+    {
+     "player": "Tyrese Maxey",
+     "stat": "stl",
+     "line": 1,
+     "actual": 4,
+     "hit": true
+    },
+    {
+     "player": "VJ Edgecombe",
+     "stat": "stl",
+     "line": 1,
+     "actual": 2,
+     "hit": true
+    },
+    {
+     "player": "Tyrese Maxey",
+     "stat": "tpm",
+     "line": 2,
+     "actual": 1,
+     "hit": false
+    },
+    {
+     "player": "Kentavious Caldwell-Pope",
+     "stat": "tpm",
+     "line": 1,
+     "actual": 2,
+     "hit": true
+    },
+    {
+     "player": "VJ Edgecombe",
+     "stat": "pra",
+     "line": 25,
+     "actual": 33,
+     "hit": true
+    },
+    {
+     "player": "Jabari Walker",
+     "stat": "pts",
+     "line": 8,
+     "actual": 6,
+     "hit": false
+    }
+   ],
+   "note": "Went 6 of 9 in a 119-103 win without LeBron, Embiid and Brown; missed Caldwell-Pope 11+ pts + reb + ast (10), Maxey 2+ threes (1) and Walker 8+ points (6)."
+  },
+  {
+   "date": "2026-12-02",
+   "opp": "DEN",
+   "home": true,
+   "final": "W 119-103",
+   "label": "with +12.5",
+   "price": 705,
+   "boost": 25,
+   "boosted": 881,
+   "legs": [
+    {
+     "player": "Tyrese Maxey",
+     "stat": "pra",
+     "line": 32,
+     "actual": 44,
+     "hit": true
+    },
+    {
+     "player": "Anfernee Simons",
+     "stat": "pra",
+     "line": 14,
+     "actual": 14,
+     "hit": true
+    },
+    {
+     "player": "Kentavious Caldwell-Pope",
+     "stat": "pra",
+     "line": 11,
+     "actual": 10,
+     "hit": false
+    },
+    {
+     "player": "Tyrese Maxey",
+     "stat": "stl",
+     "line": 1,
+     "actual": 4,
+     "hit": true
+    },
+    {
+     "player": "VJ Edgecombe",
+     "stat": "stl",
+     "line": 1,
+     "actual": 2,
+     "hit": true
+    },
+    {
+     "player": "Tyrese Maxey",
+     "stat": "tpm",
+     "line": 2,
+     "actual": 1,
+     "hit": false
+    },
+    {
+     "player": "Kentavious Caldwell-Pope",
+     "stat": "tpm",
+     "line": 1,
+     "actual": 2,
+     "hit": true
+    },
+    {
+     "player": "VJ Edgecombe",
+     "stat": "pra",
+     "line": 25,
+     "actual": 33,
+     "hit": true
+    },
+    {
+     "player": "Jabari Walker",
+     "stat": "pts",
+     "line": 8,
+     "actual": 6,
+     "hit": false
+    },
+    {
+     "player": "76ers",
+     "stat": "spread",
+     "line": 12.5,
+     "actual": 16,
+     "hit": true
+    }
+   ],
+   "note": "Went 7 of 10 in a 119-103 win without LeBron, Embiid and Brown; missed Caldwell-Pope 11+ pts + reb + ast (10), Maxey 2+ threes (1) and Walker 8+ points (6). The +12.5 covered (won by 16)."
   }
  ]
 }
