@@ -4,19 +4,19 @@
   {
    "when": "2026-12-04T12:40:00-05:00",
    "what": "Refresh the picks",
-   "detail": "Adds FanDuel prices, the injury report and the line, and sets the game-line leg (watch whether LeBron and Embiid are back). Waiting on Kevin's OK: scheduled runs can't create this task themselves.",
+   "detail": "Adds FanDuel prices, the injury report and the line, and sets the game-line leg (watch whether LeBron and Embiid are back).",
    "status": "scheduled"
   },
   {
    "when": "2026-12-04T18:20:00-05:00",
    "what": "Final check before tip",
-   "detail": "Checks the final injury report and starting lineups 40 minutes before tip and swaps any leg whose player is out or limited. Waiting on Kevin's OK: scheduled runs can't create this task themselves.",
+   "detail": "Checks the final injury report and starting lineups 40 minutes before tip and swaps any leg whose player is out or limited.",
    "status": "scheduled"
   },
   {
    "when": "2026-12-04T21:55:00-05:00",
    "what": "Grade the slip",
-   "detail": "Pulls the final box score, grades each leg, adds the game to the season logs, and drafts the next game. Waiting on Kevin's OK: scheduled runs can't create this task themselves.",
+   "detail": "Pulls the final box score, grades each leg, adds the game to the season logs, and drafts the next game.",
    "status": "scheduled"
   }
  ]
