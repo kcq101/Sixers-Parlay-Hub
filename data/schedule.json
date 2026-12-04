@@ -13,7 +13,9 @@
    "when": "2026-12-04T18:20:00-05:00",
    "what": "Final check before tip",
    "detail": "Checks the final injury report and starting lineups 40 minutes before tip and swaps any leg whose player is out or limited.",
-   "status": "scheduled"
+   "status": "done",
+   "doneAt": "2026-12-04T18:25:00-05:00",
+   "result": "LeBron and Embiid confirmed off the injury report, Brown out; no swaps, slips marked final."
   },
   {
    "when": "2026-12-04T21:55:00-05:00",

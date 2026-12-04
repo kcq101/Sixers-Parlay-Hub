@@ -1,7 +1,7 @@
 {
- "status": "draft",
- "statusNote": "Refreshed Fri Dec 4, 12:50 PM. LeBron and Embiid are back (neither is on the official report); Brown and Wade are still out, so no swaps were needed. The line moved from Sixers -1.5 to -2.5 at FanDuel (moneyline -120, total 227.5). No book has posted prices for our milestone legs yet (only main lines such as Maxey 24.5 points and VJ 1.5 threes at BetMGM), so every leg still shows 'price unknown'; check them in the FanDuel app. Final check runs at 6:20 PM.",
- "updated": "2026-12-04T12:50:00-05:00",
+ "status": "final",
+ "statusNote": "Final check Fri Dec 4, 6:25 PM. LeBron and Embiid are off Friday's injury report (confirmed 4:42 and 5:28 PM) and no minutes limit has been reported; Brown and Wade are out, and Atlanta is still without McCollum, Gueye and Newell. No swaps needed, so both slips are final as drafted. No official starting lineups were posted yet; the expected Sixers five is Maxey, Edgecombe, Caldwell-Pope, LeBron and Embiid. The last FanDuel line we confirmed was Sixers -2.5 (12:45 PM); one odds board now shows about -1, so check the app. Milestone-leg prices still weren't posted anywhere, so legs show 'price unknown'.",
+ "updated": "2026-12-04T18:25:00-05:00",
  "game": {
   "date": "2026-12-04",
   "tip": "7:00 PM ET",
@@ -14,7 +14,7 @@
    "ATL": "13-8"
   },
   "spread": "Sixers -2.5",
-  "line": "FanDuel: Sixers -2.5 (+106), moneyline Sixers -120, total 227.5 (via Optimal-bet odds board). Most books -2.5; Caesars and bet365 -1.5; BetMGM moneyline -118 with total 226.5 (BetMGM, 9:30 AM). Checked 12:45 PM Dec 4.",
+  "line": "FanDuel: Sixers -2.5 (+106), moneyline Sixers -120, total 227.5 (via Optimal-bet odds board). Most books -2.5; Caesars and bet365 -1.5; BetMGM moneyline -118 with total 226.5 (BetMGM, 9:30 AM). Checked 12:45 PM Dec 4. Final check 6:25 PM: couldn't reconfirm FanDuel; one odds board (book not named) shows Sixers -1, moneyline -105, total 226.",
   "lastMeeting": "Atlanta won 125-116 on March 7, 2026; first meeting this season.",
   "notes": [
    "The Sixers (18-5) crushed Denver 119-103 on Wednesday without LeBron, Embiid and Brown; Maxey had 26 points, 11 rebounds and 7 assists.",
@@ -28,13 +28,13 @@
    "team": "PHI",
    "player": "Jaylen Brown",
    "status": "Out",
-   "note": "left hamstring management; fifth straight game missed"
+   "note": "left hamstring management; ruled out Friday"
   },
   {
    "team": "PHI",
    "player": "Dean Wade",
    "status": "Out",
-   "note": "left hamstring management"
+   "note": "left hamstring management; ruled out Friday"
   },
   {
    "team": "PHI",
@@ -46,19 +46,19 @@
    "team": "PHI",
    "player": "LeBron James",
    "status": "Available",
-   "note": "not on Thursday's official report after resting Wednesday (lower back); no minutes limit reported"
+   "note": "off Friday's official report (back); no minutes limit reported"
   },
   {
    "team": "PHI",
    "player": "Joel Embiid",
    "status": "Available",
-   "note": "not on Thursday's official report after resting Wednesday (right foot); no minutes limit reported"
+   "note": "off Friday's official report (foot); no minutes limit reported"
   },
   {
    "team": "PHI",
    "player": "Dominick Barlow",
    "status": "Available",
-   "note": "expected back after sitting Wednesday (low back)"
+   "note": "reported off Friday's report (back); one injury list still shows day-to-day"
   },
   {
    "team": "ATL",
