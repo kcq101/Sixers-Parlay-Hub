@@ -1,7 +1,7 @@
 {
  "status": "draft",
- "statusNote": "Draft written after the Denver game, Dec 2 at 10:00 PM. It assumes LeBron and Embiid are back after two nights off (they sat Wednesday's back-to-back) and Brown is still out. Only an early line is posted and there are no prop prices yet; the refresh runs Friday at 12:40 PM and sets prices, the injury report and the game-line leg.",
- "updated": "2026-12-02T22:00:00-05:00",
+ "statusNote": "Refreshed Fri Dec 4, 12:50 PM. LeBron and Embiid are back (neither is on the official report); Brown and Wade are still out, so no swaps were needed. The line moved from Sixers -1.5 to -2.5 at FanDuel (moneyline -120, total 227.5). No book has posted prices for our milestone legs yet (only main lines such as Maxey 24.5 points and VJ 1.5 threes at BetMGM), so every leg still shows 'price unknown'; check them in the FanDuel app. Final check runs at 6:20 PM.",
+ "updated": "2026-12-04T12:50:00-05:00",
  "game": {
   "date": "2026-12-04",
   "tip": "7:00 PM ET",
@@ -11,16 +11,16 @@
   "venue": "State Farm Arena",
   "records": {
    "PHI": "18-5",
-   "ATL": "13-7"
+   "ATL": "13-8"
   },
-  "spread": "Sixers -1.5",
-  "line": "Early line: Sixers -1.5, total 228.5, moneyline Sixers -112 (FanDuel Research, checked 10:00 PM Dec 2). bet365 has -1.5 and 229.5.",
+  "spread": "Sixers -2.5",
+  "line": "FanDuel: Sixers -2.5 (+106), moneyline Sixers -120, total 227.5 (via Optimal-bet odds board). Most books -2.5; Caesars and bet365 -1.5; BetMGM moneyline -118 with total 226.5 (BetMGM, 9:30 AM). Checked 12:45 PM Dec 4.",
   "lastMeeting": "Atlanta won 125-116 on March 7, 2026; first meeting this season.",
   "notes": [
    "The Sixers (18-5) crushed Denver 119-103 on Wednesday without LeBron, Embiid and Brown; Maxey had 26 points, 11 rebounds and 7 assists.",
-   "Atlanta (13-7) had won six straight before losing 105-100 at Miami on Dec 1.",
+   "Atlanta (13-8) has lost two straight, at Miami and at home to Indiana.",
    "The Hawks play at the fastest pace in the league and rank 5th in defensive rating.",
-   "Atlanta has won the last six meetings, including all four last season."
+   "It's an NBA Cup quarterfinal, and Atlanta has won the last six meetings; a win sends the Sixers to the semifinals."
   ]
  },
  "injuries": [
@@ -28,7 +28,7 @@
    "team": "PHI",
    "player": "Jaylen Brown",
    "status": "Out",
-   "note": "left hamstring management; has missed the last four games"
+   "note": "left hamstring management; fifth straight game missed"
   },
   {
    "team": "PHI",
@@ -45,20 +45,20 @@
   {
    "team": "PHI",
    "player": "LeBron James",
-   "status": "Watch",
-   "note": "lower back management; sat Wednesday's back-to-back, played Tuesday"
+   "status": "Available",
+   "note": "not on Thursday's official report after resting Wednesday (lower back); no minutes limit reported"
   },
   {
    "team": "PHI",
    "player": "Joel Embiid",
-   "status": "Watch",
-   "note": "right foot management; sat Wednesday's back-to-back, played Tuesday"
+   "status": "Available",
+   "note": "not on Thursday's official report after resting Wednesday (right foot); no minutes limit reported"
   },
   {
    "team": "PHI",
    "player": "Dominick Barlow",
-   "status": "Watch",
-   "note": "low back; sat Wednesday"
+   "status": "Available",
+   "note": "expected back after sitting Wednesday (low back)"
   },
   {
    "team": "ATL",
@@ -80,9 +80,9 @@
   },
   {
    "team": "ATL",
-   "player": "Jock Landale",
-   "status": "Out",
-   "note": "listed out by Statz"
+   "player": "Henri Veesaar",
+   "status": "Out for season",
+   "note": "ACL"
   }
  ],
  "slips": [
@@ -265,7 +265,7 @@
      "price": null,
      "priceNote": "price unknown",
      "tag": "Solid",
-     "note": "Sixers +4.5: they can lose by up to 4. The early line is Sixers -1.5; the refresh checks it."
+     "note": "Sixers +4.5: they can lose by up to 4. FanDuel has the Sixers -2.5, so this leaves a 7-point cushion."
     }
    ]
   }
@@ -289,14 +289,14 @@
    "player": "Joel Embiid",
    "stat": "reb",
    "line": 7,
-   "effect": "Only if Embiid plays; swap for Maxey 22+ points. Tagged Risky.",
+   "effect": "Embiid is playing; swap for Maxey 22+ points if you want him in. Tagged Risky.",
    "note": "7+ in 12 of 16; 11 in each of his last two."
   },
   {
    "player": "Jaylen Brown",
    "stat": "pra",
    "line": 25,
-   "effect": "Only if Brown returns with no minutes limit; swap for LeBron 25+ pts + reb + ast.",
+   "effect": "Out tonight (hamstring); not usable.",
    "note": "25+ in 12 of 16; 11 for 11 on our slips."
   }
  ],
@@ -304,34 +304,34 @@
   "If the slips come in well short of +1000, Maxey 30+ pts + reb + ast (15 of 22) is the next step up.",
   "Atlanta ranks 5th in defensive rating, so the lines stay at their usual levels instead of nudging up.",
   "Maxey made only 1 three against Denver; 2+ is 16 of 22, 3+ just 10 of 22, so keep it at 2+.",
-  "The +4.5 fits a near pick'em; the refresh sets it once the spread settles."
+  "The line moved to Sixers -2.5. If the +4.5 leg prices shorter than -550, Sixers +2.5 or the moneyline (FanDuel -120) are the alternatives; the +4.5 stays for now since Atlanta has won six straight meetings."
  ],
  "analysis": {
   "game": "2026-12-04",
-  "written": "2026-12-02T22:00:00-05:00",
-  "summary": "A draft built for LeBron's return after two nights off: three legs each on Maxey and VJ, two on LeBron and a Caldwell-Pope three. Every leg has hit in at least 12 of 17 games, most in 16 or more. The main risks are LeBron's back and a good Atlanta defense that has beaten the Sixers six straight times.",
+  "written": "2026-12-04T12:50:00-05:00",
+  "summary": "LeBron and Embiid are both back, so the slip is built as planned: three legs each on Maxey and VJ, two on LeBron and a Caldwell-Pope three. Every leg has hit in at least 12 of 17 games, most in 16 or more. The main risks are Atlanta's top-5 defense and Embiid's return taking some of Maxey's touches.",
   "slips": {
    "Props only": "Nine props: Maxey and VJ carry six, LeBron two and Caldwell-Pope one.",
-   "With +4.5": "The same nine plus Sixers +4.5, so they can lose by up to 4 in a game priced near a pick'em."
+   "With +4.5": "The same nine plus Sixers +4.5; with the Sixers now 2.5-point favorites, it only misses if they lose by 5 or more."
   },
   "watch": [
    {
-    "kind": "Injury",
-    "title": "LeBron's back",
-    "text": "LeBron sat Wednesday's back-to-back for back management. If he's out Friday, both of his legs come off for bench swaps.",
-    "legs": [
-     "LeBron 25+ pts + reb + ast",
-     "LeBron 1+ steal"
-    ],
-    "level": "red"
-   },
-   {
     "kind": "Matchup",
     "title": "Atlanta defends well",
-    "text": "The Hawks rank 5th in defensive rating, so these lines stay at the usual levels. Their league-best pace helps the counting stats.",
+    "text": "The Hawks rank 5th in defensive rating, so the lines stay at their usual levels. Their league-best pace helps the counting stats.",
     "legs": [
      "Maxey 28+ pts + reb + ast",
      "Maxey 22+ points",
+     "VJ 18+ pts + reb + ast"
+    ],
+    "level": "brass"
+   },
+   {
+    "kind": "Usage",
+    "title": "Embiid is back",
+    "text": "Maxey and VJ piled up numbers in the games Embiid missed. With him back, their shots and rebounds may dip a little.",
+    "legs": [
+     "Maxey 28+ pts + reb + ast",
      "VJ 18+ pts + reb + ast"
     ],
     "level": "brass"
@@ -348,12 +348,12 @@
     "level": "brass"
    },
    {
-    "kind": "Form",
-    "title": "VJ is rolling",
-    "text": "VJ had 26 points with 5 threes against Denver and has 21 or more pts + reb + ast in each of his last five.",
+    "kind": "Rest",
+    "title": "Fresh legs for LeBron",
+    "text": "LeBron and Embiid rested Wednesday and neither is on the injury report, so no minutes limit is expected.",
     "legs": [
-     "VJ 18+ pts + reb + ast",
-     "VJ 1+ three"
+     "LeBron 25+ pts + reb + ast",
+     "LeBron 1+ steal"
     ],
     "level": "good"
    }
@@ -399,7 +399,7 @@
     "player": "LeBron James",
     "stat": "pra",
     "line": 25,
-    "why": "25+ in 15 of 17, and 32 to 47 in his last five games played."
+    "why": "25+ in 15 of 17, and 32 to 47 in his last five games played; rested Wednesday."
    },
    {
     "player": "LeBron James",
@@ -417,7 +417,7 @@
     "player": "76ers",
     "stat": "spread",
     "line": 4.5,
-    "why": "An early line near a pick'em (Sixers -1.5). +4.5 covers a close loss; Atlanta has won the last six meetings."
+    "why": "FanDuel has the Sixers -2.5, so +4.5 gives a 7-point cushion; Atlanta has won the last six meetings."
    },
    {
     "player": "VJ Edgecombe",
@@ -435,13 +435,13 @@
     "player": "Joel Embiid",
     "stat": "reb",
     "line": 7,
-    "why": "7+ in 12 of 16 and 11 in each of his last two; tagged Risky per the playbook."
+    "why": "7+ in 12 of 16 and 11 in each of his last two; he's back tonight. Tagged Risky per the playbook."
    },
    {
     "player": "Jaylen Brown",
     "stat": "pra",
     "line": 25,
-    "why": "25+ in 12 of 16 and 11 for 11 on our slips, but he has missed four straight with a hamstring."
+    "why": "25+ in 12 of 16 and 11 for 11 on our slips, but he's out again tonight (hamstring)."
    }
   ]
  }
