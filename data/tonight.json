@@ -1,7 +1,7 @@
 {
- "status": "final",
- "statusNote": "Kevin placed both slips just before tip. Props only (9 legs) is +577, with an effective 17% profit boost to +673. With moneyline is the same 9 props plus the Sixers moneyline (-108) at +811, with no boost. Neither slip matches the draft. Kevin picked his own legs: Maxey 29+, LeBron 27+ and VJ 19+ pts + reb + ast, Maxey and VJ steals, Maxey 2+ threes, LeBron and Caldwell-Pope threes and Embiid 7+ rebounds. Final check at 6:25 PM: LeBron and Embiid off the injury report, Brown and Wade out.",
- "updated": "2026-12-04T19:40:00-05:00",
+ "status": "graded",
+ "statusNote": "Final: Hawks 107, Sixers 98 (NBA Cup quarterfinal; the Sixers are out). Props only went 7 of 9: Maxey had a rough night (15 pts, 0 of 6 from three), missing his 29+ pts + reb + ast (23) and 2+ threes (0); everything else hit, with LeBron at 28 pts and 5 threes. With moneyline went 7 of 10: the same two Maxey misses plus the moneyline (lost by 9). Next game: the NBA adds one game on Dec 7, 9 or 10 for each quarterfinal loser, and it isn't posted yet, so the next draft comes from the daily check once it is.",
+ "updated": "2026-12-04T22:30:00-05:00",
  "game": {
   "date": "2026-12-04",
   "tip": "7:00 PM ET",
@@ -100,7 +100,9 @@
      "price": -420,
      "priceNote": "FanDuel slip, 7:10 PM",
      "tag": "Core",
-     "note": "29+ in 17 of 22 games."
+     "note": "29+ in 17 of 22 games.",
+     "actual": 23,
+     "hit": false
     },
     {
      "player": "LeBron James",
@@ -109,7 +111,9 @@
      "price": -470,
      "priceNote": "FanDuel slip, 7:10 PM",
      "tag": "Solid",
-     "note": "27+ in 14 of 17 games."
+     "note": "27+ in 14 of 17 games.",
+     "actual": 36,
+     "hit": true
     },
     {
      "player": "VJ Edgecombe",
@@ -118,7 +122,9 @@
      "price": -450,
      "priceNote": "FanDuel slip, 7:10 PM",
      "tag": "Solid",
-     "note": "19+ in 19 of 22 games."
+     "note": "19+ in 19 of 22 games.",
+     "actual": 27,
+     "hit": true
     },
     {
      "player": "VJ Edgecombe",
@@ -127,7 +133,9 @@
      "price": -500,
      "priceNote": "FanDuel slip, 7:10 PM",
      "tag": "Core",
-     "note": "1+ steal in 20 of 22 games."
+     "note": "1+ steal in 20 of 22 games.",
+     "actual": 1,
+     "hit": true
     },
     {
      "player": "Tyrese Maxey",
@@ -136,7 +144,9 @@
      "price": -400,
      "priceNote": "FanDuel slip, 7:10 PM",
      "tag": "Risky",
-     "note": "1+ steal in 14 of 22 games."
+     "note": "1+ steal in 14 of 22 games.",
+     "actual": 3,
+     "hit": true
     },
     {
      "player": "Tyrese Maxey",
@@ -145,7 +155,9 @@
      "price": -250,
      "priceNote": "FanDuel slip, 7:10 PM",
      "tag": "Solid",
-     "note": "2+ threes in 16 of 22 games."
+     "note": "2+ threes in 16 of 22 games.",
+     "actual": 0,
+     "hit": false
     },
     {
      "player": "LeBron James",
@@ -154,7 +166,9 @@
      "price": -400,
      "priceNote": "FanDuel slip, 7:10 PM",
      "tag": "Solid",
-     "note": "1+ three in 11 of 17 games."
+     "note": "1+ three in 11 of 17 games.",
+     "actual": 5,
+     "hit": true
     },
     {
      "player": "Kentavious Caldwell-Pope",
@@ -163,7 +177,9 @@
      "price": -245,
      "priceNote": "FanDuel slip, 7:10 PM",
      "tag": "Solid",
-     "note": "1+ three in 18 of 21 games."
+     "note": "1+ three in 18 of 21 games.",
+     "actual": 1,
+     "hit": true
     },
     {
      "player": "Joel Embiid",
@@ -172,7 +188,9 @@
      "price": -550,
      "priceNote": "FanDuel slip, 7:10 PM",
      "tag": "Risky",
-     "note": "7+ in 12 of 16 games."
+     "note": "7+ in 12 of 16 games.",
+     "actual": 7,
+     "hit": true
     }
    ]
   },
@@ -190,7 +208,9 @@
      "price": -420,
      "priceNote": "FanDuel slip, 7:10 PM",
      "tag": "Core",
-     "note": "29+ in 17 of 22 games."
+     "note": "29+ in 17 of 22 games.",
+     "actual": 23,
+     "hit": false
     },
     {
      "player": "LeBron James",
@@ -199,7 +219,9 @@
      "price": -470,
      "priceNote": "FanDuel slip, 7:10 PM",
      "tag": "Solid",
-     "note": "27+ in 14 of 17 games."
+     "note": "27+ in 14 of 17 games.",
+     "actual": 36,
+     "hit": true
     },
     {
      "player": "VJ Edgecombe",
@@ -208,7 +230,9 @@
      "price": -450,
      "priceNote": "FanDuel slip, 7:10 PM",
      "tag": "Solid",
-     "note": "19+ in 19 of 22 games."
+     "note": "19+ in 19 of 22 games.",
+     "actual": 27,
+     "hit": true
     },
     {
      "player": "VJ Edgecombe",
@@ -217,7 +241,9 @@
      "price": -500,
      "priceNote": "FanDuel slip, 7:10 PM",
      "tag": "Core",
-     "note": "1+ steal in 20 of 22 games."
+     "note": "1+ steal in 20 of 22 games.",
+     "actual": 1,
+     "hit": true
     },
     {
      "player": "Tyrese Maxey",
@@ -226,7 +252,9 @@
      "price": -400,
      "priceNote": "FanDuel slip, 7:10 PM",
      "tag": "Risky",
-     "note": "1+ steal in 14 of 22 games."
+     "note": "1+ steal in 14 of 22 games.",
+     "actual": 3,
+     "hit": true
     },
     {
      "player": "Tyrese Maxey",
@@ -235,7 +263,9 @@
      "price": -250,
      "priceNote": "FanDuel slip, 7:10 PM",
      "tag": "Solid",
-     "note": "2+ threes in 16 of 22 games."
+     "note": "2+ threes in 16 of 22 games.",
+     "actual": 0,
+     "hit": false
     },
     {
      "player": "LeBron James",
@@ -244,7 +274,9 @@
      "price": -400,
      "priceNote": "FanDuel slip, 7:10 PM",
      "tag": "Solid",
-     "note": "1+ three in 11 of 17 games."
+     "note": "1+ three in 11 of 17 games.",
+     "actual": 5,
+     "hit": true
     },
     {
      "player": "Kentavious Caldwell-Pope",
@@ -253,7 +285,9 @@
      "price": -245,
      "priceNote": "FanDuel slip, 7:10 PM",
      "tag": "Solid",
-     "note": "1+ three in 18 of 21 games."
+     "note": "1+ three in 18 of 21 games.",
+     "actual": 1,
+     "hit": true
     },
     {
      "player": "Joel Embiid",
@@ -262,7 +296,9 @@
      "price": -550,
      "priceNote": "FanDuel slip, 7:10 PM",
      "tag": "Risky",
-     "note": "7+ in 12 of 16 games."
+     "note": "7+ in 12 of 16 games.",
+     "actual": 7,
+     "hit": true
     },
     {
      "player": "76ers",
@@ -271,7 +307,9 @@
      "price": -108,
      "priceNote": "FanDuel slip, 7:10 PM",
      "tag": "Solid",
-     "note": "Sixers win outright. FanDuel moneyline -108 on the slip."
+     "note": "Sixers win outright. FanDuel moneyline -108 on the slip.",
+     "actual": -9,
+     "hit": false
     }
    ]
   }

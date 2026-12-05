@@ -2558,6 +2558,165 @@
     }
    ],
    "note": "Went 7 of 10 in a 119-103 win without LeBron, Embiid and Brown; missed Caldwell-Pope 11+ pts + reb + ast (10), Maxey 2+ threes (1) and Walker 8+ points (6). The +12.5 covered (won by 16)."
+  },
+  {
+   "date": "2026-12-04",
+   "opp": "ATL",
+   "home": false,
+   "final": "L 98-107",
+   "label": "props only",
+   "price": 577,
+   "boost": 17,
+   "boosted": 673,
+   "legs": [
+    {
+     "player": "Tyrese Maxey",
+     "stat": "pra",
+     "line": 29,
+     "actual": 23,
+     "hit": false
+    },
+    {
+     "player": "LeBron James",
+     "stat": "pra",
+     "line": 27,
+     "actual": 36,
+     "hit": true
+    },
+    {
+     "player": "VJ Edgecombe",
+     "stat": "pra",
+     "line": 19,
+     "actual": 27,
+     "hit": true
+    },
+    {
+     "player": "VJ Edgecombe",
+     "stat": "stl",
+     "line": 1,
+     "actual": 1,
+     "hit": true
+    },
+    {
+     "player": "Tyrese Maxey",
+     "stat": "stl",
+     "line": 1,
+     "actual": 3,
+     "hit": true
+    },
+    {
+     "player": "Tyrese Maxey",
+     "stat": "tpm",
+     "line": 2,
+     "actual": 0,
+     "hit": false
+    },
+    {
+     "player": "LeBron James",
+     "stat": "tpm",
+     "line": 1,
+     "actual": 5,
+     "hit": true
+    },
+    {
+     "player": "Kentavious Caldwell-Pope",
+     "stat": "tpm",
+     "line": 1,
+     "actual": 1,
+     "hit": true
+    },
+    {
+     "player": "Joel Embiid",
+     "stat": "reb",
+     "line": 7,
+     "actual": 7,
+     "hit": true
+    }
+   ],
+   "note": "Went 7 of 9 in a 107-98 NBA Cup quarterfinal loss at Atlanta; missed Maxey 29+ pts + reb + ast (23) and Maxey 2+ threes (0)."
+  },
+  {
+   "date": "2026-12-04",
+   "opp": "ATL",
+   "home": false,
+   "final": "L 98-107",
+   "label": "with moneyline",
+   "price": 811,
+   "boost": null,
+   "boosted": null,
+   "legs": [
+    {
+     "player": "Tyrese Maxey",
+     "stat": "pra",
+     "line": 29,
+     "actual": 23,
+     "hit": false
+    },
+    {
+     "player": "LeBron James",
+     "stat": "pra",
+     "line": 27,
+     "actual": 36,
+     "hit": true
+    },
+    {
+     "player": "VJ Edgecombe",
+     "stat": "pra",
+     "line": 19,
+     "actual": 27,
+     "hit": true
+    },
+    {
+     "player": "VJ Edgecombe",
+     "stat": "stl",
+     "line": 1,
+     "actual": 1,
+     "hit": true
+    },
+    {
+     "player": "Tyrese Maxey",
+     "stat": "stl",
+     "line": 1,
+     "actual": 3,
+     "hit": true
+    },
+    {
+     "player": "Tyrese Maxey",
+     "stat": "tpm",
+     "line": 2,
+     "actual": 0,
+     "hit": false
+    },
+    {
+     "player": "LeBron James",
+     "stat": "tpm",
+     "line": 1,
+     "actual": 5,
+     "hit": true
+    },
+    {
+     "player": "Kentavious Caldwell-Pope",
+     "stat": "tpm",
+     "line": 1,
+     "actual": 1,
+     "hit": true
+    },
+    {
+     "player": "Joel Embiid",
+     "stat": "reb",
+     "line": 7,
+     "actual": 7,
+     "hit": true
+    },
+    {
+     "player": "76ers",
+     "stat": "ml",
+     "line": 0,
+     "actual": -9,
+     "hit": false
+    }
+   ],
+   "note": "Went 7 of 10 in a 107-98 NBA Cup quarterfinal loss at Atlanta; missed Maxey 29+ pts + reb + ast (23) and Maxey 2+ threes (0), and the moneyline (lost by 9)."
   }
  ]
 }

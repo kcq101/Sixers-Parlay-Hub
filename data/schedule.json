@@ -21,7 +21,9 @@
    "when": "2026-12-04T21:55:00-05:00",
    "what": "Grade the slip",
    "detail": "Pulls the final box score, grades each leg, adds the game to the season logs, and drafts the next game.",
-   "status": "scheduled"
+   "status": "done",
+   "doneAt": "2026-12-04T22:30:00-05:00",
+   "result": "Lost 107-98; Props only 7 of 9 and With moneyline 7 of 10, both sunk by Maxey's 23 pts + reb + ast and 0 threes."
   }
  ]
 }
