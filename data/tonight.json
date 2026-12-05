@@ -1,7 +1,7 @@
 {
  "status": "final",
- "statusNote": "Kevin placed one slip just before tip: With moneyline (10 legs) is +577, boosted 50% to +865. It doesn't match the draft. Kevin picked his own legs: Maxey 29+ and LeBron 27+ pts + reb + ast (one point higher than the draft lines, and LeBron's was 25+), VJ 19+, Maxey and VJ steals, Maxey 2+ threes, LeBron and Caldwell-Pope threes, Embiid 7+ rebounds and the Sixers moneyline. Props only was not placed. Final check at 6:25 PM: LeBron and Embiid off the injury report, Brown and Wade out.",
- "updated": "2026-12-04T19:15:00-05:00",
+ "statusNote": "Kevin placed both slips just before tip. Props only (9 legs) is +577. A third of that bet got a 50% profit boost to +865, so the blended price is about +673. With moneyline is the same 9 props plus the Sixers moneyline (-108) at +811. Neither slip matches the draft. Kevin picked his own legs: Maxey 29+, LeBron 27+ and VJ 19+ pts + reb + ast, Maxey and VJ steals, Maxey 2+ threes, LeBron and Caldwell-Pope threes and Embiid 7+ rebounds. Final check at 6:25 PM: LeBron and Embiid off the injury report, Brown and Wade out.",
+ "updated": "2026-12-04T19:40:00-05:00",
  "game": {
   "date": "2026-12-04",
   "tip": "7:00 PM ET",
@@ -89,96 +89,100 @@
   {
    "name": "Props only",
    "legsCount": 9,
+   "fdPrice": 577,
+   "boost": 50,
+   "boosted": 865,
+   "blended": 673,
    "legs": [
     {
      "player": "Tyrese Maxey",
      "stat": "pra",
-     "line": 28,
-     "price": null,
-     "priceNote": "price unknown",
+     "line": 29,
+     "price": -420,
+     "priceNote": "FanDuel slip, 7:10 PM",
      "tag": "Core",
-     "note": "28+ in 17 of 22 games."
+     "note": "29+ in 17 of 22 games."
+    },
+    {
+     "player": "LeBron James",
+     "stat": "pra",
+     "line": 27,
+     "price": -470,
+     "priceNote": "FanDuel slip, 7:10 PM",
+     "tag": "Solid",
+     "note": "27+ in 14 of 17 games."
+    },
+    {
+     "player": "VJ Edgecombe",
+     "stat": "pra",
+     "line": 19,
+     "price": -450,
+     "priceNote": "FanDuel slip, 7:10 PM",
+     "tag": "Solid",
+     "note": "19+ in 19 of 22 games."
+    },
+    {
+     "player": "VJ Edgecombe",
+     "stat": "stl",
+     "line": 1,
+     "price": -500,
+     "priceNote": "FanDuel slip, 7:10 PM",
+     "tag": "Core",
+     "note": "1+ steal in 20 of 22 games."
+    },
+    {
+     "player": "Tyrese Maxey",
+     "stat": "stl",
+     "line": 1,
+     "price": -400,
+     "priceNote": "FanDuel slip, 7:10 PM",
+     "tag": "Risky",
+     "note": "1+ steal in 14 of 22 games."
     },
     {
      "player": "Tyrese Maxey",
      "stat": "tpm",
      "line": 2,
-     "price": null,
-     "priceNote": "price unknown",
+     "price": -250,
+     "priceNote": "FanDuel slip, 7:10 PM",
      "tag": "Solid",
      "note": "2+ threes in 16 of 22 games."
     },
     {
-     "player": "Tyrese Maxey",
-     "stat": "pts",
-     "line": 22,
-     "price": null,
-     "priceNote": "price unknown",
-     "tag": "Solid",
-     "note": "22+ in 17 of 22 games."
-    },
-    {
-     "player": "VJ Edgecombe",
-     "stat": "pra",
-     "line": 18,
-     "price": null,
-     "priceNote": "price unknown",
-     "tag": "Solid",
-     "note": "18+ in 19 of 22 games."
-    },
-    {
-     "player": "VJ Edgecombe",
+     "player": "LeBron James",
      "stat": "tpm",
      "line": 1,
-     "price": null,
-     "priceNote": "price unknown",
-     "tag": "Core",
-     "note": "1+ three in 19 of 21 games."
-    },
-    {
-     "player": "VJ Edgecombe",
-     "stat": "stl",
-     "line": 1,
-     "price": null,
-     "priceNote": "price unknown",
+     "price": -400,
+     "priceNote": "FanDuel slip, 7:10 PM",
      "tag": "Solid",
-     "note": "1+ steal in 20 of 22 games."
-    },
-    {
-     "player": "LeBron James",
-     "stat": "pra",
-     "line": 25,
-     "price": null,
-     "priceNote": "price unknown",
-     "tag": "Solid",
-     "note": "25+ in 15 of 17 games."
-    },
-    {
-     "player": "LeBron James",
-     "stat": "stl",
-     "line": 1,
-     "price": null,
-     "priceNote": "price unknown",
-     "tag": "Core",
-     "note": "1+ steal in 12 of 17 games."
+     "note": "1+ three in 11 of 17 games."
     },
     {
      "player": "Kentavious Caldwell-Pope",
      "stat": "tpm",
      "line": 1,
-     "price": null,
-     "priceNote": "price unknown",
+     "price": -245,
+     "priceNote": "FanDuel slip, 7:10 PM",
      "tag": "Solid",
      "note": "1+ three in 18 of 21 games."
+    },
+    {
+     "player": "Joel Embiid",
+     "stat": "reb",
+     "line": 7,
+     "price": -550,
+     "priceNote": "FanDuel slip, 7:10 PM",
+     "tag": "Risky",
+     "note": "7+ in 12 of 16 games."
     }
    ]
   },
   {
    "name": "With moneyline",
    "legsCount": 10,
-   "fdPrice": 577,
-   "boost": 50,
-   "boosted": 865,
+   "fdPrice": 811,
+   "boost": null,
+   "boosted": null,
    "legs": [
     {
      "player": "Tyrese Maxey",
@@ -314,8 +318,8 @@
   "written": "2026-12-04T19:15:00-05:00",
   "summary": "Kevin's placed slip leans on Maxey, VJ and LeBron with both stars back, and every prop has hit in at least 11 of 17 games. The weak spots are Embiid's rebounds (Risky, 12 of 16), LeBron's three (11 of 17) and the moneyline in a near pick'em against a team that has won six straight meetings.",
   "slips": {
-   "Props only": "Nine props; not placed.",
-   "With moneyline": "Ten legs including the Sixers to win outright, which needs a road win against a top-5 defense."
+   "Props only": "Nine props built on Maxey, VJ and LeBron, with Embiid's rebounds as the riskiest leg.",
+   "With moneyline": "The same nine plus the Sixers to win outright, which needs a road win against a top-5 defense."
   },
   "watch": [
    {
