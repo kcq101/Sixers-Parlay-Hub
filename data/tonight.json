@@ -1,6 +1,6 @@
 {
  "status": "final",
- "statusNote": "Kevin placed both slips just before tip. Props only (9 legs) is +577. A third of that bet got a 50% profit boost to +865, so the blended price is about +673. With moneyline is the same 9 props plus the Sixers moneyline (-108) at +811. Neither slip matches the draft. Kevin picked his own legs: Maxey 29+, LeBron 27+ and VJ 19+ pts + reb + ast, Maxey and VJ steals, Maxey 2+ threes, LeBron and Caldwell-Pope threes and Embiid 7+ rebounds. Final check at 6:25 PM: LeBron and Embiid off the injury report, Brown and Wade out.",
+ "statusNote": "Kevin placed both slips just before tip. Props only (9 legs) is +577, with an effective 17% profit boost to +673. With moneyline is the same 9 props plus the Sixers moneyline (-108) at +811, with no boost. Neither slip matches the draft. Kevin picked his own legs: Maxey 29+, LeBron 27+ and VJ 19+ pts + reb + ast, Maxey and VJ steals, Maxey 2+ threes, LeBron and Caldwell-Pope threes and Embiid 7+ rebounds. Final check at 6:25 PM: LeBron and Embiid off the injury report, Brown and Wade out.",
  "updated": "2026-12-04T19:40:00-05:00",
  "game": {
   "date": "2026-12-04",
@@ -90,9 +90,8 @@
    "name": "Props only",
    "legsCount": 9,
    "fdPrice": 577,
-   "boost": 50,
-   "boosted": 865,
-   "blended": 673,
+   "boost": 17,
+   "boosted": 673,
    "legs": [
     {
      "player": "Tyrese Maxey",
