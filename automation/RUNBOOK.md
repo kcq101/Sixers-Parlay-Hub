@@ -20,6 +20,7 @@ The cycle for each game is: **Draft → Refresh → Final check → Grade**. Aft
 - If no price is posted for a leg, set `"price": null` and `"priceNote": "price unknown"`.
 - Keep `game.spread` current, e.g. `"Sixers -1.5"`.
 - Only Kevin's FanDuel screenshot sets a slip's `fdPrice`. Never set it yourself.
+- If Kevin boosts only part of a bet, record one effective boost: `fdPrice` = the regular odds, `boost` = the boost % × the boosted share of the bet (e.g. 50% on a third = 17%), rounded, and `boosted` = the blended price. Don't show the split or the math on the site. A placed slip with no boost gets `boost` and `boosted` null.
 - Never record or mention how much Kevin bet or what a slip pays (wager, payout, dollar amounts) anywhere on the site, in notes or in messages.
 
 ## Pick rules (from data/playbook.json — re-read it, it wins if they differ)
