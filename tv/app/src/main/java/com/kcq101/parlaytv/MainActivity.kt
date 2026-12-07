@@ -86,15 +86,9 @@ class MainActivity : Activity() {
         btn(left, "Open YouTube TV") {
             if (!YouTubeTv.open(this)) Toast.makeText(this, "YouTube TV isn't installed", Toast.LENGTH_LONG).show()
         }
-        btn(left, "Stop overlay") { OverlayService.send(this, OverlayService.ACTION_STOP) }
+        btn(left, "Turn overlay off") { OverlayService.send(this, OverlayService.ACTION_OFF) }
 
-        btn(right, "Move overlay (top-right → ticker → bottom-right)") {
-            if (OverlayService.running) OverlayService.send(this, OverlayService.ACTION_MOVE)
-            else {
-                val next = OverlayService.layout(this).next()
-                getSharedPreferences("tv", MODE_PRIVATE).edit().putString("layout", next.name).apply()
-            }
-        }
+        btn(right, "Move overlay to the next spot") { OverlayService.send(this, OverlayService.ACTION_MOVE) }
         btn(right, "Next parlay") { OverlayService.send(this, OverlayService.ACTION_NEXT) }
         btn(right, "Compare: picture-in-picture test") { startActivity(Intent(this, PipActivity::class.java)) }
         btn(right, "Overlay permission settings") { openPermissionSettings() }
@@ -105,7 +99,10 @@ class MainActivity : Activity() {
 
     override fun onResume() {
         super.onResume()
+        // Keep the phone control page running whenever the app has been opened.
+        if (Settings.canDrawOverlays(this) && !OverlayService.running) OverlayService.send(this, OverlayService.ACTION_IDLE)
         refresh()
+        main.postDelayed({ refresh() }, 1500)
     }
 
     private fun startOverlay(live: Boolean) {
@@ -131,8 +128,14 @@ class MainActivity : Activity() {
         lines += if (perm) "✅  Overlay permission granted"
         else "❌  Overlay permission not granted. Run this once from ADB (computer or a phone ADB app like Bugjaeger):\n" +
             "     adb shell appops set $packageName SYSTEM_ALERT_WINDOW allow"
-        lines += if (OverlayService.running) "▶  Overlay running (${if (OverlayService.runningLive) "live" else "demo"}, ${OverlayService.layout(this).label})"
-        else "■  Overlay stopped — position: ${OverlayService.layout(this).label}"
+        val st = OverlaySettings.load(this)
+        val m = OverlayService.mode
+        lines += if (m != null) "▶  Overlay on ($m) — ${st.layout.label}, ${st.size.label}${if (st.compact) ", compact" else ""}${if (st.hidden) ", hidden" else ""}"
+        else "■  Overlay off"
+        val url = OverlayService.phoneUrl()
+        lines += if (perm && url != null) "📱  Phone control: open  $url  on your phone (same Wi‑Fi)"
+        else if (perm) "📱  Phone control: connect the TV to Wi‑Fi to use it"
+        else "📱  Phone control starts once the overlay permission is granted"
         lines += "YouTube TV installed: ${if (YouTubeTv.installed(this)) "yes" else "no"}   ·   Picture-in-picture supported: ${if (pip) "yes" else "no"}"
         lines += "Test: start the demo, open YouTube TV, play a channel. The overlay should stay on top and the remote should still control YouTube TV."
         status.text = lines.joinToString("\n\n")

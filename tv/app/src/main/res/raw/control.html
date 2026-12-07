@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0A1830">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>Parlay Hub TV</title>
+<style>
+  :root { --navy:#0A1830; --panel:#13254A; --line:#24406F; --blue:#1D6FD1; --red:#ED174C; --green:#2BD576; --muted:#9FB3D1; }
+  * { box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
+  body { margin:0; background:var(--navy); color:#fff; font:16px/1.35 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+         padding:16px 16px calc(24px + env(safe-area-inset-bottom)); max-width:520px; margin:0 auto; }
+  header { display:flex; align-items:center; gap:10px; margin-bottom:12px; }
+  header .tab { width:5px; height:26px; background:var(--red); border-radius:3px; }
+  h1 { font-size:22px; margin:0; letter-spacing:.02em; }
+  .status { background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:12px 14px; margin-bottom:14px; }
+  .status .score { font-weight:700; font-size:18px; }
+  .status .sub { color:var(--muted); font-size:14px; margin-top:2px; }
+  .status.off .score { color:var(--muted); }
+  .dot { display:inline-block; width:8px; height:8px; border-radius:50%; background:var(--muted); margin-right:6px; vertical-align:1px; }
+  .dot.on { background:var(--green); }
+  .err { color:#ffb4c2; font-size:14px; margin-top:6px; display:none; }
+  section { margin:16px 0; }
+  h2 { font-size:12px; letter-spacing:.14em; text-transform:uppercase; color:var(--muted); margin:0 0 8px; font-weight:700; }
+  .row { display:grid; gap:8px; grid-template-columns:repeat(var(--n,3), 1fr); }
+  button { font:inherit; font-weight:600; color:#fff; background:var(--panel); border:1px solid var(--line); border-radius:12px;
+           padding:13px 8px; min-height:48px; cursor:pointer; }
+  button:active { transform:scale(.97); }
+  button.sel { background:var(--blue); border-color:var(--blue); }
+  button.warn.sel { background:var(--red); border-color:var(--red); }
+  .screen { position:relative; aspect-ratio:16/9; background:#06101F; border:1px solid var(--line); border-radius:12px; padding:8px; }
+  .screen button { position:absolute; padding:6px 10px; min-height:40px; font-size:13px; }
+  .screen .tl { top:8px; left:8px; } .screen .tr { top:8px; right:8px; }
+  .screen .bl { bottom:56px; left:8px; } .screen .br { bottom:56px; right:8px; }
+  .screen .tk { bottom:8px; left:8px; right:8px; }
+  .pad { display:grid; grid-template-columns:repeat(3, 64px); grid-template-rows:repeat(3, 52px); gap:6px; justify-content:center; }
+  .pad button { padding:0; font-size:20px; min-height:0; }
+  .pad .c { font-size:12px; }
+  input[type=range] { width:100%; accent-color:var(--blue); height:32px; }
+  .range-labels { display:flex; justify-content:space-between; color:var(--muted); font-size:12px; }
+  footer { color:var(--muted); font-size:12px; text-align:center; margin-top:20px; }
+</style>
+</head>
+<body>
+<header><div class="tab"></div><h1>Parlay Hub TV</h1></header>
+
+<div class="status off" id="status">
+  <div class="score" id="score">Connecting…</div>
+  <div class="sub" id="sub"></div>
+  <div class="err" id="err">Can't reach the TV. Make sure Parlay Hub TV is open or running and your phone is on the same Wi‑Fi.</div>
+</div>
+
+<section>
+  <h2>Show</h2>
+  <div class="row" style="--n:3">
+    <button data-k="mode" data-v="live">Live</button>
+    <button data-k="mode" data-v="demo">Demo</button>
+    <button data-k="mode" data-v="off" class="warn">Off</button>
+  </div>
+  <div class="row" style="--n:2; margin-top:8px">
+    <button id="hide">Hide</button>
+    <button data-k="next" data-v="1">Next parlay ›</button>
+  </div>
+</section>
+
+<section>
+  <h2>Size</h2>
+  <div class="row" style="--n:3">
+    <button data-k="size" data-v="SMALL">Small</button>
+    <button data-k="size" data-v="MEDIUM">Medium</button>
+    <button data-k="size" data-v="LARGE">Large</button>
+  </div>
+  <div class="row" style="--n:2; margin-top:8px">
+    <button data-k="compact" data-v="0">Full (with legs)</button>
+    <button data-k="compact" data-v="1">Compact</button>
+  </div>
+</section>
+
+<section>
+  <h2>Position</h2>
+  <div class="screen">
+    <button class="tl" data-k="layout" data-v="TOP_LEFT">Top left</button>
+    <button class="tr" data-k="layout" data-v="TOP_RIGHT">Top right</button>
+    <button class="bl" data-k="layout" data-v="BOTTOM_LEFT">Bottom left</button>
+    <button class="br" data-k="layout" data-v="BOTTOM_RIGHT">Bottom right</button>
+    <button class="tk" data-k="layout" data-v="TICKER">Bottom ticker</button>
+  </div>
+</section>
+
+<section>
+  <h2>Fine-tune position</h2>
+  <div class="pad">
+    <span></span><button data-k="nudge" data-v="up" aria-label="Up">↑</button><span></span>
+    <button data-k="nudge" data-v="left" aria-label="Left">←</button>
+    <button data-k="nudge" data-v="reset" class="c">Reset</button>
+    <button data-k="nudge" data-v="right" aria-label="Right">→</button>
+    <span></span><button data-k="nudge" data-v="down" aria-label="Down">↓</button><span></span>
+  </div>
+</section>
+
+<section>
+  <h2>See-through</h2>
+  <input type="range" id="opacity" min="30" max="100" step="5">
+  <div class="range-labels"><span>More see-through</span><span>Solid</span></div>
+</section>
+
+<footer>Tip: add this page to your home screen. Works on your home Wi‑Fi.</footer>
+
+<script>
+  var state = null;
+
+  function send(params) {
+    var qs = Object.keys(params).map(function (k) { return encodeURIComponent(k) + "=" + encodeURIComponent(params[k]); }).join("&");
+    return call("/api/set?" + qs);
+  }
+
+  function call(url) {
+    return fetch(url, { cache: "no-store" })
+      .then(function (r) { return r.json(); })
+      .then(function (s) { state = s; show(); document.getElementById("err").style.display = "none"; })
+      .catch(function () { document.getElementById("err").style.display = "block"; });
+  }
+
+  var LAYOUT = { TOP_RIGHT: "Top right", TOP_LEFT: "Top left", BOTTOM_LEFT: "Bottom left", BOTTOM_RIGHT: "Bottom right", TICKER: "Bottom ticker" };
+
+  function show() {
+    var s = state; if (!s) return;
+    var on = s.mode !== "off";
+    document.getElementById("status").className = "status" + (on ? "" : " off");
+    var score = document.getElementById("score");
+    if (!on) score.innerHTML = '<span class="dot"></span>Overlay off';
+    else score.innerHTML = '<span class="dot on"></span>' + esc(s.score || "Loading…") + (s.clock ? "  ·  " + esc(s.clock) : "");
+    var bits = [];
+    if (on && s.slip) bits.push(s.slip + ": " + s.hits + "/" + s.legs + " hit");
+    if (on) bits.push((s.mode === "live" ? "Live" : "Demo") + (s.hidden ? " (hidden)" : ""));
+    bits.push(LAYOUT[s.layout] + ", " + s.size.toLowerCase() + (s.compact ? ", compact" : ""));
+    if (s.note && on) bits.push(s.note);
+    document.getElementById("sub").textContent = bits.join("  ·  ");
+
+    document.querySelectorAll("button[data-k]").forEach(function (b) {
+      var k = b.dataset.k, v = b.dataset.v, sel = false;
+      if (k === "mode") sel = s.mode === v;
+      if (k === "size") sel = s.size === v;
+      if (k === "layout") sel = s.layout === v;
+      if (k === "compact") sel = (s.compact ? "1" : "0") === v;
+      b.classList.toggle("sel", sel);
+    });
+    var hide = document.getElementById("hide");
+    hide.textContent = s.hidden ? "Show" : "Hide";
+    hide.classList.toggle("sel", !!s.hidden);
+    var op = document.getElementById("opacity");
+    if (document.activeElement !== op) op.value = s.opacity;
+  }
+
+  function esc(t) { return String(t).replace(/[&<>]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;" }[c]; }); }
+
+  document.querySelectorAll("button[data-k]").forEach(function (b) {
+    b.addEventListener("click", function () { var p = {}; p[b.dataset.k] = b.dataset.v; send(p); });
+  });
+  document.getElementById("hide").addEventListener("click", function () { send({ hidden: state && state.hidden ? "0" : "1" }); });
+  var t = null;
+  document.getElementById("opacity").addEventListener("input", function (e) {
+    clearTimeout(t); var v = e.target.value;
+    t = setTimeout(function () { send({ opacity: v }); }, 120);
+  });
+
+  call("/api/state");
+  setInterval(function () { if (!document.hidden) call("/api/state"); }, 3000);
+</script>
+</body>
+</html>

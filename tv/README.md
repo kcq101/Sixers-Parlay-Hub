@@ -39,8 +39,23 @@ Open **Parlay Hub TV** from the TV's apps row. The top line should say the permi
 
 Write down for each: worked / didn't / notes (a phone photo of the screen helps).
 
+## Phone control
+
+Whenever Parlay Hub TV has been opened, the TV runs a small control page on your home Wi‑Fi.
+The app's screen (and its notification) shows the address, like `http://192.168.86.245:8080`.
+Open it on your phone and add it to your home screen.
+
+From the phone you can:
+- turn it on as live or demo, turn it off, hide or show it, and switch to the next parlay
+- set the size (small, medium, large) and compact mode (score, parlay and colored segments only)
+- put it in any corner or the bottom ticker, and nudge it with the arrows
+- set how see-through the panel is
+
+The TV remembers your settings. Tip: reserve the TV's IP address in your router or the Google Home app so the address never changes.
+
 ## What's here
 
+- `ControlServer.kt` + `res/raw/control.html` — the phone control page (port 8080).
 - `OverlayService.kt` — the overlay window (`TYPE_APPLICATION_OVERLAY`, not focusable, not touchable, translucent) kept alive by a foreground service.
 - `OverlayView.kt` — the graphics: corner card and bottom ticker.
 - `Feeds.kt` — demo game and live ESPN data; ESPN parsing mirrors `js/live.js`.

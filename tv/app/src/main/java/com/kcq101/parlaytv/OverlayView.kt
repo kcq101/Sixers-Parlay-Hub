@@ -18,8 +18,12 @@ import android.widget.LinearLayout
 import android.widget.TextView
 
 enum class OverlayLayout(val label: String) {
-    TOP_RIGHT("top-right card"), TICKER("bottom ticker"), BOTTOM_RIGHT("bottom-right card");
+    TOP_RIGHT("top right"), TOP_LEFT("top left"), BOTTOM_LEFT("bottom left"), BOTTOM_RIGHT("bottom right"), TICKER("bottom ticker");
     fun next() = values()[(ordinal + 1) % values().size]
+}
+
+enum class OverlaySize(val label: String, val scale: Float) {
+    SMALL("small", 0.72f), MEDIUM("medium", 0.86f), LARGE("large", 1.0f)
 }
 
 object Palette {
@@ -60,12 +64,22 @@ class OverlayView(ctx: Context) : FrameLayout(ctx) {
 
     var layoutMode = OverlayLayout.TOP_RIGHT
     var legsPerPage = 5
+    /** Shrinks or grows everything in the graphic. */
+    var scale = 1f
+    /** Compact: score, parlay name, hits and the colored segments only — no leg rows. */
+    var compact = false
+    /** Panel opacity, 0.3 (very see-through) to 1.0 (solid). Text always stays solid. */
+    var opacity = 0.8f
 
-    fun dp(v: Int) = (v * resources.displayMetrics.density).toInt()
-    private fun dpf(v: Float) = v * resources.displayMetrics.density
+    /** Size inside the graphic (follows scale). */
+    fun dp(v: Int) = (v * resources.displayMetrics.density * scale).toInt()
+    /** Plain size on screen (for window margins; ignores scale). */
+    fun screenDp(v: Int) = (v * resources.displayMetrics.density).toInt()
+    private fun dpf(v: Float) = v * resources.displayMetrics.density * scale
 
     /** How many pages of legs the current slip needs in this layout. */
     fun pagesFor(slip: SlipState?): Int {
+        if (compact) return 1
         val per = if (layoutMode == OverlayLayout.TICKER) 4 else legsPerPage
         val n = slip?.legs?.size ?: 0
         return if (n == 0) 1 else (n + per - 1) / per
@@ -89,7 +103,7 @@ class OverlayView(ctx: Context) : FrameLayout(ctx) {
             orientation = LinearLayout.VERTICAL
             background = panel(dpf(12f))
             setPadding(dp(14), dp(10), dp(14), dp(12))
-            layoutParams = LayoutParams(dp(330), ViewGroup.LayoutParams.WRAP_CONTENT)
+            layoutParams = LayoutParams(dp(if (compact) 260 else 330), ViewGroup.LayoutParams.WRAP_CONTENT)
         }
 
         // Header: red tab, PARLAY HUB, score + clock on the right.
@@ -129,6 +143,11 @@ class OverlayView(ctx: Context) : FrameLayout(ctx) {
         box.addView(SegmentsView(context, slip.legs.map { it.status }).apply {
             layoutParams = LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, dp(6)).apply { bottomMargin = dp(8) }
         })
+
+        if (compact) {
+            board.note?.let { box.addView(label(it, 10f, Palette.MUTED)) }
+            return box
+        }
 
         // Legs on this page.
         val per = legsPerPage
@@ -196,6 +215,7 @@ class OverlayView(ctx: Context) : FrameLayout(ctx) {
             background = panel(dpf(8f))
             setPadding(dp(4), dp(4), dp(16), dp(4))
             layoutParams = LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, dp(44))
+            minimumHeight = dp(44)
         }
         bar.addView(label("PARLAY HUB", 13f, Palette.TEXT, condensed).apply {
             background = rounded(Palette.RED, dpf(6f))
@@ -215,6 +235,7 @@ class OverlayView(ctx: Context) : FrameLayout(ctx) {
         bar.addView(SegmentsView(context, slip.legs.map { it.status }).apply {
             layoutParams = LinearLayout.LayoutParams(dp(90), dp(6)).apply { marginStart = dp(10) }
         })
+        if (compact) return bar
         bar.addView(divider())
         val per = 4
         val pages = pagesFor(slip)
@@ -236,7 +257,8 @@ class OverlayView(ctx: Context) : FrameLayout(ctx) {
     // ---------- Helpers ----------
 
     private fun panel(radius: Float) = GradientDrawable().apply {
-        setColor(Palette.BG); cornerRadius = radius; setStroke(dp(1), Palette.STROKE)
+        val a = (opacity.coerceIn(0.2f, 1f) * 255).toInt()
+        setColor((a shl 24) or (Palette.BG and 0x00FFFFFF)); cornerRadius = radius; setStroke(maxOf(1, dp(1)), Palette.STROKE)
     }
 
     private fun rounded(color: Int, radius: Float) = GradientDrawable().apply { setColor(color); cornerRadius = radius }
@@ -255,7 +277,7 @@ class OverlayView(ctx: Context) : FrameLayout(ctx) {
 
     private fun label(text: String, sp: Float, color: Int, face: Typeface? = null) = TextView(context).apply {
         this.text = text
-        setTextSize(TypedValue.COMPLEX_UNIT_SP, sp)
+        setTextSize(TypedValue.COMPLEX_UNIT_SP, sp * scale)
         setTextColor(color)
         if (face != null) typeface = face
         setShadowLayer(dpf(2f), 0f, dpf(1f), 0x99000000.toInt())
