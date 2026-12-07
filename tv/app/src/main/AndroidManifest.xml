@@ -9,6 +9,11 @@
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE" />
 
+    <!-- Android 11+ hides other apps unless we say which ones we need to open. -->
+    <queries>
+        <package android:name="com.google.android.youtube.tvunplugged" />
+    </queries>
+
     <application
         android:label="Parlay Hub TV"
         android:icon="@drawable/icon"
