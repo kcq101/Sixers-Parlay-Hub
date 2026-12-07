@@ -257,7 +257,7 @@ class OverlayView(ctx: Context) : FrameLayout(ctx) {
     // ---------- Helpers ----------
 
     private fun panel(radius: Float) = GradientDrawable().apply {
-        val a = (opacity.coerceIn(0.2f, 1f) * 255).toInt()
+        val a = (this@OverlayView.opacity.coerceIn(0.2f, 1f) * 255).toInt()
         setColor((a shl 24) or (Palette.BG and 0x00FFFFFF)); cornerRadius = radius; setStroke(maxOf(1, dp(1)), Palette.STROKE)
     }
 
