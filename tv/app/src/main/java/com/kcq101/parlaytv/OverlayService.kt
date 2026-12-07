@@ -45,7 +45,7 @@ class OverlayService : Service() {
 
         fun layout(ctx: Context): OverlayLayout {
             val name = ctx.getSharedPreferences("tv", MODE_PRIVATE).getString("layout", null)
-            return OverlayLayout.values().firstOrNull { it.name == name } ?: OverlayLayout.BOTTOM_RIGHT
+            return OverlayLayout.values().firstOrNull { it.name == name } ?: OverlayLayout.TOP_RIGHT
         }
     }
 
@@ -130,7 +130,7 @@ class OverlayService : Service() {
         val edge = v.dp(48)
         when (mode) {
             OverlayLayout.BOTTOM_RIGHT -> { p.gravity = Gravity.BOTTOM or Gravity.END; p.width = ViewGroup.LayoutParams.WRAP_CONTENT; p.x = edge; p.y = v.dp(40) }
-            OverlayLayout.TOP_RIGHT -> { p.gravity = Gravity.TOP or Gravity.END; p.width = ViewGroup.LayoutParams.WRAP_CONTENT; p.x = edge; p.y = v.dp(32) }
+            OverlayLayout.TOP_RIGHT -> { p.gravity = Gravity.TOP or Gravity.END; p.width = ViewGroup.LayoutParams.WRAP_CONTENT; p.x = edge; p.y = v.dp(72) }
             OverlayLayout.TICKER -> { p.gravity = Gravity.BOTTOM or Gravity.CENTER_HORIZONTAL; p.width = v.resources.displayMetrics.widthPixels - edge * 2; p.x = 0; p.y = v.dp(24) }
         }
         if (add) wm.addView(v, p) else wm.updateViewLayout(v, p)

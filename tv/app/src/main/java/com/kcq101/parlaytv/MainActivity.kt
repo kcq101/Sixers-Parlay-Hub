@@ -88,7 +88,7 @@ class MainActivity : Activity() {
         }
         btn(left, "Stop overlay") { OverlayService.send(this, OverlayService.ACTION_STOP) }
 
-        btn(right, "Move overlay (corner → top → ticker)") {
+        btn(right, "Move overlay (top-right → ticker → bottom-right)") {
             if (OverlayService.running) OverlayService.send(this, OverlayService.ACTION_MOVE)
             else {
                 val next = OverlayService.layout(this).next()

@@ -18,7 +18,7 @@ import android.widget.LinearLayout
 import android.widget.TextView
 
 enum class OverlayLayout(val label: String) {
-    BOTTOM_RIGHT("bottom-right card"), TOP_RIGHT("top-right card"), TICKER("bottom ticker");
+    TOP_RIGHT("top-right card"), TICKER("bottom ticker"), BOTTOM_RIGHT("bottom-right card");
     fun next() = values()[(ordinal + 1) % values().size]
 }
 
@@ -58,7 +58,7 @@ class OverlayView(ctx: Context) : FrameLayout(ctx) {
     private val lastProgress = mutableMapOf<String, Float>()
     private val lastStatus = mutableMapOf<String, LegStatus>()
 
-    var layoutMode = OverlayLayout.BOTTOM_RIGHT
+    var layoutMode = OverlayLayout.TOP_RIGHT
     var legsPerPage = 5
 
     fun dp(v: Int) = (v * resources.displayMetrics.density).toInt()
@@ -77,6 +77,9 @@ class OverlayView(ctx: Context) : FrameLayout(ctx) {
         val slip = board.slips.getOrNull(if (board.slips.isEmpty()) 0 else slipIndex % board.slips.size)
         val v = if (layoutMode == OverlayLayout.TICKER) ticker(board, slip, slipIndex, page) else card(board, slip, slipIndex, page)
         addView(v)
+        // Remember every leg's status, shown or not, so a row only flashes when it really just changed —
+        // not when paging brings back a leg that hit a while ago.
+        board.slips.forEach { s -> s.legs.forEach { l -> lastStatus["${s.name}|${l.def}"] = l.status } }
     }
 
     // ---------- Card ----------
