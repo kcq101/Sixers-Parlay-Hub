@@ -2,26 +2,22 @@
  "note": "Claude does the research on a schedule. Kevin builds and locks the final slip in FanDuel.",
  "updates": [
   {
-   "when": "2026-12-10T12:40:00-05:00",
+   "when": "2026-12-12T12:40:00-05:00",
    "what": "Refresh the picks",
-   "detail": "Adds FanDuel prices, the injury report and the line, and sets the game-line leg (watch whether Brown is cleared). Waiting on Kevin's OK: scheduled runs can't create this task themselves.",
-   "status": "failed",
-   "result": "Didn't run: the scheduled task wasn't created (it needed Kevin's OK). Kevin set prices from his FanDuel slip."
+   "detail": "Adds FanDuel prices, the injury report and the line, and sets the game-line leg (watch VJ's health and whether Brown is cleared). Waiting on Kevin's OK: scheduled runs can't create this task themselves.",
+   "status": "scheduled"
   },
   {
-   "when": "2026-12-10T18:20:00-05:00",
+   "when": "2026-12-12T18:50:00-05:00",
    "what": "Final check before tip",
    "detail": "Checks the final injury report and starting lineups 40 minutes before tip and swaps any leg whose player is out or limited. Waiting on Kevin's OK: scheduled runs can't create this task themselves.",
-   "status": "failed",
-   "result": "Didn't run: the scheduled task wasn't created (it needed Kevin's OK). Kevin placed both slips at 6:57 PM."
+   "status": "scheduled"
   },
   {
-   "when": "2026-12-10T22:05:00-05:00",
+   "when": "2026-12-12T22:25:00-05:00",
    "what": "Grade the slip",
-   "detail": "Pulls the final box score, grades each leg, adds the game to the season logs, and drafts the next game.",
-   "status": "done",
-   "doneAt": "2026-12-10T22:05:00-05:00",
-   "result": "Graded: lost 110-93; both slips missed on Maxey's threes and LeBron's pts + reb + ast (full box score still pending)."
+   "detail": "Pulls the final box score, grades each leg, adds the game to the season logs, and drafts the next game. Waiting on Kevin's OK: scheduled runs can't create this task themselves.",
+   "status": "scheduled"
   }
  ]
 }
