@@ -19,7 +19,9 @@
    "when": "2026-12-10T22:05:00-05:00",
    "what": "Grade the slip",
    "detail": "Pulls the final box score, grades each leg, adds the game to the season logs, and drafts the next game.",
-   "status": "scheduled"
+   "status": "done",
+   "doneAt": "2026-12-10T22:05:00-05:00",
+   "result": "Graded: lost 110-93; both slips missed on Maxey's threes and LeBron's pts + reb + ast (full box score still pending)."
   }
  ]
 }
