@@ -1,7 +1,7 @@
 {
- "status": "final",
- "statusNote": "Kevin placed both slips at 7:20 PM. With +6.5 (11 legs) is +966 with a 25% profit boost to +1208: Maxey 27+, VJ 18+ and LeBron 24+ pts + reb + ast; VJ and Maxey steals; VJ, LeBron and Caldwell-Pope threes; Embiid 7+ and LeBron 5+ rebounds; Sixers +6.5. Props only is +821 with a 30% profit boost to +1067; it starts with Maxey 27+ and VJ 18+ pts + reb + ast, and its other legs are still the draft's until Kevin's full slip confirms them. The refresh and final check didn't run today, so the injury report and main line weren't checked here. Prices are from Kevin's FanDuel slip.",
- "updated": "2026-12-12T19:25:00-05:00",
+ "status": "graded",
+ "statusNote": "Final: Orlando won 118-100 in Philadelphia, the Sixers' third straight loss. Props only missed 3: VJ 1+ three (0), LeBron 1+ steal (0), Maxey 1+ three (0). With +6.5 missed 3: VJ 1+ three (0), LeBron 5+ rebounds (4), Sixers +6.5 (lost by 18). Maxey (32 pts + reb + ast), VJ (20) and LeBron (25) all cleared, and Embiid had 11 rebounds. Props only is graded on the draft legs; Kevin's slip only confirmed its first two.",
+ "updated": "2026-12-13T09:15:00-05:00",
  "game": {
   "date": "2026-12-12",
   "tip": "7:40 PM ET",
@@ -88,7 +88,9 @@
      "price": -340,
      "priceNote": "FanDuel slip, 7:21 PM",
      "tag": "Core",
-     "note": "Kevin's line (draft had 26+)."
+     "note": "Kevin's line (draft had 26+).",
+     "actual": 32,
+     "hit": true
     },
     {
      "player": "VJ Edgecombe",
@@ -97,7 +99,9 @@
      "price": -340,
      "priceNote": "FanDuel slip, 7:21 PM",
      "tag": "Solid",
-     "note": "Kevin's line (draft had 15+)."
+     "note": "Kevin's line (draft had 15+).",
+     "actual": 20,
+     "hit": true
     },
     {
      "player": "LeBron James",
@@ -106,7 +110,9 @@
      "price": null,
      "priceNote": "price unknown",
      "tag": "Solid",
-     "note": "24+ in 18 of 19 games."
+     "note": "24+ in 18 of 19 games.",
+     "actual": 25,
+     "hit": true
     },
     {
      "player": "VJ Edgecombe",
@@ -115,7 +121,9 @@
      "price": null,
      "priceNote": "price unknown",
      "tag": "Core",
-     "note": "1+ three in 21 of 23 games."
+     "note": "1+ three in 21 of 23 games.",
+     "actual": 0,
+     "hit": false
     },
     {
      "player": "LeBron James",
@@ -124,7 +132,9 @@
      "price": null,
      "priceNote": "price unknown",
      "tag": "Core",
-     "note": "1+ steal in 13 of 18 games."
+     "note": "1+ steal in 13 of 18 games.",
+     "actual": 0,
+     "hit": false
     },
     {
      "player": "VJ Edgecombe",
@@ -133,7 +143,9 @@
      "price": null,
      "priceNote": "price unknown",
      "tag": "Solid",
-     "note": "1+ steal in 21 of 23 games."
+     "note": "1+ steal in 21 of 23 games.",
+     "actual": 3,
+     "hit": true
     },
     {
      "player": "Tyrese Maxey",
@@ -142,7 +154,9 @@
      "price": null,
      "priceNote": "price unknown",
      "tag": "Solid",
-     "note": "1+ three in 20 of 24 games."
+     "note": "1+ three in 20 of 24 games.",
+     "actual": 0,
+     "hit": false
     },
     {
      "player": "Kentavious Caldwell-Pope",
@@ -151,7 +165,9 @@
      "price": null,
      "priceNote": "price unknown",
      "tag": "Solid",
-     "note": "1+ three in 20 of 23 games."
+     "note": "1+ three in 20 of 23 games.",
+     "actual": 3,
+     "hit": true
     },
     {
      "player": "Joel Embiid",
@@ -160,7 +176,9 @@
      "price": null,
      "priceNote": "price unknown",
      "tag": "Risky",
-     "note": "7+ rebounds in 14 of 18 games."
+     "note": "7+ rebounds in 14 of 18 games.",
+     "actual": 11,
+     "hit": true
     }
    ]
   },
@@ -178,7 +196,9 @@
      "price": -340,
      "priceNote": "FanDuel slip, 7:21 PM",
      "tag": "Core",
-     "note": "Kevin's line (draft had 26+)."
+     "note": "Kevin's line (draft had 26+).",
+     "actual": 32,
+     "hit": true
     },
     {
      "player": "VJ Edgecombe",
@@ -187,7 +207,9 @@
      "price": -340,
      "priceNote": "FanDuel slip, 7:21 PM",
      "tag": "Solid",
-     "note": "Kevin's line (draft had 15+)."
+     "note": "Kevin's line (draft had 15+).",
+     "actual": 20,
+     "hit": true
     },
     {
      "player": "LeBron James",
@@ -196,7 +218,9 @@
      "price": -580,
      "priceNote": "FanDuel slip, 7:21 PM",
      "tag": "Solid",
-     "note": "24+ in 18 of 19 games."
+     "note": "24+ in 18 of 19 games.",
+     "actual": 25,
+     "hit": true
     },
     {
      "player": "VJ Edgecombe",
@@ -205,7 +229,9 @@
      "price": -420,
      "priceNote": "FanDuel slip, 7:21 PM",
      "tag": "Solid",
-     "note": "1+ steal in 21 of 23 games."
+     "note": "1+ steal in 21 of 23 games.",
+     "actual": 3,
+     "hit": true
     },
     {
      "player": "Tyrese Maxey",
@@ -214,7 +240,9 @@
      "price": -360,
      "priceNote": "FanDuel slip, 7:21 PM",
      "tag": "Solid",
-     "note": "Kevin added it (was on the bench)."
+     "note": "Kevin added it (was on the bench).",
+     "actual": 3,
+     "hit": true
     },
     {
      "player": "VJ Edgecombe",
@@ -223,7 +251,9 @@
      "price": -590,
      "priceNote": "FanDuel slip, 7:21 PM",
      "tag": "Core",
-     "note": "1+ three in 21 of 23 games."
+     "note": "1+ three in 21 of 23 games.",
+     "actual": 0,
+     "hit": false
     },
     {
      "player": "LeBron James",
@@ -232,7 +262,9 @@
      "price": -480,
      "priceNote": "FanDuel slip, 7:21 PM",
      "tag": "Solid",
-     "note": "Kevin added it."
+     "note": "Kevin added it.",
+     "actual": 3,
+     "hit": true
     },
     {
      "player": "Kentavious Caldwell-Pope",
@@ -241,7 +273,9 @@
      "price": -260,
      "priceNote": "FanDuel slip, 7:21 PM",
      "tag": "Solid",
-     "note": "1+ three in 20 of 23 games."
+     "note": "1+ three in 20 of 23 games.",
+     "actual": 3,
+     "hit": true
     },
     {
      "player": "Joel Embiid",
@@ -250,7 +284,9 @@
      "price": -310,
      "priceNote": "FanDuel slip, 7:21 PM",
      "tag": "Risky",
-     "note": "7+ rebounds in 14 of 18 games."
+     "note": "7+ rebounds in 14 of 18 games.",
+     "actual": 11,
+     "hit": true
     },
     {
      "player": "LeBron James",
@@ -259,7 +295,9 @@
      "price": -420,
      "priceNote": "FanDuel slip, 7:21 PM",
      "tag": "Solid",
-     "note": "Kevin added it."
+     "note": "Kevin added it.",
+     "actual": 4,
+     "hit": false
     },
     {
      "player": "76ers",
@@ -268,7 +306,9 @@
      "price": -265,
      "priceNote": "FanDuel slip, 7:21 PM",
      "tag": "Solid",
-     "note": "Sixers can lose by up to 6 at home."
+     "note": "Sixers can lose by up to 6 at home.",
+     "actual": -18,
+     "hit": false
     }
    ]
   }

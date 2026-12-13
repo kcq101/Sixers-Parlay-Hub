@@ -19,7 +19,9 @@
    "when": "2026-12-12T22:35:00-05:00",
    "what": "Grade the slip",
    "detail": "Pulls the final box score, grades each leg, adds the game to the season logs, and drafts the next game.",
-   "status": "scheduled"
+   "status": "done",
+   "doneAt": "2026-12-13T09:15:00-05:00",
+   "result": "Graded late by the daily watchdog (the grade task was never created): lost 118-100, and both slips missed three legs, including VJ's three."
   }
  ]
 }
