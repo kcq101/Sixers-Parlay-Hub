@@ -4,19 +4,22 @@
   {
    "when": "2026-12-14T12:40:00-05:00",
    "what": "Refresh the picks",
-   "detail": "Adds FanDuel prices, the injury report (Brown, Franz Wagner) and the line, and sets the game-line leg. Waiting on Kevin's OK: scheduled runs can't create this task themselves.",
-   "status": "scheduled"
+   "detail": "Adds FanDuel prices, the injury report and the line.",
+   "status": "failed",
+   "result": "Didn't run: the task was never created, so no prices or line were added."
   },
   {
    "when": "2026-12-14T18:20:00-05:00",
    "what": "Final check before tip",
-   "detail": "Checks the final injury report and starting lineups 40 minutes before tip and swaps any leg whose player is out or limited. Waiting on Kevin's OK: scheduled runs can't create this task themselves.",
-   "status": "scheduled"
+   "detail": "Checks the final injury report and starting lineups before tip.",
+   "status": "done",
+   "doneAt": "2026-12-14T18:50:00-05:00",
+   "result": "Ran late, ten minutes before tip: all five leg players are starting, so no swaps were made."
   },
   {
    "when": "2026-12-14T21:55:00-05:00",
    "what": "Grade the slip",
-   "detail": "Pulls the final box score, grades each leg, adds the game to the season logs, and drafts the next game. Waiting on Kevin's OK: scheduled runs can't create this task themselves.",
+   "detail": "Pulls the final box score, grades each leg, adds the game to the season logs, and drafts the next game.",
    "status": "scheduled"
   }
  ]

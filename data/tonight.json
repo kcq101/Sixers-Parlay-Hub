@@ -1,7 +1,7 @@
 {
- "status": "draft",
- "statusNote": "Draft for Monday at Orlando, made Sunday morning. No sportsbook line or prices are posted yet. The refresh runs at 12:40 PM Monday to add the injury report (Brown, Franz Wagner), the line and FanDuel prices.",
- "updated": "2026-12-13T09:20:00-05:00",
+ "status": "final",
+ "statusNote": "Final check at 6:50 PM Monday, ten minutes before tip. The refresh and final-check runs never ran today (they were missing from the schedule), so no FanDuel prices or game line were added. Reported starters: Maxey, Edgecombe, Caldwell-Pope, LeBron and Embiid, so every leg's player is starting and no legs were swapped. Jaylen Brown is still out.",
+ "updated": "2026-12-14T18:50:00-05:00",
  "game": {
   "date": "2026-12-14",
   "tip": "7:00 PM ET",
