@@ -1,40 +1,40 @@
 {
- "status": "graded",
- "statusNote": "Final: Magic 133, Sixers 101. Props only went 5 of 9: missed Maxey 27+ pts + reb + ast (20), VJ 18+ (12), LeBron 24+ (21) and Caldwell-Pope 1+ three (0). With +5.5 went 5 of 10: the same four misses plus the Sixers +5.5 (lost by 32). Hits: VJ and LeBron steals, VJ and LeBron threes, Embiid 9 rebounds. No final box score was reachable; points are from post-game recaps and the rest from a late 4th-quarter box, when the starters' points already matched the final.",
- "updated": "2026-12-14T22:30:00-05:00",
+ "status": "draft",
+ "statusNote": "Draft for Thursday vs Dallas, made late Monday after the Orlando loss. No sportsbook line or prices are posted yet, and it assumes Brown is still out (he's aiming to return Thursday). The refresh runs at 12:40 PM Thursday to add the injury report, the line and FanDuel prices.",
+ "updated": "2026-12-14T22:45:00-05:00",
  "game": {
-  "date": "2026-12-14",
-  "tip": "7:10 PM ET",
-  "opp": "ORL",
-  "oppName": "Orlando Magic",
-  "home": false,
-  "venue": "Kia Center",
+  "date": "2026-12-17",
+  "tip": "7:00 PM ET",
+  "opp": "DAL",
+  "oppName": "Dallas Mavericks",
+  "home": true,
+  "venue": "Xfinity Mobile Arena",
   "records": {
-   "PHI": "18-8",
-   "ORL": "12-11"
+   "PHI": "18-9",
+   "DAL": "13-10"
   },
-  "spread": "Sixers +5.5 (alt line on Kevin's slip, -275)",
-  "line": "No sportsbook line posted yet (checked 9 AM Dec 13). A prediction market has Orlando at about 53%, so expect a near pick'em. The refresh sets the spread, moneyline and total.",
-  "lastMeeting": "Magic won 118-100 in Philadelphia on Dec 12.",
+  "spread": "No line posted yet",
+  "line": "No sportsbook line posted yet (checked 10:40 PM Dec 14). Prediction markets have the Sixers at about 60%. The refresh sets the spread, moneyline and total.",
+  "lastMeeting": "First meeting this season; the second is Feb 15 in Dallas.",
   "notes": [
-   "The Sixers (18-8) have lost three straight, the last two at home by 17 and 18.",
-   "Orlando (12-11) won 118-100 in Philadelphia on Saturday behind Jalen Suggs's 22 and Desmond Bane's 20.",
-   "Second straight game between these teams, now in Orlando; the Sixers won there 121-116 on Nov 18.",
-   "Maxey scored 29 Saturday, 15 of them from the line, but has gone three straight games without a three."
+   "The Sixers (18-9) have lost four straight, the last three by 17, 18 and 32.",
+   "Dallas (13-10) plays in Brooklyn Wednesday, so Thursday is the second night of a back-to-back for the Mavericks.",
+   "First of two meetings this season; the teams meet again Feb 15 in Dallas.",
+   "Embiid scored 26 with 9 rebounds in Orlando, going 10 for 10 from the line."
   ]
  },
  "injuries": [
   {
    "team": "PHI",
    "player": "Jaylen Brown",
-   "status": "Out",
-   "note": "left hamstring; missed Saturday, hasn't played since Nov 25; injury feeds list Monday as his earliest return"
+   "status": "Questionable",
+   "note": "left hamstring; has missed eight straight, did an on-court workout Monday, and Nick Nurse said a Thursday return 'is the plan'"
   },
   {
    "team": "PHI",
    "player": "Dean Wade",
    "status": "Out",
-   "note": "hamstring; missed the last two games"
+   "note": "hamstring; missed the last three games, no update for Thursday yet"
   },
   {
    "team": "PHI",
@@ -43,261 +43,211 @@
    "note": "right Achilles"
   },
   {
-   "team": "ORL",
-   "player": "Franz Wagner",
-   "status": "Day-to-day",
-   "note": "left ankle sprain in the 3rd quarter Saturday; to be re-evaluated in Orlando"
+   "team": "DAL",
+   "player": "Dereck Lively II",
+   "status": "Out",
+   "note": "foot; doing non-contact work, re-evaluation in about two weeks"
   },
   {
-   "team": "ORL",
-   "player": "Paolo Banchero",
+   "team": "DAL",
+   "player": "Sergio De Larrea",
    "status": "Out",
-   "note": "right ankle; no timetable"
+   "note": "knee; could return in about a week (as of Dec 10)"
   },
   {
-   "team": "ORL",
-   "player": "Jonathan Isaac",
+   "team": "DAL",
+   "player": "Tarik Biberovic",
    "status": "Out",
-   "note": "left knee"
-  },
-  {
-   "team": "ORL",
-   "player": "Noah Penda",
-   "status": "Out",
-   "note": "right hamstring"
-  },
-  {
-   "team": "ORL",
-   "player": "Izaiyah Nelson",
-   "status": "Out",
-   "note": "left ankle"
+   "note": "heel; hasn't debuted"
   }
  ],
  "slips": [
   {
    "name": "Props only",
    "legsCount": 9,
-   "fdPrice": 666,
-   "boost": 25,
-   "boosted": 833,
+   "fdPrice": null,
+   "boost": null,
+   "boosted": null,
    "legs": [
     {
      "player": "Tyrese Maxey",
      "stat": "pra",
-     "line": 27,
-     "price": -340,
-     "priceNote": "FanDuel slip, 6:55 PM",
+     "line": 26,
+     "price": null,
+     "priceNote": "price unknown",
      "tag": "Core",
-     "note": "27+ in 20 of 25 games (Kevin's line; draft had 26+).",
-     "actual": 20,
-     "hit": false
+     "note": "26+ in 21 of 26 games."
     },
     {
      "player": "VJ Edgecombe",
      "stat": "pra",
-     "line": 18,
-     "price": -390,
-     "priceNote": "FanDuel slip, 6:55 PM",
+     "line": 15,
+     "price": null,
+     "priceNote": "price unknown",
      "tag": "Solid",
-     "note": "18+ in 21 of 24 games (Kevin's line; draft had 15+).",
-     "actual": 12,
-     "hit": false
+     "note": "15+ in 23 of 25 games."
     },
     {
      "player": "LeBron James",
      "stat": "pra",
      "line": 24,
-     "price": -440,
-     "priceNote": "FanDuel slip, 6:55 PM",
+     "price": null,
+     "priceNote": "price unknown",
      "tag": "Solid",
-     "note": "24+ in 19 of 20 games.",
-     "actual": 21,
-     "hit": false
-    },
-    {
-     "player": "VJ Edgecombe",
-     "stat": "stl",
-     "line": 1,
-     "price": -400,
-     "priceNote": "FanDuel slip, 6:55 PM",
-     "tag": "Solid",
-     "note": "1+ steal in 22 of 24 games. At least 1 steal (first-half play-by-play); final count not found.",
-     "actual": 1,
-     "hit": true
-    },
-    {
-     "player": "LeBron James",
-     "stat": "stl",
-     "line": 1,
-     "price": -245,
-     "priceNote": "FanDuel slip, 6:55 PM",
-     "tag": "Core",
-     "note": "1+ steal in 13 of 19 games. At least 2 steals (first-half play-by-play); final count not found.",
-     "actual": 2,
-     "hit": true
+     "note": "24+ in 19 of 21 games."
     },
     {
      "player": "VJ Edgecombe",
      "stat": "tpm",
      "line": 1,
-     "price": -530,
-     "priceNote": "FanDuel slip, 6:55 PM",
+     "price": null,
+     "priceNote": "price unknown",
      "tag": "Core",
-     "note": "1+ three in 21 of 24 games.",
-     "actual": 1,
-     "hit": true
+     "note": "1+ three in 22 of 25 games."
+    },
+    {
+     "player": "LeBron James",
+     "stat": "stl",
+     "line": 1,
+     "price": null,
+     "priceNote": "price unknown",
+     "tag": "Core",
+     "note": "1+ steal in 14 of 20 games."
+    },
+    {
+     "player": "VJ Edgecombe",
+     "stat": "stl",
+     "line": 1,
+     "price": null,
+     "priceNote": "price unknown",
+     "tag": "Solid",
+     "note": "1+ steal in 23 of 25 games."
+    },
+    {
+     "player": "Tyrese Maxey",
+     "stat": "tpm",
+     "line": 1,
+     "price": null,
+     "priceNote": "price unknown",
+     "tag": "Solid",
+     "note": "1+ three in 21 of 26 games."
     },
     {
      "player": "Kentavious Caldwell-Pope",
      "stat": "tpm",
      "line": 1,
-     "price": -430,
-     "priceNote": "FanDuel slip, 6:55 PM",
+     "price": null,
+     "priceNote": "price unknown",
      "tag": "Solid",
-     "note": "1+ three in 21 of 24 games.",
-     "actual": 0,
-     "hit": false
-    },
-    {
-     "player": "LeBron James",
-     "stat": "tpm",
-     "line": 1,
-     "price": -500,
-     "priceNote": "FanDuel slip, 6:55 PM",
-     "tag": "Solid",
-     "note": "1+ three in 14 of 20 games (Kevin's leg; replaces Maxey 1+ three).",
-     "actual": 2,
-     "hit": true
+     "note": "1+ three in 21 of 25 games."
     },
     {
      "player": "Joel Embiid",
      "stat": "reb",
      "line": 7,
-     "price": -320,
-     "priceNote": "FanDuel slip, 6:55 PM",
+     "price": null,
+     "priceNote": "price unknown",
      "tag": "Risky",
-     "note": "7+ rebounds in 15 of 19 games.",
-     "actual": 9,
-     "hit": true
+     "note": "7+ rebounds in 16 of 20 games."
     }
    ]
   },
   {
-   "name": "With +5.5",
+   "name": "With moneyline",
    "legsCount": 10,
-   "fdPrice": 783,
-   "boost": 25,
-   "boosted": 979,
+   "fdPrice": null,
+   "boost": null,
+   "boosted": null,
    "legs": [
     {
      "player": "Tyrese Maxey",
      "stat": "pra",
-     "line": 27,
-     "price": -340,
-     "priceNote": "FanDuel slip, 6:55 PM",
+     "line": 26,
+     "price": null,
+     "priceNote": "price unknown",
      "tag": "Core",
-     "note": "27+ in 20 of 25 games (Kevin's line; draft had 26+).",
-     "actual": 20,
-     "hit": false
+     "note": "26+ in 21 of 26 games."
     },
     {
      "player": "VJ Edgecombe",
      "stat": "pra",
-     "line": 18,
-     "price": -390,
-     "priceNote": "FanDuel slip, 6:55 PM",
+     "line": 15,
+     "price": null,
+     "priceNote": "price unknown",
      "tag": "Solid",
-     "note": "18+ in 21 of 24 games (Kevin's line; draft had 15+).",
-     "actual": 12,
-     "hit": false
+     "note": "15+ in 23 of 25 games."
     },
     {
      "player": "LeBron James",
      "stat": "pra",
      "line": 24,
-     "price": -440,
-     "priceNote": "FanDuel slip, 6:55 PM",
+     "price": null,
+     "priceNote": "price unknown",
      "tag": "Solid",
-     "note": "24+ in 19 of 20 games.",
-     "actual": 21,
-     "hit": false
-    },
-    {
-     "player": "VJ Edgecombe",
-     "stat": "stl",
-     "line": 1,
-     "price": -400,
-     "priceNote": "FanDuel slip, 6:55 PM",
-     "tag": "Solid",
-     "note": "1+ steal in 22 of 24 games. At least 1 steal (first-half play-by-play); final count not found.",
-     "actual": 1,
-     "hit": true
-    },
-    {
-     "player": "LeBron James",
-     "stat": "stl",
-     "line": 1,
-     "price": -245,
-     "priceNote": "FanDuel slip, 6:55 PM",
-     "tag": "Core",
-     "note": "1+ steal in 13 of 19 games. At least 2 steals (first-half play-by-play); final count not found.",
-     "actual": 2,
-     "hit": true
+     "note": "24+ in 19 of 21 games."
     },
     {
      "player": "VJ Edgecombe",
      "stat": "tpm",
      "line": 1,
-     "price": -530,
-     "priceNote": "FanDuel slip, 6:55 PM",
+     "price": null,
+     "priceNote": "price unknown",
      "tag": "Core",
-     "note": "1+ three in 21 of 24 games.",
-     "actual": 1,
-     "hit": true
+     "note": "1+ three in 22 of 25 games."
+    },
+    {
+     "player": "LeBron James",
+     "stat": "stl",
+     "line": 1,
+     "price": null,
+     "priceNote": "price unknown",
+     "tag": "Core",
+     "note": "1+ steal in 14 of 20 games."
+    },
+    {
+     "player": "VJ Edgecombe",
+     "stat": "stl",
+     "line": 1,
+     "price": null,
+     "priceNote": "price unknown",
+     "tag": "Solid",
+     "note": "1+ steal in 23 of 25 games."
+    },
+    {
+     "player": "Tyrese Maxey",
+     "stat": "tpm",
+     "line": 1,
+     "price": null,
+     "priceNote": "price unknown",
+     "tag": "Solid",
+     "note": "1+ three in 21 of 26 games."
     },
     {
      "player": "Kentavious Caldwell-Pope",
      "stat": "tpm",
      "line": 1,
-     "price": -430,
-     "priceNote": "FanDuel slip, 6:55 PM",
+     "price": null,
+     "priceNote": "price unknown",
      "tag": "Solid",
-     "note": "1+ three in 21 of 24 games.",
-     "actual": 0,
-     "hit": false
-    },
-    {
-     "player": "LeBron James",
-     "stat": "tpm",
-     "line": 1,
-     "price": -500,
-     "priceNote": "FanDuel slip, 6:55 PM",
-     "tag": "Solid",
-     "note": "1+ three in 14 of 20 games (Kevin's leg; replaces Maxey 1+ three).",
-     "actual": 2,
-     "hit": true
+     "note": "1+ three in 21 of 25 games."
     },
     {
      "player": "Joel Embiid",
      "stat": "reb",
      "line": 7,
-     "price": -320,
-     "priceNote": "FanDuel slip, 6:55 PM",
+     "price": null,
+     "priceNote": "price unknown",
      "tag": "Risky",
-     "note": "7+ rebounds in 15 of 19 games.",
-     "actual": 9,
-     "hit": true
+     "note": "7+ rebounds in 16 of 20 games."
     },
     {
      "player": "76ers",
-     "stat": "spread",
-     "line": 5.5,
-     "price": -275,
-     "priceNote": "FanDuel slip, 6:55 PM",
-     "tag": "Solid",
-     "note": "Sixers can lose by up to 5 in Orlando (alt line on Kevin's slip).",
-     "actual": -32,
-     "hit": false
+     "stat": "ml",
+     "line": 0,
+     "price": null,
+     "priceNote": "price unknown",
+     "tag": "Risky",
+     "note": "Sixers to win at home; Dallas plays in Brooklyn the night before."
     }
    ]
   }
@@ -306,179 +256,172 @@
   {
    "player": "Jaylen Brown",
    "stat": "pra",
-   "line": 25,
+   "line": 22,
    "effect": "If Brown is cleared, swap him in for VJ 1+ steal.",
-   "note": "25+ in 12 of 16; hasn't played since Nov 25."
+   "note": "22+ in 14 of 16; hasn't played since Nov 25."
   },
   {
-   "player": "Tyrese Maxey",
-   "stat": "stl",
+   "player": "LeBron James",
+   "stat": "tpm",
    "line": 1,
    "effect": "If Maxey's threes stay cold, swap for Maxey 1+ three.",
-   "note": "1+ in 16 of 24; 3 or more in three of his last four."
+   "note": "1+ in 15 of 21; made one in each of his last six."
   },
   {
    "player": "LeBron James",
    "stat": "ast",
    "line": 5,
    "effect": "If Embiid sits, swap for Embiid 7+ rebounds.",
-   "note": "5+ in 16 of 20."
+   "note": "5+ in 17 of 21."
   },
   {
    "player": "VJ Edgecombe",
    "stat": "reb",
    "line": 4,
    "effect": "If LeBron sits, swap for LeBron 24+ pts + reb + ast.",
-   "note": "4+ in 20 of 24."
+   "note": "4+ in 21 of 25."
   }
  ],
  "tuner": [
-  "If the slips come in well short of +1000, Maxey 27+ pts + reb + ast (20 of 25) is the next step up.",
-  "LeBron 1+ three (14 of 20, 14 threes in his last five) is an add-on if a tenth prop is needed.",
-  "VJ stays at 15+ pts + reb + ast per the playbook (23 of 24).",
-  "Embiid 6+ rebounds (17 of 19) is the safer version if 7+ feels thin."
+  "If the slips come in well short of +1000, Maxey 27+ pts + reb + ast (20 of 26) is the next step up.",
+  "VJ stays at 15+ pts + reb + ast per the playbook (23 of 25); 18+ missed Monday with 12.",
+  "Embiid 6+ rebounds (18 of 20) is the safer version if 7+ feels thin.",
+  "If the moneyline is priced longer than about -250, a Sixers alt spread like +4.5 keeps the game-line leg in range."
  ],
  "analysis": {
-  "game": "2026-12-14",
-  "written": "2026-12-14T19:00:00-05:00",
-  "summary": "Kevin's slips lean on Maxey, VJ and LeBron pts + reb + ast lines that hit in 80% to 95% of games, plus threes from VJ, Caldwell-Pope and LeBron. Maxey's three is off the slip, which removes his recent cold streak from deep. The main risk is another lopsided loss, which would hit the +5.5 and the scoring legs together.",
+  "game": "2026-12-17",
+  "written": "2026-12-14T22:45:00-05:00",
+  "summary": "A draft built on the legs that hit most this season: Maxey, VJ and LeBron pts + reb + ast, threes from VJ, Maxey and Caldwell-Pope, VJ and LeBron steals and Embiid rebounds. Dallas is on the second night of a back-to-back without Dereck Lively. The main risk is the Sixers' form: four straight losses, three of them blowouts that cut starters' minutes.",
   "slips": {
-   "Props only": "Nine props on Maxey, VJ, LeBron, Caldwell-Pope and Embiid, each hitting in about 68% to 95% of games.",
-   "With +5.5": "Adds the Sixers +5.5, so they can lose by up to 5 in Orlando."
+   "Props only": "Nine props that each hit in about 70% to 92% of games this season.",
+   "With moneyline": "Adds a Sixers win at home against a tired Dallas team; the refresh confirms the price."
   },
   "watch": [
    {
-    "kind": "Overlap",
-    "title": "LeBron carries three legs",
-    "text": "LeBron has the 24+ pts + reb + ast, a steal and now a three on both slips. A quiet night or early rest from him can sink more than one leg.",
-    "legs": [
-     "LeBron 24+ pts + reb + ast",
-     "LeBron 1+ steal",
-     "LeBron 1+ three"
-    ],
-    "level": "brass"
-   },
-   {
     "kind": "Form",
-    "title": "Three straight losses",
-    "text": "The Sixers lost the last two at home by 17 and 18. Another blowout would put the +5.5 and the pts + reb + ast legs at risk together.",
+    "title": "Four straight losses",
+    "text": "The Sixers lost the last three by 17, 18 and 32. In Monday's blowout Maxey, VJ and LeBron all missed their pts + reb + ast lines together.",
     "legs": [
-     "Sixers +5.5",
-     "Maxey 27+ pts + reb + ast",
-     "LeBron 24+ pts + reb + ast"
+     "Maxey 26+ pts + reb + ast",
+     "VJ 15+ pts + reb + ast",
+     "LeBron 24+ pts + reb + ast",
+     "Sixers moneyline"
+    ],
+    "level": "red"
+   },
+   {
+    "kind": "Rest",
+    "title": "Dallas on a back-to-back",
+    "text": "The Mavericks play in Brooklyn Wednesday night, while the Sixers have two days off. Tired legs tend to help the home team late.",
+    "legs": [
+     "Sixers moneyline"
+    ],
+    "level": "good"
+   },
+   {
+    "kind": "Size",
+    "title": "No Lively for Dallas",
+    "text": "Dereck Lively is out with a foot injury, so Dallas is thinner inside. That helps Embiid on the glass.",
+    "legs": [
+     "Embiid 7+ rebounds"
+    ],
+    "level": "good"
+   },
+   {
+    "kind": "Injuries",
+    "title": "Brown may return",
+    "text": "If Brown plays, he takes shots from Maxey and VJ, and the bench swap puts his pts + reb + ast in for VJ's steal.",
+    "legs": [
+     "Maxey 26+ pts + reb + ast",
+     "VJ 15+ pts + reb + ast"
     ],
     "level": "brass"
-   },
-   {
-    "kind": "Injuries",
-    "title": "Wagner's ankle",
-    "text": "Franz Wagner sprained his left ankle Saturday. If he sits, Orlando loses its main creator, which helps the +5.5.",
-    "legs": [
-     "Sixers +5.5"
-    ],
-    "level": "good"
-   },
-   {
-    "kind": "Injuries",
-    "title": "Brown out again",
-    "text": "Brown sits again, so Maxey, VJ and LeBron keep the bigger shot share that their pts + reb + ast lines rely on.",
-    "legs": [
-     "Maxey 27+ pts + reb + ast",
-     "VJ 18+ pts + reb + ast"
-    ],
-    "level": "good"
    }
   ],
   "legs": [
    {
     "player": "Tyrese Maxey",
     "stat": "pra",
-    "line": 27,
-    "why": "27+ in 20 of 25, with 27 and 32 in his last two even without a three."
+    "line": 26,
+    "why": "26+ in 21 of 26, but he had 20 Monday (15 points) in the blowout."
    },
    {
     "player": "VJ Edgecombe",
     "stat": "pra",
-    "line": 18,
-    "why": "18+ in 21 of 24, and 20 or more in each of his last five."
+    "line": 15,
+    "why": "15+ in 23 of 25; Monday's 12 was one of only two misses."
    },
    {
     "player": "LeBron James",
     "stat": "pra",
     "line": 24,
-    "why": "24+ in 19 of 20, with 25 Saturday (16/4/5)."
+    "why": "24+ in 19 of 21; he had 21 Monday in a blowout."
    },
    {
     "player": "VJ Edgecombe",
     "stat": "tpm",
     "line": 1,
-    "why": "1+ three in 21 of 24, but he went 0 for 3 Saturday, his first miss on our slips."
+    "why": "1+ three in 22 of 25, and he made one Monday after an 0 for 3 Saturday."
    },
    {
     "player": "LeBron James",
     "stat": "stl",
     "line": 1,
-    "why": "1+ steal in 13 of 19; he had none Saturday."
+    "why": "1+ steal in 14 of 20, with at least two in the first half Monday."
    },
    {
     "player": "VJ Edgecombe",
     "stat": "stl",
     "line": 1,
-    "why": "1+ steal in 22 of 24, with 3 Saturday."
+    "why": "1+ steal in 23 of 25."
    },
    {
     "player": "Tyrese Maxey",
     "stat": "tpm",
     "line": 1,
-    "why": "1+ three in 20 of 25, but 0 in each of his last three games."
+    "why": "1+ three in 21 of 26, but only two threes in his last five games."
    },
    {
     "player": "Kentavious Caldwell-Pope",
     "stat": "tpm",
     "line": 1,
-    "why": "1+ three in 21 of 24, with 3 Saturday; he's made one in each of his last seven."
-   },
-   {
-    "player": "LeBron James",
-    "stat": "tpm",
-    "line": 1,
-    "why": "1+ three in 14 of 20, but he has made at least one in each of his last five (3, 2, 5, 1, 3)."
+    "why": "1+ three in 21 of 25; Monday's 0 for 1 ended a run of seven straight."
    },
    {
     "player": "Joel Embiid",
     "stat": "reb",
     "line": 7,
-    "why": "7+ rebounds in 15 of 19, and 11 Saturday against this same Orlando front line."
+    "why": "7+ rebounds in 16 of 20, with 7 or more in each of his last five, and Dallas is without Lively."
    },
    {
     "player": "76ers",
-    "stat": "spread",
-    "line": 5.5,
-    "why": "Orlando won by 18 Saturday, but the Sixers won by 5 in Orlando on Nov 18; +5.5 covers a close loss."
+    "stat": "ml",
+    "line": 0,
+    "why": "Prediction markets have the Sixers at about 60% at home against a team on a back-to-back, but they've lost four straight."
    },
    {
     "player": "Jaylen Brown",
     "stat": "pra",
-    "line": 25,
-    "why": "25+ in 12 of 16, but he hasn't played since Nov 25 (hamstring)."
+    "line": 22,
+    "why": "22+ in 14 of 16, but he hasn't played since Nov 25 (hamstring)."
    },
    {
-    "player": "Tyrese Maxey",
-    "stat": "stl",
+    "player": "LeBron James",
+    "stat": "tpm",
     "line": 1,
-    "why": "1+ steal in 16 of 24, with 3 or more in three of his last four."
+    "why": "1+ three in 15 of 21, and at least one in each of his last six."
    },
    {
     "player": "LeBron James",
     "stat": "ast",
     "line": 5,
-    "why": "5+ assists in 16 of 20, with 5 Saturday."
+    "why": "5+ assists in 17 of 21, with 6 Monday."
    },
    {
     "player": "VJ Edgecombe",
     "stat": "reb",
     "line": 4,
-    "why": "4+ rebounds in 20 of 24."
+    "why": "4+ rebounds in 21 of 25."
    }
   ]
  }

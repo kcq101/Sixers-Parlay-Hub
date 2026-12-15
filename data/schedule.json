@@ -2,27 +2,22 @@
  "note": "Claude does the research on a schedule. Kevin builds and locks the final slip in FanDuel.",
  "updates": [
   {
-   "when": "2026-12-14T12:40:00-05:00",
+   "when": "2026-12-17T12:40:00-05:00",
    "what": "Refresh the picks",
-   "detail": "Adds FanDuel prices, the injury report and the line.",
-   "status": "failed",
-   "result": "Didn't run: the task was never created, so no prices or line were added."
+   "detail": "Adds FanDuel prices, the injury report (Brown's return) and the line, and confirms the game-line leg. Waiting on Kevin's OK: scheduled runs can't create this task themselves.",
+   "status": "scheduled"
   },
   {
-   "when": "2026-12-14T18:20:00-05:00",
+   "when": "2026-12-17T18:20:00-05:00",
    "what": "Final check before tip",
-   "detail": "Checks the final injury report and starting lineups before tip.",
-   "status": "done",
-   "doneAt": "2026-12-14T18:50:00-05:00",
-   "result": "Ran late, ten minutes before tip: all five leg players are starting, so no swaps were made."
+   "detail": "Checks the final injury report and starting lineups 40 minutes before tip and swaps any leg whose player is out or limited. Waiting on Kevin's OK: scheduled runs can't create this task themselves.",
+   "status": "scheduled"
   },
   {
-   "when": "2026-12-14T22:05:00-05:00",
+   "when": "2026-12-17T21:55:00-05:00",
    "what": "Grade the slip",
-   "detail": "Pulls the final box score, grades each leg, adds the game to the season logs, and drafts the next game.",
-   "status": "done",
-   "doneAt": "2026-12-14T22:30:00-05:00",
-   "result": "Lost 133-101: Props only went 5 of 9 and With +5.5 went 5 of 10; Maxey, VJ and LeBron pts + reb + ast and Caldwell-Pope's three missed on both."
+   "detail": "Pulls the final box score, grades each leg, adds the game to the season logs, and drafts the next game. Waiting on Kevin's OK: scheduled runs can't create this task themselves.",
+   "status": "scheduled"
   }
  ]
 }
