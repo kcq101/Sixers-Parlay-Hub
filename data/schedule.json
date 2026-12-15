@@ -20,7 +20,9 @@
    "when": "2026-12-14T22:05:00-05:00",
    "what": "Grade the slip",
    "detail": "Pulls the final box score, grades each leg, adds the game to the season logs, and drafts the next game.",
-   "status": "scheduled"
+   "status": "done",
+   "doneAt": "2026-12-14T22:30:00-05:00",
+   "result": "Lost 133-101: Props only went 5 of 9 and With +5.5 went 5 of 10; Maxey, VJ and LeBron pts + reb + ast and Caldwell-Pope's three missed on both."
   }
  ]
 }

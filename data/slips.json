@@ -3042,6 +3042,165 @@
     }
    ],
    "note": "Lost 118-100 to Orlando at home. Missed VJ 1+ three (0), LeBron 5+ rebounds (4), Sixers +6.5 (lost by 18)."
+  },
+  {
+   "date": "2026-12-14",
+   "opp": "ORL",
+   "home": false,
+   "final": "L 101-133",
+   "label": "props only",
+   "price": 666,
+   "boost": 25,
+   "boosted": 833,
+   "legs": [
+    {
+     "player": "Tyrese Maxey",
+     "stat": "pra",
+     "line": 27,
+     "actual": 20,
+     "hit": false
+    },
+    {
+     "player": "VJ Edgecombe",
+     "stat": "pra",
+     "line": 18,
+     "actual": 12,
+     "hit": false
+    },
+    {
+     "player": "LeBron James",
+     "stat": "pra",
+     "line": 24,
+     "actual": 21,
+     "hit": false
+    },
+    {
+     "player": "VJ Edgecombe",
+     "stat": "stl",
+     "line": 1,
+     "actual": 1,
+     "hit": true
+    },
+    {
+     "player": "LeBron James",
+     "stat": "stl",
+     "line": 1,
+     "actual": 2,
+     "hit": true
+    },
+    {
+     "player": "VJ Edgecombe",
+     "stat": "tpm",
+     "line": 1,
+     "actual": 1,
+     "hit": true
+    },
+    {
+     "player": "Kentavious Caldwell-Pope",
+     "stat": "tpm",
+     "line": 1,
+     "actual": 0,
+     "hit": false
+    },
+    {
+     "player": "LeBron James",
+     "stat": "tpm",
+     "line": 1,
+     "actual": 2,
+     "hit": true
+    },
+    {
+     "player": "Joel Embiid",
+     "stat": "reb",
+     "line": 7,
+     "actual": 9,
+     "hit": true
+    }
+   ],
+   "note": "Lost 133-101 in Orlando. Missed Maxey 27+ pts + reb + ast (20), VJ 18+ pts + reb + ast (12), LeBron 24+ pts + reb + ast (21), Caldwell-Pope 1+ three (0). VJ's and LeBron's steals are first-half counts (at least 1 and 2); the final box wasn't reachable."
+  },
+  {
+   "date": "2026-12-14",
+   "opp": "ORL",
+   "home": false,
+   "final": "L 101-133",
+   "label": "with +5.5",
+   "price": 783,
+   "boost": 25,
+   "boosted": 979,
+   "legs": [
+    {
+     "player": "Tyrese Maxey",
+     "stat": "pra",
+     "line": 27,
+     "actual": 20,
+     "hit": false
+    },
+    {
+     "player": "VJ Edgecombe",
+     "stat": "pra",
+     "line": 18,
+     "actual": 12,
+     "hit": false
+    },
+    {
+     "player": "LeBron James",
+     "stat": "pra",
+     "line": 24,
+     "actual": 21,
+     "hit": false
+    },
+    {
+     "player": "VJ Edgecombe",
+     "stat": "stl",
+     "line": 1,
+     "actual": 1,
+     "hit": true
+    },
+    {
+     "player": "LeBron James",
+     "stat": "stl",
+     "line": 1,
+     "actual": 2,
+     "hit": true
+    },
+    {
+     "player": "VJ Edgecombe",
+     "stat": "tpm",
+     "line": 1,
+     "actual": 1,
+     "hit": true
+    },
+    {
+     "player": "Kentavious Caldwell-Pope",
+     "stat": "tpm",
+     "line": 1,
+     "actual": 0,
+     "hit": false
+    },
+    {
+     "player": "LeBron James",
+     "stat": "tpm",
+     "line": 1,
+     "actual": 2,
+     "hit": true
+    },
+    {
+     "player": "Joel Embiid",
+     "stat": "reb",
+     "line": 7,
+     "actual": 9,
+     "hit": true
+    },
+    {
+     "player": "76ers",
+     "stat": "spread",
+     "line": 5.5,
+     "actual": -32,
+     "hit": false
+    }
+   ],
+   "note": "Lost 133-101 in Orlando. Missed Maxey 27+ pts + reb + ast (20), VJ 18+ pts + reb + ast (12), LeBron 24+ pts + reb + ast (21), Caldwell-Pope 1+ three (0), Sixers +5.5 (lost by 32). VJ's and LeBron's steals are first-half counts (at least 1 and 2); the final box wasn't reachable."
   }
  ]
 }
