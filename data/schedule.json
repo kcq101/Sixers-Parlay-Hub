@@ -17,7 +17,7 @@
    "result": "Ran late, ten minutes before tip: all five leg players are starting, so no swaps were made."
   },
   {
-   "when": "2026-12-14T21:55:00-05:00",
+   "when": "2026-12-14T22:05:00-05:00",
    "what": "Grade the slip",
    "detail": "Pulls the final box score, grades each leg, adds the game to the season logs, and drafts the next game.",
    "status": "scheduled"
