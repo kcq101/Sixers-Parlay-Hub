@@ -107,7 +107,7 @@ The pre-game read shown on AI: The Answers (and summarized on The Game tab). Wri
    - **final check** — tip minus 40 minutes. Prompt: same pattern with Step C.
    - **grade** — tip plus 2 hours 55 minutes. Prompt: same pattern with Step D (which includes drafting and scheduling the next game).
 3. If a computed time has already passed, do that step now in this run instead of scheduling it.
-4. If `create_trigger` isn't available, say so in Kevin's message. The Watchdog will retry.
+4. If `create_trigger` isn't available, or it's refused because a scheduled run needs Kevin's approval, ask him for that approval right away. Send a `PushNotification` (with `<routine_summary>` tags) whose first sentence asks him to reply "create them" in this session. List each missing task with its ET time, and say which one runs first. Don't wait for the end of the run to send it. In `schedule.json`, mark those entries "Waiting on Kevin's OK". If Kevin replies in the session, create the tasks then. The Watchdog asks again if they're still missing.
 
 ## Step F — Ship (every run that changes files)
 1. Validate every JSON file (`python3 -m json.tool`) and run `node --check js/app.js js/live.js`.
