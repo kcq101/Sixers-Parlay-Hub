@@ -19,7 +19,9 @@
    "when": "2026-12-17T22:05:00-05:00",
    "what": "Grade the slip",
    "detail": "Pulls the final box score, grades each leg, adds the game to the season logs, and drafts the next game. Moved to 10:05 PM for the 7:10 tip.",
-   "status": "scheduled"
+   "status": "done",
+   "doneAt": "2026-12-17T22:20:00-05:00",
+   "result": "Graded: Sixers won 111-108; Props only went 5 of 9 and With moneyline 6 of 10 (Brown's two legs, Maxey's steal and Embiid's block missed)."
   }
  ]
 }

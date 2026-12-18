@@ -1,7 +1,7 @@
 {
- "status": "final",
- "statusNote": "Kevin placed both slips at 6:45 PM, with no profit boost. With moneyline (10 legs) is +915 and Props only (9 legs) is +764. His slips bring Jaylen Brown back (19+ pts + reb + ast and 1+ three), add Maxey 1+ steal, Embiid 1+ block and Embiid 15+ points, move VJ to 18+ and LeBron to 23+ pts + reb + ast, and drop the threes from VJ, Maxey and Caldwell-Pope, LeBron's steal and Embiid's rebounds. The refresh and final check didn't run today (their tasks were never created), so injuries and the main line weren't checked here. Prices are from Kevin's FanDuel slip.",
- "updated": "2026-12-17T18:55:00-05:00",
+ "status": "graded",
+ "statusNote": "Final: Sixers 111, Mavericks 108. Props only went 5 of 9: missed Brown 19+ pts + reb + ast (11, in 25 minutes in his first game back), Brown 1+ three (0 of 4), Maxey 1+ steal (0) and Embiid 1+ block (0). With moneyline went 6 of 10: the same four misses, with the Sixers win by 3 a hit. Hits: Maxey 37 pts + reb + ast (31 points, 5 threes), LeBron 34, VJ 25 with 4 steals, Embiid 30 points. Box score from ESPN's final, cross-checked with Bleacher Report.",
+ "updated": "2026-12-17T22:05:00-05:00",
  "game": {
   "date": "2026-12-17",
   "tip": "7:10 PM ET",
@@ -76,7 +76,9 @@
      "price": -450,
      "priceNote": "FanDuel slip, 6:45 PM",
      "tag": "Solid",
-     "note": "23+ in 19 of 21 games (Kevin's line; draft had 24+)."
+     "note": "23+ in 19 of 21 games (Kevin's line; draft had 24+).",
+     "actual": 34,
+     "hit": true
     },
     {
      "player": "Tyrese Maxey",
@@ -85,7 +87,9 @@
      "price": -390,
      "priceNote": "FanDuel slip, 6:45 PM",
      "tag": "Core",
-     "note": "26+ in 21 of 26 games."
+     "note": "26+ in 21 of 26 games.",
+     "actual": 37,
+     "hit": true
     },
     {
      "player": "Jaylen Brown",
@@ -94,7 +98,9 @@
      "price": -390,
      "priceNote": "FanDuel slip, 6:45 PM",
      "tag": "Core",
-     "note": "19+ in 15 of 16 games; first game back from his hamstring."
+     "note": "19+ in 15 of 16 games; first game back from his hamstring.",
+     "actual": 11,
+     "hit": false
     },
     {
      "player": "Tyrese Maxey",
@@ -103,7 +109,9 @@
      "price": -400,
      "priceNote": "FanDuel slip, 6:45 PM",
      "tag": "Solid",
-     "note": "1+ steal in 16 of 24 games."
+     "note": "1+ steal in 16 of 24 games.",
+     "actual": 0,
+     "hit": false
     },
     {
      "player": "VJ Edgecombe",
@@ -112,7 +120,9 @@
      "price": -360,
      "priceNote": "FanDuel slip, 6:45 PM",
      "tag": "Solid",
-     "note": "1+ steal in 22 of 24 games."
+     "note": "1+ steal in 22 of 24 games.",
+     "actual": 4,
+     "hit": true
     },
     {
      "player": "Jaylen Brown",
@@ -121,7 +131,9 @@
      "price": -370,
      "priceNote": "FanDuel slip, 6:45 PM",
      "tag": "Solid",
-     "note": "1+ three in 13 of 16 games."
+     "note": "1+ three in 13 of 16 games.",
+     "actual": 0,
+     "hit": false
     },
     {
      "player": "Joel Embiid",
@@ -130,7 +142,9 @@
      "price": -275,
      "priceNote": "FanDuel slip, 6:45 PM",
      "tag": "Risky",
-     "note": "1+ block in 11 of 18 games (Kevin's leg; the playbook skips Embiid blocks)."
+     "note": "1+ block in 11 of 18 games (Kevin's leg; the playbook skips Embiid blocks).",
+     "actual": 0,
+     "hit": false
     },
     {
      "player": "VJ Edgecombe",
@@ -139,7 +153,9 @@
      "price": -350,
      "priceNote": "FanDuel slip, 6:45 PM",
      "tag": "Solid",
-     "note": "18+ in 21 of 25 games (Kevin's line; draft had 15+)."
+     "note": "18+ in 21 of 25 games (Kevin's line; draft had 15+).",
+     "actual": 25,
+     "hit": true
     },
     {
      "player": "Joel Embiid",
@@ -148,7 +164,9 @@
      "price": -520,
      "priceNote": "FanDuel slip, 6:45 PM",
      "tag": "Risky",
-     "note": "15+ points in 13 of 20 games (Kevin's leg)."
+     "note": "15+ points in 13 of 20 games (Kevin's leg).",
+     "actual": 30,
+     "hit": true
     }
    ]
   },
@@ -166,7 +184,9 @@
      "price": -450,
      "priceNote": "FanDuel slip, 6:45 PM",
      "tag": "Solid",
-     "note": "23+ in 19 of 21 games (Kevin's line; draft had 24+)."
+     "note": "23+ in 19 of 21 games (Kevin's line; draft had 24+).",
+     "actual": 34,
+     "hit": true
     },
     {
      "player": "Tyrese Maxey",
@@ -175,7 +195,9 @@
      "price": -390,
      "priceNote": "FanDuel slip, 6:45 PM",
      "tag": "Core",
-     "note": "26+ in 21 of 26 games."
+     "note": "26+ in 21 of 26 games.",
+     "actual": 37,
+     "hit": true
     },
     {
      "player": "Jaylen Brown",
@@ -184,7 +206,9 @@
      "price": -390,
      "priceNote": "FanDuel slip, 6:45 PM",
      "tag": "Core",
-     "note": "19+ in 15 of 16 games; first game back from his hamstring."
+     "note": "19+ in 15 of 16 games; first game back from his hamstring.",
+     "actual": 11,
+     "hit": false
     },
     {
      "player": "Tyrese Maxey",
@@ -193,7 +217,9 @@
      "price": -400,
      "priceNote": "FanDuel slip, 6:45 PM",
      "tag": "Solid",
-     "note": "1+ steal in 16 of 24 games."
+     "note": "1+ steal in 16 of 24 games.",
+     "actual": 0,
+     "hit": false
     },
     {
      "player": "VJ Edgecombe",
@@ -202,7 +228,9 @@
      "price": -360,
      "priceNote": "FanDuel slip, 6:45 PM",
      "tag": "Solid",
-     "note": "1+ steal in 22 of 24 games."
+     "note": "1+ steal in 22 of 24 games.",
+     "actual": 4,
+     "hit": true
     },
     {
      "player": "Jaylen Brown",
@@ -211,7 +239,9 @@
      "price": -370,
      "priceNote": "FanDuel slip, 6:45 PM",
      "tag": "Solid",
-     "note": "1+ three in 13 of 16 games."
+     "note": "1+ three in 13 of 16 games.",
+     "actual": 0,
+     "hit": false
     },
     {
      "player": "Joel Embiid",
@@ -220,7 +250,9 @@
      "price": -275,
      "priceNote": "FanDuel slip, 6:45 PM",
      "tag": "Risky",
-     "note": "1+ block in 11 of 18 games (Kevin's leg; the playbook skips Embiid blocks)."
+     "note": "1+ block in 11 of 18 games (Kevin's leg; the playbook skips Embiid blocks).",
+     "actual": 0,
+     "hit": false
     },
     {
      "player": "VJ Edgecombe",
@@ -229,7 +261,9 @@
      "price": -350,
      "priceNote": "FanDuel slip, 6:45 PM",
      "tag": "Solid",
-     "note": "18+ in 21 of 25 games (Kevin's line; draft had 15+)."
+     "note": "18+ in 21 of 25 games (Kevin's line; draft had 15+).",
+     "actual": 25,
+     "hit": true
     },
     {
      "player": "Joel Embiid",
@@ -238,7 +272,9 @@
      "price": -520,
      "priceNote": "FanDuel slip, 6:45 PM",
      "tag": "Risky",
-     "note": "15+ points in 13 of 20 games (Kevin's leg)."
+     "note": "15+ points in 13 of 20 games (Kevin's leg).",
+     "actual": 30,
+     "hit": true
     },
     {
      "player": "76ers",
@@ -247,7 +283,9 @@
      "price": -290,
      "priceNote": "FanDuel slip, 6:45 PM",
      "tag": "Risky",
-     "note": "Sixers to win at home; Dallas played in Brooklyn the night before."
+     "note": "Sixers to win at home; Dallas played in Brooklyn the night before.",
+     "actual": 3,
+     "hit": true
     }
    ]
   }

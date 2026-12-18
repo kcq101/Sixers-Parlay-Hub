@@ -3201,6 +3201,165 @@
     }
    ],
    "note": "Lost 133-101 in Orlando. Missed Maxey 27+ pts + reb + ast (20), VJ 18+ pts + reb + ast (12), LeBron 24+ pts + reb + ast (21), Caldwell-Pope 1+ three (0), Sixers +5.5 (lost by 32). VJ's and LeBron's steals are first-half counts (at least 1 and 2); the final box wasn't reachable."
+  },
+  {
+   "date": "2026-12-17",
+   "opp": "DAL",
+   "home": true,
+   "final": "W 111-108",
+   "label": "props only",
+   "price": 764,
+   "boost": null,
+   "boosted": null,
+   "legs": [
+    {
+     "player": "LeBron James",
+     "stat": "pra",
+     "line": 23,
+     "actual": 34,
+     "hit": true
+    },
+    {
+     "player": "Tyrese Maxey",
+     "stat": "pra",
+     "line": 26,
+     "actual": 37,
+     "hit": true
+    },
+    {
+     "player": "Jaylen Brown",
+     "stat": "pra",
+     "line": 19,
+     "actual": 11,
+     "hit": false
+    },
+    {
+     "player": "Tyrese Maxey",
+     "stat": "stl",
+     "line": 1,
+     "actual": 0,
+     "hit": false
+    },
+    {
+     "player": "VJ Edgecombe",
+     "stat": "stl",
+     "line": 1,
+     "actual": 4,
+     "hit": true
+    },
+    {
+     "player": "Jaylen Brown",
+     "stat": "tpm",
+     "line": 1,
+     "actual": 0,
+     "hit": false
+    },
+    {
+     "player": "Joel Embiid",
+     "stat": "blk",
+     "line": 1,
+     "actual": 0,
+     "hit": false
+    },
+    {
+     "player": "VJ Edgecombe",
+     "stat": "pra",
+     "line": 18,
+     "actual": 25,
+     "hit": true
+    },
+    {
+     "player": "Joel Embiid",
+     "stat": "pts",
+     "line": 15,
+     "actual": 30,
+     "hit": true
+    }
+   ],
+   "note": "Won 111-108 over Dallas at home. Missed Brown 19+ pts + reb + ast (11, 25 minutes in his return), Brown 1+ three (0), Maxey 1+ steal (0), Embiid 1+ block (0)."
+  },
+  {
+   "date": "2026-12-17",
+   "opp": "DAL",
+   "home": true,
+   "final": "W 111-108",
+   "label": "with moneyline",
+   "price": 915,
+   "boost": null,
+   "boosted": null,
+   "legs": [
+    {
+     "player": "LeBron James",
+     "stat": "pra",
+     "line": 23,
+     "actual": 34,
+     "hit": true
+    },
+    {
+     "player": "Tyrese Maxey",
+     "stat": "pra",
+     "line": 26,
+     "actual": 37,
+     "hit": true
+    },
+    {
+     "player": "Jaylen Brown",
+     "stat": "pra",
+     "line": 19,
+     "actual": 11,
+     "hit": false
+    },
+    {
+     "player": "Tyrese Maxey",
+     "stat": "stl",
+     "line": 1,
+     "actual": 0,
+     "hit": false
+    },
+    {
+     "player": "VJ Edgecombe",
+     "stat": "stl",
+     "line": 1,
+     "actual": 4,
+     "hit": true
+    },
+    {
+     "player": "Jaylen Brown",
+     "stat": "tpm",
+     "line": 1,
+     "actual": 0,
+     "hit": false
+    },
+    {
+     "player": "Joel Embiid",
+     "stat": "blk",
+     "line": 1,
+     "actual": 0,
+     "hit": false
+    },
+    {
+     "player": "VJ Edgecombe",
+     "stat": "pra",
+     "line": 18,
+     "actual": 25,
+     "hit": true
+    },
+    {
+     "player": "Joel Embiid",
+     "stat": "pts",
+     "line": 15,
+     "actual": 30,
+     "hit": true
+    },
+    {
+     "player": "76ers",
+     "stat": "ml",
+     "line": 0,
+     "actual": 3,
+     "hit": true
+    }
+   ],
+   "note": "Won 111-108 over Dallas at home. Missed Brown 19+ pts + reb + ast (11, 25 minutes in his return), Brown 1+ three (0), Maxey 1+ steal (0), Embiid 1+ block (0). The moneyline hit."
   }
  ]
 }
