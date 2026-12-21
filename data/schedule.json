@@ -13,7 +13,9 @@
    "when": "2026-12-21T18:20:00-05:00",
    "what": "Final check before tip",
    "detail": "Checks the final injury report and starting lineups 40 minutes before tip and swaps any leg whose player is out or limited.",
-   "status": "scheduled"
+   "status": "done",
+   "doneAt": "2026-12-21T18:25:00-05:00",
+   "result": "No new injuries or minutes limits and the line held near Sixers -1.5, so no legs were swapped and both slips are final."
   },
   {
    "when": "2026-12-21T21:55:00-05:00",
