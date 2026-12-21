@@ -1,7 +1,7 @@
 {
  "status": "draft",
- "statusNote": "Draft for Monday at Charlotte, made late Thursday after the Dallas win. No sportsbook line or prices are posted yet. The refresh runs at 12:40 PM Monday to add the injury report, the line and FanDuel prices (once Kevin approves the scheduled runs).",
- "updated": "2026-12-17T22:40:00-05:00",
+ "statusNote": "Refreshed 12:55 PM Monday. Embiid is out (left ankle), so Embiid 6+ rebounds is swapped for Caldwell-Pope 1+ three on both slips. No other Sixers starter is on the report; Rupert is doubtful and Barlow probable. The line moved to a near pick'em: Sixers -1.5, moneyline -124, total 214.5 (DraftKings). The moneyline leg at -124 is far longer than the -200 to -550 range; suggested fix: swap it for Sixers +4.5 (on the bench), the playbook's near pick'em line. FanDuel milestone prices for the player legs weren't findable yet, so they stay 'price unknown'. The final check runs about 6:20 PM.",
+ "updated": "2026-12-21T12:55:00-05:00",
  "game": {
   "date": "2026-12-21",
   "tip": "7:00 PM ET",
@@ -11,14 +11,14 @@
   "venue": "Spectrum Center",
   "records": {
    "PHI": "19-9",
-   "CHA": "8-17"
+   "CHA": "9-18"
   },
-  "spread": "No line posted yet",
-  "line": "No sportsbook line posted yet (checked 10:30 PM Dec 17). ESPN's predictor gives the Sixers about 69%; Kalshi has them near 60%. The refresh sets the spread, moneyline and total.",
+  "spread": "Sixers -1.5",
+  "line": "Sixers -1.5 (-113), moneyline -124 (Hornets +104), total 214.5 (DraftKings via SI, 11:58 AM ET). It was closer to a 69% Sixers game before Embiid was ruled out.",
   "lastMeeting": "Sixers won 109-104 in Charlotte on Oct 31; Maxey scored 38.",
   "notes": [
    "The Sixers (19-9) snapped a four-game skid Thursday, 111-108 over Dallas, with Maxey scoring 31 and Embiid 30.",
-   "Charlotte (8-17) has won three straight and hosts Oklahoma City Friday and Portland Saturday before Monday.",
+   "Charlotte (9-18) lost 119-108 in overtime at Portland on Saturday; Coby White scored 30.",
    "Second meeting this season: Maxey scored 38 in the Sixers' 109-104 win in Charlotte on Oct 31.",
    "Houston visits Wednesday, then the Sixers play the Lakers on Christmas."
   ]
@@ -26,9 +26,27 @@
  "injuries": [
   {
    "team": "PHI",
-   "player": "Jabari Walker",
-   "status": "Day-to-day",
-   "note": "illness; missed Thursday vs Dallas"
+   "player": "Joel Embiid",
+   "status": "Out",
+   "note": "left ankle sprain and bone bruise from Thursday; re-evaluated in a week, expected to miss Christmas"
+  },
+  {
+   "team": "PHI",
+   "player": "Rayan Rupert",
+   "status": "Doubtful",
+   "note": "personal reasons"
+  },
+  {
+   "team": "PHI",
+   "player": "Dominick Barlow",
+   "status": "Probable",
+   "note": "illness; upgraded to probable"
+  },
+  {
+   "team": "PHI",
+   "player": "Caleb Love",
+   "status": "Out",
+   "note": "two-way / G League"
   },
   {
    "team": "PHI",
@@ -38,15 +56,21 @@
   },
   {
    "team": "CHA",
-   "player": "Coby White",
-   "status": "Questionable",
-   "note": "left calf; ruled out for Friday vs Oklahoma City"
+   "player": "Kon Knueppel",
+   "status": "Out",
+   "note": "left hamstring strain; no timetable"
   },
   {
    "team": "CHA",
-   "player": "Kon Knueppel",
+   "player": "Coby White",
+   "status": "Available",
+   "note": "left calf; off the report Monday, scored 30 Saturday"
+  },
+  {
+   "team": "CHA",
+   "player": "Ajayi, Boswell, Hall, McNeeley, Steinbach",
    "status": "Out",
-   "note": "left hamstring strain; no timetable as of Dec 10"
+   "note": "G League / two-way assignments"
   }
  ],
  "slips": [
@@ -64,7 +88,7 @@
      "price": null,
      "priceNote": "price unknown",
      "tag": "Core",
-     "note": "26+ in 22 of 27 games."
+     "note": "26+ in 22 of 27 games; 7 of 7 without Embiid."
     },
     {
      "player": "Tyrese Maxey",
@@ -130,13 +154,13 @@
      "note": "1+ three in 16 of 22 games, including his last six."
     },
     {
-     "player": "Joel Embiid",
-     "stat": "reb",
-     "line": 6,
+     "player": "Kentavious Caldwell-Pope",
+     "stat": "tpm",
+     "line": 1,
      "price": null,
      "priceNote": "price unknown",
-     "tag": "Risky",
-     "note": "6+ rebounds in 18 of 21 games."
+     "tag": "Solid",
+     "note": "1+ three in 21 of 26 games; 15 of 19 on our slips. Replaces Embiid 6+ rebounds (Embiid out)."
     }
    ]
   },
@@ -154,7 +178,7 @@
      "price": null,
      "priceNote": "price unknown",
      "tag": "Core",
-     "note": "26+ in 22 of 27 games."
+     "note": "26+ in 22 of 27 games; 7 of 7 without Embiid."
     },
     {
      "player": "Tyrese Maxey",
@@ -220,22 +244,22 @@
      "note": "1+ three in 16 of 22 games, including his last six."
     },
     {
-     "player": "Joel Embiid",
-     "stat": "reb",
-     "line": 6,
+     "player": "Kentavious Caldwell-Pope",
+     "stat": "tpm",
+     "line": 1,
      "price": null,
      "priceNote": "price unknown",
-     "tag": "Risky",
-     "note": "6+ rebounds in 18 of 21 games."
+     "tag": "Solid",
+     "note": "1+ three in 21 of 26 games; 15 of 19 on our slips. Replaces Embiid 6+ rebounds (Embiid out)."
     },
     {
      "player": "76ers",
      "stat": "ml",
      "line": 0,
-     "price": null,
-     "priceNote": "price unknown",
+     "price": -124,
+     "priceNote": "DraftKings via SI, 11:58 AM ET",
      "tag": "Risky",
-     "note": "Sixers to win in Charlotte; won there 109-104 on Oct 31."
+     "note": "Sixers to win in Charlotte; now about a pick'em (-1.5) with Embiid out."
     }
    ]
   }
@@ -247,13 +271,6 @@
    "line": 15,
    "effect": "If Brown sits or is held to limited minutes again, swap for Brown 19+ pts + reb + ast.",
    "note": "15+ in 24 of 26."
-  },
-  {
-   "player": "Kentavious Caldwell-Pope",
-   "stat": "tpm",
-   "line": 1,
-   "effect": "If Embiid sits, swap for Embiid 6+ rebounds.",
-   "note": "1+ in 21 of 26; 15 of 19 on our slips."
   },
   {
    "player": "VJ Edgecombe",
@@ -268,60 +285,68 @@
    "line": 5,
    "effect": "If LeBron 1+ three is priced too short, swap it for this.",
    "note": "5+ in 18 of 22."
+  },
+  {
+   "player": "76ers",
+   "stat": "spread",
+   "line": 4.5,
+   "effect": "Swap for the moneyline: with Embiid out the game is near a pick'em, where the playbook uses plus points.",
+   "note": "Sixers covered +4.5 in 19 of 28 (every loss was by 5+); price not posted yet."
   }
  ],
  "tuner": [
-  "If the slips come in well short of +1000, Maxey 27+ pts + reb + ast (21 of 27) is the next step up.",
-  "Embiid 7+ rebounds (16 of 21) is the step up from 6+; Charlotte's Moussa Diabate averages about 11 rebounds, so 6+ is the default.",
+  "Prices for the player milestones weren't posted for this game yet; the final check will add any that show up.",
+  "If the slips come in well short of +1000, Maxey 27+ pts + reb + ast (21 of 27, and 6 of 7 without Embiid) is the next step up.",
   "VJ stays out of the pts + reb + ast legs to keep those at three; if added, 15+ per the playbook (24 of 26).",
-  "If the moneyline is priced longer than about -300, a small Sixers spread (-2.5 to -5.5) or an alt line keeps the game-line leg in range."
+  "The moneyline at -124 is much longer than the -200 to -550 range; Sixers +4.5 (bench) is the playbook's near pick'em line."
  ],
  "analysis": {
   "game": "2026-12-21",
-  "written": "2026-12-17T22:40:00-05:00",
-  "summary": "The draft leans on Maxey, LeBron and VJ, whose legs hit in about 70% to 92% of games, against one of the league's weakest offenses. The main risks are Brown's minutes in his second game back and Embiid's rebounds against a big Charlotte front line.",
+  "written": "2026-12-21T12:55:00-05:00",
+  "summary": "Embiid is out, so the slip leans fully on Maxey, LeBron and VJ, whose legs hit in about 70% to 100% of games and tend to climb when Embiid sits. The main risks are Brown's minutes in his second game back and a game that's now close to a coin flip, which hurts the moneyline leg.",
   "slips": {
-   "Props only": "Nine props built around Maxey's and LeBron's production and VJ's threes and steals; Brown and Embiid are the softer spots.",
-   "With moneyline": "Adds a Sixers win in Charlotte against an 8-17 team that's won three straight; the price isn't posted yet."
+   "Props only": "Nine props built on Maxey and LeBron production plus VJ's threes and steals; Brown and Caldwell-Pope's three are the softer spots.",
+   "With moneyline": "Adds a Sixers win at -124, a near coin-flip leg without Embiid; Sixers +4.5 would fit the playbook better."
   },
   "watch": [
    {
+    "kind": "Injury",
+    "title": "No Embiid, near pick'em",
+    "text": "Embiid is out with an ankle sprain, and the line dropped to Sixers -1.5. The moneyline leg is now much riskier than the rest.",
+    "legs": [
+     "Sixers moneyline"
+    ],
+    "level": "red"
+   },
+   {
     "kind": "Minutes",
     "title": "Brown's second game back",
-    "text": "Brown played 25 minutes Thursday in his first game since Nov 25 and had 11 pts + reb + ast. If he's still limited, 19+ is in danger.",
+    "text": "Brown had 11 pts + reb + ast in 25 minutes Thursday in his return. If he's still limited, 19+ is in danger.",
     "legs": [
      "Brown 19+ pts + reb + ast"
     ],
     "level": "red"
    },
    {
-    "kind": "Matchup",
-    "title": "Charlotte crashes the glass",
-    "text": "Moussa Diabate averages about 10.7 rebounds and Charlotte grabs about 46 a game. Embiid had only 3 rebounds Thursday.",
+    "kind": "Usage",
+    "title": "More shots without Embiid",
+    "text": "Without Embiid, Maxey has 26+ pts + reb + ast in 7 of 7 games and LeBron 23+ in 4 of 4.",
     "legs": [
-     "Embiid 6+ rebounds"
+     "Maxey 26+ pts + reb + ast",
+     "LeBron 23+ pts + reb + ast"
     ],
-    "level": "brass"
+    "level": "good"
    },
    {
     "kind": "Pace",
     "title": "Slowest team in the league",
-    "text": "Charlotte plays at the NBA's slowest pace, which trims possessions for every counting stat. Lines stay at the safer rungs.",
+    "text": "Charlotte plays at the NBA's slowest pace and the total is just 214.5, so lines stay at the safer rungs.",
     "legs": [
      "Maxey 26+ pts + reb + ast",
      "LeBron 23+ pts + reb + ast",
      "Brown 19+ pts + reb + ast"
     ],
     "level": "brass"
-   },
-   {
-    "kind": "Matchup",
-    "title": "Weak Hornets offense",
-    "text": "Charlotte ranks near the bottom in offense and three-point shooting, which helps a road favorite.",
-    "legs": [
-     "Sixers moneyline"
-    ],
-    "level": "good"
    }
   ],
   "legs": [
@@ -329,13 +354,13 @@
     "player": "Tyrese Maxey",
     "stat": "pra",
     "line": 26,
-    "why": "26+ in 22 of 27; 37 Thursday and 38 points in Charlotte on Oct 31."
+    "why": "26+ in 22 of 27 and 7 of 7 without Embiid; 37 Thursday and 38 points in Charlotte on Oct 31."
    },
    {
     "player": "Tyrese Maxey",
     "stat": "tpm",
     "line": 1,
-    "why": "1+ three in 22 of 27; he went 5 of 8 Thursday after three games without one."
+    "why": "1+ three in 22 of 27; 5 of 8 Thursday after three games without one."
    },
    {
     "player": "Jaylen Brown",
@@ -347,13 +372,13 @@
     "player": "LeBron James",
     "stat": "pra",
     "line": 23,
-    "why": "23+ in 20 of 22; 34 Thursday."
+    "why": "23+ in 20 of 22 and 4 of 4 without Embiid; 34 Thursday."
    },
    {
     "player": "VJ Edgecombe",
     "stat": "tpm",
     "line": 1,
-    "why": "1+ three in 23 of 26 and 29 of 31 on our slips; 3 of 6 Thursday."
+    "why": "1+ three in 23 of 26 and 29 of 31 on our slips; 3 Thursday."
    },
    {
     "player": "VJ Edgecombe",
@@ -365,25 +390,49 @@
     "player": "LeBron James",
     "stat": "stl",
     "line": 1,
-    "why": "1+ steal in 14 of 20 and 13 of 14 on our slips; one in three of his last five."
+    "why": "1+ steal in 14 of 20 and 13 of 14 on our slips; one Thursday."
    },
    {
     "player": "LeBron James",
     "stat": "tpm",
     "line": 1,
-    "why": "1+ three in 16 of 22, with at least one in each of his last six (3 of 4 Thursday)."
+    "why": "1+ three in 16 of 22, with at least one in each of his last six."
    },
    {
-    "player": "Joel Embiid",
-    "stat": "reb",
-    "line": 6,
-    "why": "6+ in 18 of 21, but he had 3 Thursday and Charlotte's Diabate averages about 11 rebounds."
+    "player": "Kentavious Caldwell-Pope",
+    "stat": "tpm",
+    "line": 1,
+    "why": "1+ three in 21 of 26 and 15 of 19 on our slips, but none in his last two games; in for Embiid."
    },
    {
     "player": "76ers",
     "stat": "ml",
     "line": 0,
-    "why": "ESPN gives the Sixers about 69%; they won 109-104 in Charlotte in October."
+    "why": "-124 at DraftKings with Embiid out; they won 109-104 in Charlotte in October, and Charlotte is 7-9 at home."
+   },
+   {
+    "player": "76ers",
+    "stat": "spread",
+    "line": 4.5,
+    "why": "Bench option: the Sixers covered +4.5 in 19 of 28, and every loss was by 5 or more."
+   },
+   {
+    "player": "VJ Edgecombe",
+    "stat": "pra",
+    "line": 15,
+    "why": "Bench option: 15+ in 24 of 26, and 6 of 6 without Embiid."
+   },
+   {
+    "player": "VJ Edgecombe",
+    "stat": "reb",
+    "line": 4,
+    "why": "Bench option: 4+ in 22 of 26."
+   },
+   {
+    "player": "LeBron James",
+    "stat": "ast",
+    "line": 5,
+    "why": "Bench option: 5+ in 18 of 22."
    }
   ]
  }
