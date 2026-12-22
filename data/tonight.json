@@ -1,7 +1,7 @@
 {
- "status": "final",
- "statusNote": "Final check 6:25 PM Monday. No change since the refresh: Embiid is out, Rupert doubtful, Barlow probable; Maxey, Brown, LeBron and VJ are not on the report and no minutes limits were reported. Projected Sixers starters: Maxey, Edgecombe, Brown, LeBron, Bona, so Caldwell-Pope likely comes off the bench. Knueppel is out for Charlotte; Coby White is playing. Line: Sixers -1.5, moneyline -124 to -125, total 214.5 to 215.5. The moneyline leg is still far longer than the -200 to -550 range; Sixers +4.5 (bench) remains the playbook's near pick'em swap. FanDuel milestone prices weren't posted on any page checked. No legs swapped; both slips are final.",
- "updated": "2026-12-21T18:25:00-05:00",
+ "status": "graded",
+ "statusNote": "Final: Hornets 107, Sixers 96. Props only went 7 of 9: missed Maxey 26+ pts + reb + ast (22: 18 points on 5-of-15) and VJ 1+ three (0 of 2). With moneyline went 7 of 10: the same two misses plus the Sixers loss by 11. Hits: Brown 30 pts + reb + ast (25 points), LeBron 35 with 5 threes and a steal, VJ 2 steals, Maxey and Caldwell-Pope a three each. Neither slip was placed. Charlotte outrebounded the Sixers 54-26. Box score from DigestSports' final, cross-checked with Bleacher Report. Graded late by the daily check because the grading task was never created.",
+ "updated": "2026-12-22T09:00:00-05:00",
  "game": {
   "date": "2026-12-21",
   "tip": "7:00 PM ET",
@@ -88,7 +88,9 @@
      "price": null,
      "priceNote": "price unknown",
      "tag": "Core",
-     "note": "26+ in 22 of 27 games; 7 of 7 without Embiid."
+     "note": "26+ in 22 of 27 games; 7 of 7 without Embiid.",
+     "actual": 22,
+     "hit": false
     },
     {
      "player": "Tyrese Maxey",
@@ -97,7 +99,9 @@
      "price": null,
      "priceNote": "price unknown",
      "tag": "Solid",
-     "note": "1+ three in 22 of 27 games."
+     "note": "1+ three in 22 of 27 games.",
+     "actual": 1,
+     "hit": true
     },
     {
      "player": "Jaylen Brown",
@@ -106,7 +110,9 @@
      "price": null,
      "priceNote": "price unknown",
      "tag": "Core",
-     "note": "19+ in 15 of 17 games; had 11 in 25 minutes in his return Thursday."
+     "note": "19+ in 15 of 17 games; had 11 in 25 minutes in his return Thursday.",
+     "actual": 30,
+     "hit": true
     },
     {
      "player": "LeBron James",
@@ -115,7 +121,9 @@
      "price": null,
      "priceNote": "price unknown",
      "tag": "Solid",
-     "note": "23+ in 20 of 22 games."
+     "note": "23+ in 20 of 22 games.",
+     "actual": 35,
+     "hit": true
     },
     {
      "player": "VJ Edgecombe",
@@ -124,7 +132,9 @@
      "price": null,
      "priceNote": "price unknown",
      "tag": "Core",
-     "note": "1+ three in 23 of 26 games."
+     "note": "1+ three in 23 of 26 games.",
+     "actual": 0,
+     "hit": false
     },
     {
      "player": "VJ Edgecombe",
@@ -133,7 +143,9 @@
      "price": null,
      "priceNote": "price unknown",
      "tag": "Solid",
-     "note": "1+ steal in 23 of 25 games."
+     "note": "1+ steal in 23 of 25 games.",
+     "actual": 2,
+     "hit": true
     },
     {
      "player": "LeBron James",
@@ -142,7 +154,9 @@
      "price": null,
      "priceNote": "price unknown",
      "tag": "Core",
-     "note": "1+ steal in 14 of 20 games; 13 of 14 on our slips."
+     "note": "1+ steal in 14 of 20 games; 13 of 14 on our slips.",
+     "actual": 1,
+     "hit": true
     },
     {
      "player": "LeBron James",
@@ -151,7 +165,9 @@
      "price": null,
      "priceNote": "price unknown",
      "tag": "Solid",
-     "note": "1+ three in 16 of 22 games, including his last six."
+     "note": "1+ three in 16 of 22 games, including his last six.",
+     "actual": 5,
+     "hit": true
     },
     {
      "player": "Kentavious Caldwell-Pope",
@@ -160,7 +176,9 @@
      "price": null,
      "priceNote": "price unknown",
      "tag": "Solid",
-     "note": "1+ three in 21 of 26 games; 15 of 19 on our slips. Replaces Embiid 6+ rebounds (Embiid out)."
+     "note": "1+ three in 21 of 26 games; 15 of 19 on our slips. Replaces Embiid 6+ rebounds (Embiid out).",
+     "actual": 1,
+     "hit": true
     }
    ]
   },
@@ -178,7 +196,9 @@
      "price": null,
      "priceNote": "price unknown",
      "tag": "Core",
-     "note": "26+ in 22 of 27 games; 7 of 7 without Embiid."
+     "note": "26+ in 22 of 27 games; 7 of 7 without Embiid.",
+     "actual": 22,
+     "hit": false
     },
     {
      "player": "Tyrese Maxey",
@@ -187,7 +207,9 @@
      "price": null,
      "priceNote": "price unknown",
      "tag": "Solid",
-     "note": "1+ three in 22 of 27 games."
+     "note": "1+ three in 22 of 27 games.",
+     "actual": 1,
+     "hit": true
     },
     {
      "player": "Jaylen Brown",
@@ -196,7 +218,9 @@
      "price": null,
      "priceNote": "price unknown",
      "tag": "Core",
-     "note": "19+ in 15 of 17 games; had 11 in 25 minutes in his return Thursday."
+     "note": "19+ in 15 of 17 games; had 11 in 25 minutes in his return Thursday.",
+     "actual": 30,
+     "hit": true
     },
     {
      "player": "LeBron James",
@@ -205,7 +229,9 @@
      "price": null,
      "priceNote": "price unknown",
      "tag": "Solid",
-     "note": "23+ in 20 of 22 games."
+     "note": "23+ in 20 of 22 games.",
+     "actual": 35,
+     "hit": true
     },
     {
      "player": "VJ Edgecombe",
@@ -214,7 +240,9 @@
      "price": null,
      "priceNote": "price unknown",
      "tag": "Core",
-     "note": "1+ three in 23 of 26 games."
+     "note": "1+ three in 23 of 26 games.",
+     "actual": 0,
+     "hit": false
     },
     {
      "player": "VJ Edgecombe",
@@ -223,7 +251,9 @@
      "price": null,
      "priceNote": "price unknown",
      "tag": "Solid",
-     "note": "1+ steal in 23 of 25 games."
+     "note": "1+ steal in 23 of 25 games.",
+     "actual": 2,
+     "hit": true
     },
     {
      "player": "LeBron James",
@@ -232,7 +262,9 @@
      "price": null,
      "priceNote": "price unknown",
      "tag": "Core",
-     "note": "1+ steal in 14 of 20 games; 13 of 14 on our slips."
+     "note": "1+ steal in 14 of 20 games; 13 of 14 on our slips.",
+     "actual": 1,
+     "hit": true
     },
     {
      "player": "LeBron James",
@@ -241,7 +273,9 @@
      "price": null,
      "priceNote": "price unknown",
      "tag": "Solid",
-     "note": "1+ three in 16 of 22 games, including his last six."
+     "note": "1+ three in 16 of 22 games, including his last six.",
+     "actual": 5,
+     "hit": true
     },
     {
      "player": "Kentavious Caldwell-Pope",
@@ -250,7 +284,9 @@
      "price": null,
      "priceNote": "price unknown",
      "tag": "Solid",
-     "note": "1+ three in 21 of 26 games; 15 of 19 on our slips. Replaces Embiid 6+ rebounds (Embiid out)."
+     "note": "1+ three in 21 of 26 games; 15 of 19 on our slips. Replaces Embiid 6+ rebounds (Embiid out).",
+     "actual": 1,
+     "hit": true
     },
     {
      "player": "76ers",
@@ -259,7 +295,9 @@
      "price": -124,
      "priceNote": "DraftKings via SI, 11:58 AM ET",
      "tag": "Risky",
-     "note": "Sixers to win in Charlotte; now about a pick'em (-1.5) with Embiid out."
+     "note": "Sixers to win in Charlotte; now about a pick'em (-1.5) with Embiid out.",
+     "actual": -11,
+     "hit": false
     }
    ]
   }
