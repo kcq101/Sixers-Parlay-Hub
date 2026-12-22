@@ -2,28 +2,22 @@
  "note": "Claude does the research on a schedule. Kevin builds and locks the final slip in FanDuel.",
  "updates": [
   {
-   "when": "2026-12-21T12:40:00-05:00",
+   "when": "2026-12-23T12:40:00-05:00",
    "what": "Refresh the picks",
-   "detail": "Adds FanDuel prices, the injury report (Brown's minutes, Coby White) and the line, and confirms the game-line leg. Waiting on Kevin's OK: scheduled runs can't create this task themselves.",
-   "status": "done",
-   "doneAt": "2026-12-21T12:55:00-05:00",
-   "result": "Embiid is out, so Caldwell-Pope 1+ three replaced Embiid rebounds; line now Sixers -1.5 / -124 and player prices aren't posted yet."
+   "detail": "Adds FanDuel prices, the injury report (Embiid, Jabari Smith Jr., Steven Adams) and the line, and sets the spread leg. Waiting on Kevin's OK: scheduled runs can't create this task themselves.",
+   "status": "scheduled"
   },
   {
-   "when": "2026-12-21T18:20:00-05:00",
+   "when": "2026-12-23T18:50:00-05:00",
    "what": "Final check before tip",
-   "detail": "Checks the final injury report and starting lineups 40 minutes before tip and swaps any leg whose player is out or limited.",
-   "status": "done",
-   "doneAt": "2026-12-21T18:25:00-05:00",
-   "result": "No new injuries or minutes limits and the line held near Sixers -1.5, so no legs were swapped and both slips are final."
+   "detail": "Checks the final injury report and starting lineups 40 minutes before tip and swaps any leg whose player is out or limited. Waiting on Kevin's OK: scheduled runs can't create this task themselves.",
+   "status": "scheduled"
   },
   {
-   "when": "2026-12-21T21:55:00-05:00",
+   "when": "2026-12-23T22:25:00-05:00",
    "what": "Grade the slip",
-   "detail": "Pulls the final box score, grades each leg, adds the game to the season logs, and drafts the next game.",
-   "status": "done",
-   "doneAt": "2026-12-22T09:00:00-05:00",
-   "result": "Graded the next morning by the daily check (the grading task was never created): Props only 7 of 9, With moneyline 7 of 10 in a 107-96 loss."
+   "detail": "Pulls the final box score, grades each leg, adds the game to the season logs, and drafts the next game. Waiting on Kevin's OK: scheduled runs can't create this task themselves.",
+   "status": "scheduled"
   }
  ]
 }
