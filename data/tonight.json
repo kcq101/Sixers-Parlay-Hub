@@ -1,7 +1,7 @@
 {
- "status": "draft",
- "statusNote": "Draft written Tuesday morning. No line or player prices are posted yet. Embiid is out (ankle). The refresh runs Wednesday at 12:40 PM ET with the injury report, the line and FanDuel prices; the final check runs at 6:50 PM. The refresh, final check and grade tasks are waiting on Kevin's OK to be created.",
- "updated": "2026-12-22T09:10:00-05:00",
+ "status": "graded",
+ "statusNote": "Final: Rockets 124, Sixers 97. LeBron (back) sat, so his three legs on each slip are void. Props only went 5 of 6 on the legs that counted: missed Maxey 1+ three (0 of 5); hits were Maxey 25 pts + reb + ast (17/6/2), Brown 31 (20 points), VJ a three and 2 steals, Caldwell-Pope a three. With +6.5 went 5 of 7: the same miss plus the 27-point loss. Neither slip was placed. Box score from SI.com's final, cross-checked with BasketNews and Bleacher Report. Graded the next morning by the daily check because the grading task was never created.",
+ "updated": "2026-12-24T09:00:00-05:00",
  "game": {
   "date": "2026-12-23",
   "tip": "7:30 PM ET",
@@ -70,7 +70,9 @@
      "price": null,
      "priceNote": "price unknown",
      "tag": "Core",
-     "note": "25+ in 23 of 28 games; 7 of 8 without Embiid."
+     "note": "25+ in 23 of 28 games; 7 of 8 without Embiid.",
+     "actual": 25,
+     "hit": true
     },
     {
      "player": "Tyrese Maxey",
@@ -79,7 +81,9 @@
      "price": null,
      "priceNote": "price unknown",
      "tag": "Solid",
-     "note": "1+ three in 23 of 28 games; 8 of 8 without Embiid."
+     "note": "1+ three in 23 of 28 games; 8 of 8 without Embiid.",
+     "actual": 0,
+     "hit": false
     },
     {
      "player": "Jaylen Brown",
@@ -88,7 +92,9 @@
      "price": null,
      "priceNote": "price unknown",
      "tag": "Core",
-     "note": "19+ in 16 of 18 games; 30 Monday in 32 minutes."
+     "note": "19+ in 16 of 18 games; 30 Monday in 32 minutes.",
+     "actual": 31,
+     "hit": true
     },
     {
      "player": "LeBron James",
@@ -97,7 +103,9 @@
      "price": null,
      "priceNote": "price unknown",
      "tag": "Solid",
-     "note": "22+ in 21 of 23 games; 5 of 5 without Embiid."
+     "note": "Did not play (FanDuel usually voids this leg)",
+     "actual": null,
+     "hit": null
     },
     {
      "player": "VJ Edgecombe",
@@ -106,7 +114,9 @@
      "price": null,
      "priceNote": "price unknown",
      "tag": "Core",
-     "note": "1+ three in 23 of 27 games."
+     "note": "1+ three in 23 of 27 games.",
+     "actual": 1,
+     "hit": true
     },
     {
      "player": "VJ Edgecombe",
@@ -115,7 +125,9 @@
      "price": null,
      "priceNote": "price unknown",
      "tag": "Solid",
-     "note": "1+ steal in 24 of 26 games."
+     "note": "1+ steal in 24 of 26 games.",
+     "actual": 2,
+     "hit": true
     },
     {
      "player": "LeBron James",
@@ -124,7 +136,9 @@
      "price": null,
      "priceNote": "price unknown",
      "tag": "Core",
-     "note": "1+ steal in 15 of 21 games; 13 of 14 on our slips."
+     "note": "Did not play (FanDuel usually voids this leg)",
+     "actual": null,
+     "hit": null
     },
     {
      "player": "LeBron James",
@@ -133,7 +147,9 @@
      "price": null,
      "priceNote": "price unknown",
      "tag": "Solid",
-     "note": "1+ three in 17 of 23 games, including his last seven."
+     "note": "Did not play (FanDuel usually voids this leg)",
+     "actual": null,
+     "hit": null
     },
     {
      "player": "Kentavious Caldwell-Pope",
@@ -142,7 +158,9 @@
      "price": null,
      "priceNote": "price unknown",
      "tag": "Solid",
-     "note": "1+ three in 22 of 27 games."
+     "note": "1+ three in 22 of 27 games.",
+     "actual": 1,
+     "hit": true
     }
    ]
   },
@@ -160,7 +178,9 @@
      "price": null,
      "priceNote": "price unknown",
      "tag": "Core",
-     "note": "25+ in 23 of 28 games; 7 of 8 without Embiid."
+     "note": "25+ in 23 of 28 games; 7 of 8 without Embiid.",
+     "actual": 25,
+     "hit": true
     },
     {
      "player": "Tyrese Maxey",
@@ -169,7 +189,9 @@
      "price": null,
      "priceNote": "price unknown",
      "tag": "Solid",
-     "note": "1+ three in 23 of 28 games; 8 of 8 without Embiid."
+     "note": "1+ three in 23 of 28 games; 8 of 8 without Embiid.",
+     "actual": 0,
+     "hit": false
     },
     {
      "player": "Jaylen Brown",
@@ -178,7 +200,9 @@
      "price": null,
      "priceNote": "price unknown",
      "tag": "Core",
-     "note": "19+ in 16 of 18 games; 30 Monday in 32 minutes."
+     "note": "19+ in 16 of 18 games; 30 Monday in 32 minutes.",
+     "actual": 31,
+     "hit": true
     },
     {
      "player": "LeBron James",
@@ -187,7 +211,9 @@
      "price": null,
      "priceNote": "price unknown",
      "tag": "Solid",
-     "note": "22+ in 21 of 23 games; 5 of 5 without Embiid."
+     "note": "Did not play (FanDuel usually voids this leg)",
+     "actual": null,
+     "hit": null
     },
     {
      "player": "VJ Edgecombe",
@@ -196,7 +222,9 @@
      "price": null,
      "priceNote": "price unknown",
      "tag": "Core",
-     "note": "1+ three in 23 of 27 games."
+     "note": "1+ three in 23 of 27 games.",
+     "actual": 1,
+     "hit": true
     },
     {
      "player": "VJ Edgecombe",
@@ -205,7 +233,9 @@
      "price": null,
      "priceNote": "price unknown",
      "tag": "Solid",
-     "note": "1+ steal in 24 of 26 games."
+     "note": "1+ steal in 24 of 26 games.",
+     "actual": 2,
+     "hit": true
     },
     {
      "player": "LeBron James",
@@ -214,7 +244,9 @@
      "price": null,
      "priceNote": "price unknown",
      "tag": "Core",
-     "note": "1+ steal in 15 of 21 games; 13 of 14 on our slips."
+     "note": "Did not play (FanDuel usually voids this leg)",
+     "actual": null,
+     "hit": null
     },
     {
      "player": "LeBron James",
@@ -223,7 +255,9 @@
      "price": null,
      "priceNote": "price unknown",
      "tag": "Solid",
-     "note": "1+ three in 17 of 23 games, including his last seven."
+     "note": "Did not play (FanDuel usually voids this leg)",
+     "actual": null,
+     "hit": null
     },
     {
      "player": "Kentavious Caldwell-Pope",
@@ -232,7 +266,9 @@
      "price": null,
      "priceNote": "price unknown",
      "tag": "Solid",
-     "note": "1+ three in 22 of 27 games."
+     "note": "1+ three in 22 of 27 games.",
+     "actual": 1,
+     "hit": true
     },
     {
      "player": "76ers",
@@ -241,7 +277,9 @@
      "price": null,
      "priceNote": "price unknown",
      "tag": "Risky",
-     "note": "Sixers covered +6.5 in 19 of 29 (every loss was by 9+); Houston is favored with Embiid out. The refresh sets the number once a line is posted."
+     "note": "Sixers covered +6.5 in 19 of 29 (every loss was by 9+); Houston is favored with Embiid out. The refresh sets the number once a line is posted.",
+     "actual": -27,
+     "hit": false
     }
    ]
   }
