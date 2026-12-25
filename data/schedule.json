@@ -4,14 +4,14 @@
   {
    "when": "2026-12-25T14:00:00-05:00",
    "what": "Refresh the picks",
-   "detail": "Adds FanDuel prices, the injury report (LeBron, Embiid, Doncic) and the line, and sets the spread leg. Waiting on Kevin's OK: scheduled runs can't create this task themselves.",
-   "status": "scheduled"
+   "detail": "Didn't run. Prices came from Kevin's FanDuel slips instead.",
+   "status": "failed"
   },
   {
    "when": "2026-12-25T16:20:00-05:00",
    "what": "Final check before tip",
-   "detail": "Checks the final injury report and starting lineups 40 minutes before tip and swaps any leg whose player is out or limited. Waiting on Kevin's OK: scheduled runs can't create this task themselves.",
-   "status": "scheduled"
+   "detail": "Done when the slips came in: Doncic and Embiid out, Bona available, LeBron still probable.",
+   "status": "done"
   },
   {
    "when": "2026-12-25T19:55:00-05:00",
