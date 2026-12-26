@@ -1,35 +1,29 @@
 {
- "status": "graded",
- "statusNote": "Final: Sixers 126, Lakers 104. Props only went 7 of 9 and With moneyline 8 of 10, with the same two misses: Brown 25+ pts + reb + ast (18: 12 points in 26 minutes) and Bona 4+ rebounds (2 in 17 minutes). Hits: LeBron 42 pts + reb + ast and a steal, Maxey 37 and a steal, VJ 31 and a three, Simons 3 threes, and the moneyline on the second slip.",
- "updated": "2026-12-25T16:28:00-05:00",
+ "status": "draft",
+ "statusNote": "Draft written Friday night after the Lakers game. No line or player prices were found yet. Embiid is out and due to be re-evaluated around Sunday; LeBron played 32 minutes Friday. The refresh is planned for Sunday at 12:40 PM ET and the final check for 8:20 PM. The refresh, final check and grade tasks are waiting on Kevin's OK to be created.",
+ "updated": "2026-12-25T20:25:00-05:00",
  "game": {
-  "date": "2026-12-25",
-  "tip": "5:00 PM ET",
-  "opp": "LAL",
-  "oppName": "Los Angeles Lakers",
+  "date": "2026-12-27",
+  "tip": "9:00 PM ET",
+  "opp": "LAC",
+  "oppName": "LA Clippers",
   "home": false,
-  "venue": "Crypto.com Arena",
+  "venue": "Intuit Dome",
   "records": {
-   "PHI": "19-11",
-   "LAL": "23-7"
+   "PHI": "20-11",
+   "LAC": "6-23"
   },
-  "spread": "Lakers -1.5",
-  "line": "Lakers -1.5, total 219.5 (CBS Sports, Dec 25); Sixers moneyline +104 at FanDuel.",
-  "lastMeeting": "First meeting this season. The Lakers won the last one 119-115 in Los Angeles on Feb 5, 2026.",
+  "spread": "no line yet",
+  "line": "No line found yet (checked Friday night); the refresh adds it.",
+  "lastMeeting": "First meeting this season. The Sixers won the last one 128-113 on Feb 2, 2026.",
   "notes": [
-   "LeBron's first game in Los Angeles against the Lakers since leaving after eight seasons and the 2020 title; it's his 21st Christmas game, the most ever.",
-   "The Sixers (19-11) are 3-7 in their last 10 after a 124-97 home loss to Houston Wednesday.",
-   "The Lakers (23-7, second in the West) had a five-game win streak end with a 132-110 loss at Denver Wednesday.",
-   "With Doncic out, Austin Reaves runs the Lakers' offense; he came in averaging nearly 26 over his last 10."
+   "The Sixers (20-11) stay in Los Angeles after beating the Lakers 126-104 on Christmas, their second win in eight games.",
+   "LeBron had 24 points, 12 rebounds and 6 assists in his return to Los Angeles; Maxey led with 29 points.",
+   "The Clippers (6-23) host Memphis on Saturday night, so this is their second game in two nights.",
+   "The Clippers snapped an eight-game losing streak with a 114-109 win over Golden State on Wednesday; Aaron Gordon, in his second game since a trade, had 19."
   ]
  },
  "injuries": [
-  {
-   "team": "PHI",
-   "player": "LeBron James",
-   "status": "Probable",
-   "note": "low back and sciatica management; sat Wednesday vs Houston"
-  },
   {
    "team": "PHI",
    "player": "Joel Embiid",
@@ -38,9 +32,9 @@
   },
   {
    "team": "PHI",
-   "player": "Adem Bona",
-   "status": "Available",
-   "note": "right hamstring tightness; upgraded from probable"
+   "player": "LeBron James",
+   "status": "Watch",
+   "note": "low back and sciatica management; sat Dec 23, played 32 minutes Friday"
   },
   {
    "team": "PHI",
@@ -49,287 +43,308 @@
    "note": "right Achilles"
   },
   {
-   "team": "LAL",
-   "player": "Luka Doncic",
+   "team": "LAC",
+   "player": "Darius Garland",
+   "status": "Day-to-day",
+   "note": "left ankle sprain; left Wednesday's game after 8 minutes"
+  },
+  {
+   "team": "LAC",
+   "player": "Bradley Beal",
    "status": "Out",
-   "note": "right quad contusion"
+   "note": "right knee"
+  },
+  {
+   "team": "LAC",
+   "player": "Jordan Miller",
+   "status": "Out",
+   "note": "left shoulder"
+  },
+  {
+   "team": "LAC",
+   "player": "Keaton Wagler",
+   "status": "Day-to-day",
+   "note": "groin"
+  },
+  {
+   "team": "LAC",
+   "player": "Isaiah Jackson",
+   "status": "Day-to-day",
+   "note": "illness"
   }
  ],
  "slips": [
   {
    "name": "Props only",
    "legsCount": 9,
-   "fdPrice": 619,
-   "boost": 30,
-   "boosted": 805,
+   "fdPrice": null,
+   "boost": null,
+   "boosted": null,
    "legs": [
-    {
-     "player": "LeBron James",
-     "stat": "pra",
-     "line": 27,
-     "price": -470,
-     "priceNote": "FanDuel betslip, Dec 25",
-     "tag": "Solid",
-     "note": "27+ in 17 of 23 games; 4 of 5 without Embiid.",
-     "actual": 42,
-     "hit": true
-    },
     {
      "player": "Tyrese Maxey",
      "stat": "pra",
-     "line": 27,
-     "price": -490,
-     "priceNote": "FanDuel betslip, Dec 25",
+     "line": 25,
+     "price": null,
+     "priceNote": "price unknown",
+     "tag": "Core",
+     "note": "25+ in 25 of 30 games; 9 of 10 without Embiid."
+    },
+    {
+     "player": "Tyrese Maxey",
+     "stat": "tpm",
+     "line": 1,
+     "price": null,
+     "priceNote": "price unknown",
      "tag": "Solid",
-     "note": "27+ in 21 of 29 games; 6 of 9 without Embiid.",
-     "actual": 37,
-     "hit": true
+     "note": "1+ three in 24 of 30 games; 9 of 10 without Embiid."
     },
     {
      "player": "Jaylen Brown",
      "stat": "pra",
-     "line": 25,
-     "price": -450,
-     "priceNote": "FanDuel betslip, Dec 25",
+     "line": 23,
+     "price": null,
+     "priceNote": "price unknown",
      "tag": "Solid",
-     "note": "25+ in 14 of 19 games; 30 and 31 in his last two.",
-     "actual": 18,
-     "hit": false
+     "note": "23+ in 16 of 20 games; 18 at the Lakers."
     },
     {
-     "player": "VJ Edgecombe",
-     "stat": "pra",
-     "line": 18,
-     "price": -450,
-     "priceNote": "FanDuel betslip, Dec 25",
-     "tag": "Solid",
-     "note": "18+ in 23 of 28 games; 11 Wednesday.",
-     "actual": 31,
-     "hit": true
-    },
-    {
-     "player": "VJ Edgecombe",
-     "stat": "tpm",
-     "line": 1,
-     "price": -520,
-     "priceNote": "FanDuel betslip, Dec 25",
-     "tag": "Core",
-     "note": "1+ three in 24 of 28 games.",
-     "actual": 1,
-     "hit": true
-    },
-    {
-     "player": "Tyrese Maxey",
+     "player": "Jaylen Brown",
      "stat": "stl",
      "line": 1,
-     "price": -330,
-     "priceNote": "FanDuel betslip, Dec 25",
-     "tag": "Risky",
-     "note": "1+ steal in 17 of 27 games.",
-     "actual": 1,
-     "hit": true
+     "price": null,
+     "priceNote": "price unknown",
+     "tag": "Solid",
+     "note": "1+ steal in 16 of 19 games."
+    },
+    {
+     "player": "LeBron James",
+     "stat": "pra",
+     "line": 25,
+     "price": null,
+     "priceNote": "price unknown",
+     "tag": "Solid",
+     "note": "25+ in 20 of 24 games; 6 of 6 without Embiid."
     },
     {
      "player": "LeBron James",
      "stat": "stl",
      "line": 1,
-     "price": -250,
-     "priceNote": "FanDuel betslip, Dec 25",
+     "price": null,
+     "priceNote": "price unknown",
      "tag": "Core",
-     "note": "1+ steal in 15 of 21 games; 13 of 14 on our slips.",
-     "actual": 1,
-     "hit": true
+     "note": "1+ steal in 16 of 22 games."
     },
     {
-     "player": "Adem Bona",
-     "stat": "reb",
-     "line": 4,
-     "price": -440,
-     "priceNote": "FanDuel betslip, Dec 25",
-     "tag": "Solid",
-     "note": "Averages 4.3 rebounds in about 14 minutes; starting role with Embiid out.",
-     "actual": 2,
-     "hit": false
-    },
-    {
-     "player": "Anfernee Simons",
+     "player": "VJ Edgecombe",
      "stat": "tpm",
      "line": 1,
-     "price": -400,
-     "priceNote": "FanDuel betslip, Dec 25",
+     "price": null,
+     "priceNote": "price unknown",
+     "tag": "Core",
+     "note": "1+ three in 25 of 29 games."
+    },
+    {
+     "player": "VJ Edgecombe",
+     "stat": "stl",
+     "line": 1,
+     "price": null,
+     "priceNote": "price unknown",
      "tag": "Solid",
-     "note": "1+ three in 21 of 28 games; 7 of 8 without Embiid.",
-     "actual": 3,
-     "hit": true
+     "note": "1+ steal in 26 of 28 games."
+    },
+    {
+     "player": "Kentavious Caldwell-Pope",
+     "stat": "tpm",
+     "line": 1,
+     "price": null,
+     "priceNote": "price unknown",
+     "tag": "Solid",
+     "note": "1+ three in 24 of 29 games; 9 of 10 without Embiid."
     }
    ]
   },
   {
    "name": "With moneyline",
    "legsCount": 10,
-   "fdPrice": 950,
+   "fdPrice": null,
    "boost": null,
    "boosted": null,
    "legs": [
     {
-     "player": "LeBron James",
+     "player": "Tyrese Maxey",
      "stat": "pra",
-     "line": 27,
-     "price": -470,
-     "priceNote": "FanDuel betslip, Dec 25",
-     "tag": "Solid",
-     "note": "27+ in 17 of 23 games; 4 of 5 without Embiid.",
-     "actual": 42,
-     "hit": true
+     "line": 25,
+     "price": null,
+     "priceNote": "price unknown",
+     "tag": "Core",
+     "note": "25+ in 25 of 30 games; 9 of 10 without Embiid."
     },
     {
      "player": "Tyrese Maxey",
-     "stat": "pra",
-     "line": 27,
-     "price": -490,
-     "priceNote": "FanDuel betslip, Dec 25",
+     "stat": "tpm",
+     "line": 1,
+     "price": null,
+     "priceNote": "price unknown",
      "tag": "Solid",
-     "note": "27+ in 21 of 29 games; 6 of 9 without Embiid.",
-     "actual": 37,
-     "hit": true
+     "note": "1+ three in 24 of 30 games; 9 of 10 without Embiid."
     },
     {
      "player": "Jaylen Brown",
      "stat": "pra",
-     "line": 25,
-     "price": -450,
-     "priceNote": "FanDuel betslip, Dec 25",
+     "line": 23,
+     "price": null,
+     "priceNote": "price unknown",
      "tag": "Solid",
-     "note": "25+ in 14 of 19 games; 30 and 31 in his last two.",
-     "actual": 18,
-     "hit": false
+     "note": "23+ in 16 of 20 games; 18 at the Lakers."
     },
     {
-     "player": "VJ Edgecombe",
-     "stat": "pra",
-     "line": 18,
-     "price": -450,
-     "priceNote": "FanDuel betslip, Dec 25",
-     "tag": "Solid",
-     "note": "18+ in 23 of 28 games; 11 Wednesday.",
-     "actual": 31,
-     "hit": true
-    },
-    {
-     "player": "VJ Edgecombe",
-     "stat": "tpm",
-     "line": 1,
-     "price": -520,
-     "priceNote": "FanDuel betslip, Dec 25",
-     "tag": "Core",
-     "note": "1+ three in 24 of 28 games.",
-     "actual": 1,
-     "hit": true
-    },
-    {
-     "player": "Tyrese Maxey",
+     "player": "Jaylen Brown",
      "stat": "stl",
      "line": 1,
-     "price": -330,
-     "priceNote": "FanDuel betslip, Dec 25",
-     "tag": "Risky",
-     "note": "1+ steal in 17 of 27 games.",
-     "actual": 1,
-     "hit": true
+     "price": null,
+     "priceNote": "price unknown",
+     "tag": "Solid",
+     "note": "1+ steal in 16 of 19 games."
+    },
+    {
+     "player": "LeBron James",
+     "stat": "pra",
+     "line": 25,
+     "price": null,
+     "priceNote": "price unknown",
+     "tag": "Solid",
+     "note": "25+ in 20 of 24 games; 6 of 6 without Embiid."
     },
     {
      "player": "LeBron James",
      "stat": "stl",
      "line": 1,
-     "price": -250,
-     "priceNote": "FanDuel betslip, Dec 25",
+     "price": null,
+     "priceNote": "price unknown",
      "tag": "Core",
-     "note": "1+ steal in 15 of 21 games; 13 of 14 on our slips.",
-     "actual": 1,
-     "hit": true
+     "note": "1+ steal in 16 of 22 games."
     },
     {
-     "player": "Adem Bona",
-     "stat": "reb",
-     "line": 4,
-     "price": -440,
-     "priceNote": "FanDuel betslip, Dec 25",
-     "tag": "Solid",
-     "note": "Averages 4.3 rebounds in about 14 minutes; starting role with Embiid out.",
-     "actual": 2,
-     "hit": false
-    },
-    {
-     "player": "Anfernee Simons",
+     "player": "VJ Edgecombe",
      "stat": "tpm",
      "line": 1,
-     "price": -400,
-     "priceNote": "FanDuel betslip, Dec 25",
+     "price": null,
+     "priceNote": "price unknown",
+     "tag": "Core",
+     "note": "1+ three in 25 of 29 games."
+    },
+    {
+     "player": "VJ Edgecombe",
+     "stat": "stl",
+     "line": 1,
+     "price": null,
+     "priceNote": "price unknown",
      "tag": "Solid",
-     "note": "1+ three in 21 of 28 games; 7 of 8 without Embiid.",
-     "actual": 3,
-     "hit": true
+     "note": "1+ steal in 26 of 28 games."
+    },
+    {
+     "player": "Kentavious Caldwell-Pope",
+     "stat": "tpm",
+     "line": 1,
+     "price": null,
+     "priceNote": "price unknown",
+     "tag": "Solid",
+     "note": "1+ three in 24 of 29 games; 9 of 10 without Embiid."
     },
     {
      "player": "76ers",
      "stat": "ml",
      "line": 0,
-     "price": 104,
-     "priceNote": "FanDuel betslip, Dec 25",
-     "tag": "Risky",
-     "note": "Sixers are 19-11, but 1-6 in their last seven.",
-     "actual": 22,
-     "hit": true
+     "price": null,
+     "priceNote": "price unknown",
+     "tag": "Solid",
+     "note": "Sixers are 20-11; the Clippers are 6-23 and play the night before."
     }
    ]
   }
  ],
- "bench": [],
- "tuner": [],
+ "bench": [
+  {
+   "player": "VJ Edgecombe",
+   "stat": "pra",
+   "line": 18,
+   "effect": "If LeBron sits, swap for LeBron 25+ pts + reb + ast.",
+   "note": "18+ in 24 of 29; 31 on Friday."
+  },
+  {
+   "player": "Tyrese Maxey",
+   "stat": "stl",
+   "line": 1,
+   "effect": "If LeBron sits, swap for LeBron 1+ steal.",
+   "note": "1+ in 18 of 28."
+  },
+  {
+   "player": "Anfernee Simons",
+   "stat": "tpm",
+   "line": 1,
+   "effect": "If Caldwell-Pope is out, swap for his 1+ three.",
+   "note": "1+ in 22 of 29; 8 of 9 without Embiid."
+  },
+  {
+   "player": "VJ Edgecombe",
+   "stat": "reb",
+   "line": 4,
+   "effect": "If Brown is limited, swap for Brown 23+ pts + reb + ast.",
+   "note": "4+ in 24 of 29."
+  }
+ ],
+ "tuner": [
+  "No prices are posted yet; the refresh adds them Sunday afternoon.",
+  "If the slips come in well short of +1000, Maxey 27+ (22 of 30) and LeBron 27+ (18 of 24) are the next steps up.",
+  "If the moneyline is priced too short to help, Sixers -5.5 can replace it; they've won by 6 or more in 14 of 31 games.",
+  "If LeBron sits, the first two bench swaps keep the slip at nine props."
+ ],
  "analysis": {
-  "game": "2026-12-25",
-  "written": "2026-12-25T16:28:00-05:00",
-  "summary": "These slips need all four Sixers starters to produce, plus steals from Maxey and LeBron. Most legs have hit in roughly 65% to 85% of games. The main worry is LeBron's back: he has two legs on each slip and was still only probable.",
+  "game": "2026-12-27",
+  "written": "2026-12-25T20:25:00-05:00",
+  "summary": "Most legs have hit in about 73% to 93% of games, and the matchup is a soft one: a 6-23 Clippers team on its second night in a row. The slip leans on Maxey, Brown and LeBron producing. The main risk is a lopsided game cutting their minutes.",
   "slips": {
-   "Props only": "Four pts + reb + ast legs carry it, backed by VJ and Simons threes, two steals and Bona's rebounds.",
-   "With moneyline": "Same nine props plus a Sixers win; they've lost six of seven, but Doncic is out."
+   "Props only": "Three pts + reb + ast legs, three steals and three 1+ threes, with no Embiid.",
+   "With moneyline": "Same nine props plus a Sixers win over a 6-23 team; an easy win helps this leg but can shorten starters' nights."
   },
   "watch": [
    {
+    "kind": "Blowout",
+    "title": "A big lead could cut minutes",
+    "text": "Brown played 26 minutes in Friday's 22-point win and finished with 18 pts + reb + ast. The Clippers have been outscored by 7.5 points a game.",
+    "legs": [
+     "Maxey 25+ pts + reb + ast",
+     "Brown 23+ pts + reb + ast",
+     "LeBron 25+ pts + reb + ast"
+    ],
+    "level": "red"
+   },
+   {
     "kind": "Injury",
-    "title": "LeBron is probable, not confirmed",
-    "text": "He sat Wednesday to manage his back and sciatica. He's expected to play, but a minutes limit would hurt his 27+.",
+    "title": "LeBron's back",
+    "text": "He sat Wednesday and played 32 minutes Friday. He has two legs on each slip, so check the report Sunday.",
     "legs": [
-     "LeBron 27+ pts + reb + ast",
+     "LeBron 25+ pts + reb + ast",
      "LeBron 1+ steal"
-    ],
-    "level": "red"
-   },
-   {
-    "kind": "Overlap",
-    "title": "Four all-around legs at once",
-    "text": "LeBron, Maxey, Brown and VJ all need big nights from the same shots and rebounds. A blowout or slow game could sink more than one.",
-    "legs": [
-     "LeBron 27+ pts + reb + ast",
-     "Maxey 27+ pts + reb + ast",
-     "Brown 25+ pts + reb + ast",
-     "VJ 18+ pts + reb + ast"
-    ],
-    "level": "red"
-   },
-   {
-    "kind": "Hit rate",
-    "title": "Maxey's steal is the shakiest prop",
-    "text": "He has one in 17 of 27 games, the lowest rate among the props we track.",
-    "legs": [
-     "Maxey 1+ steal"
     ],
     "level": "brass"
    },
    {
-    "kind": "Matchup",
-    "title": "No Doncic",
-    "text": "The Lakers are without the league's leading scorer, which should help keep the game close.",
+    "kind": "Overlap",
+    "title": "Three steals legs",
+    "text": "Steals are swingy, and Brown, LeBron and VJ all need one. VJ has been the steadiest at 26 of 28; LeBron is 16 of 22.",
+    "legs": [
+     "Brown 1+ steal",
+     "LeBron 1+ steal",
+     "VJ 1+ steal"
+    ],
+    "level": "brass"
+   },
+   {
+    "kind": "Rest",
+    "title": "Clippers on a back-to-back",
+    "text": "They host Memphis at 10:30 PM ET Saturday, while the Sixers have Saturday off. The Clippers allow 115.8 points a game.",
     "legs": [
      "Sixers moneyline"
     ],
@@ -338,64 +353,64 @@
   ],
   "legs": [
    {
-    "player": "LeBron James",
+    "player": "Tyrese Maxey",
     "stat": "pra",
-    "line": 27,
-    "why": "27+ in 17 of 23; 34 and 35 in his last two games, after three straight misses. He sat Wednesday with his back."
+    "line": 25,
+    "why": "25+ in 25 of 30 and 9 of 10 without Embiid; 37 tonight after 22 and 25 in the two before."
    },
    {
     "player": "Tyrese Maxey",
-    "stat": "pra",
-    "line": 27,
-    "why": "27+ in 21 of 29, but 22 and 25 in his last two games."
+    "stat": "tpm",
+    "line": 1,
+    "why": "1+ in 24 of 30, but only 6 of his last 10. He made 2 of 7 against the Lakers."
    },
    {
     "player": "Jaylen Brown",
     "stat": "pra",
-    "line": 25,
-    "why": "25+ in 14 of 19; 30 at Charlotte and 31 against Houston since his minutes came back."
+    "line": 23,
+    "why": "23+ in 16 of 20. He had 30 and 31 before Friday's 18, in 26 minutes."
    },
    {
-    "player": "VJ Edgecombe",
-    "stat": "pra",
-    "line": 18,
-    "why": "18+ in 23 of 28 and 7 of 8 without Embiid; the one miss was 11 on Wednesday."
-   },
-   {
-    "player": "VJ Edgecombe",
-    "stat": "tpm",
-    "line": 1,
-    "why": "1+ three in 24 of 28; missed at Charlotte, made one Wednesday."
-   },
-   {
-    "player": "Tyrese Maxey",
+    "player": "Jaylen Brown",
     "stat": "stl",
     "line": 1,
-    "why": "1+ steal in 17 of 27; none in two of his last three games."
+    "why": "1+ in 16 of 19, including his last three games."
+   },
+   {
+    "player": "LeBron James",
+    "stat": "pra",
+    "line": 25,
+    "why": "25+ in 20 of 24 and 6 of 6 without Embiid; 34, 35 and 42 in his last three."
    },
    {
     "player": "LeBron James",
     "stat": "stl",
     "line": 1,
-    "why": "1+ steal in 15 of 21 and 13 of 14 on our slips."
+    "why": "1+ in 16 of 22, including his last three games."
    },
    {
-    "player": "Adem Bona",
-    "stat": "reb",
-    "line": 4,
-    "why": "Averages 4.3 rebounds in about 14 minutes off the bench most nights. With Embiid out he's projected to start, which should mean more time."
-   },
-   {
-    "player": "Anfernee Simons",
+    "player": "VJ Edgecombe",
     "stat": "tpm",
     "line": 1,
-    "why": "1+ three in 21 of 28 and 7 of 8 without Embiid; 2 on Wednesday."
+    "why": "1+ in 25 of 29; exactly one in each of his last two."
+   },
+   {
+    "player": "VJ Edgecombe",
+    "stat": "stl",
+    "line": 1,
+    "why": "1+ in 26 of 28, the best rate on the slip; 2 on Friday."
+   },
+   {
+    "player": "Kentavious Caldwell-Pope",
+    "stat": "tpm",
+    "line": 1,
+    "why": "1+ in 24 of 29 and 9 of 10 without Embiid; 2 of 6 on Friday in 17 minutes."
    },
    {
     "player": "76ers",
     "stat": "ml",
     "line": 0,
-    "why": "They're 19-11 but have lost six of seven. Doncic being out makes this close to a pick'em."
+    "why": "The Sixers are 20-11 against a 6-23 team playing its second game in two nights. The Sixers have still lost six of their last eight."
    }
   ]
  }
