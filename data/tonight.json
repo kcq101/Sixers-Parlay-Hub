@@ -1,6 +1,6 @@
 {
- "status": "final",
- "statusNote": "Both slips are in from FanDuel. LeBron was still listed as probable on the last report found before tip. Embiid and Doncic are out; Bona is available.",
+ "status": "graded",
+ "statusNote": "Final: Sixers 126, Lakers 104. Props only went 7 of 9 and With moneyline 8 of 10, with the same two misses: Brown 25+ pts + reb + ast (18: 12 points in 26 minutes) and Bona 4+ rebounds (2 in 17 minutes). Hits: LeBron 42 pts + reb + ast and a steal, Maxey 37 and a steal, VJ 31 and a three, Simons 3 threes, and the moneyline on the second slip.",
  "updated": "2026-12-25T16:28:00-05:00",
  "game": {
   "date": "2026-12-25",
@@ -70,7 +70,9 @@
      "price": -470,
      "priceNote": "FanDuel betslip, Dec 25",
      "tag": "Solid",
-     "note": "27+ in 17 of 23 games; 4 of 5 without Embiid."
+     "note": "27+ in 17 of 23 games; 4 of 5 without Embiid.",
+     "actual": 42,
+     "hit": true
     },
     {
      "player": "Tyrese Maxey",
@@ -79,7 +81,9 @@
      "price": -490,
      "priceNote": "FanDuel betslip, Dec 25",
      "tag": "Solid",
-     "note": "27+ in 21 of 29 games; 6 of 9 without Embiid."
+     "note": "27+ in 21 of 29 games; 6 of 9 without Embiid.",
+     "actual": 37,
+     "hit": true
     },
     {
      "player": "Jaylen Brown",
@@ -88,7 +92,9 @@
      "price": -450,
      "priceNote": "FanDuel betslip, Dec 25",
      "tag": "Solid",
-     "note": "25+ in 14 of 19 games; 30 and 31 in his last two."
+     "note": "25+ in 14 of 19 games; 30 and 31 in his last two.",
+     "actual": 18,
+     "hit": false
     },
     {
      "player": "VJ Edgecombe",
@@ -97,7 +103,9 @@
      "price": -450,
      "priceNote": "FanDuel betslip, Dec 25",
      "tag": "Solid",
-     "note": "18+ in 23 of 28 games; 11 Wednesday."
+     "note": "18+ in 23 of 28 games; 11 Wednesday.",
+     "actual": 31,
+     "hit": true
     },
     {
      "player": "VJ Edgecombe",
@@ -106,7 +114,9 @@
      "price": -520,
      "priceNote": "FanDuel betslip, Dec 25",
      "tag": "Core",
-     "note": "1+ three in 24 of 28 games."
+     "note": "1+ three in 24 of 28 games.",
+     "actual": 1,
+     "hit": true
     },
     {
      "player": "Tyrese Maxey",
@@ -115,7 +125,9 @@
      "price": -330,
      "priceNote": "FanDuel betslip, Dec 25",
      "tag": "Risky",
-     "note": "1+ steal in 17 of 27 games."
+     "note": "1+ steal in 17 of 27 games.",
+     "actual": 1,
+     "hit": true
     },
     {
      "player": "LeBron James",
@@ -124,7 +136,9 @@
      "price": -250,
      "priceNote": "FanDuel betslip, Dec 25",
      "tag": "Core",
-     "note": "1+ steal in 15 of 21 games; 13 of 14 on our slips."
+     "note": "1+ steal in 15 of 21 games; 13 of 14 on our slips.",
+     "actual": 1,
+     "hit": true
     },
     {
      "player": "Adem Bona",
@@ -133,7 +147,9 @@
      "price": -440,
      "priceNote": "FanDuel betslip, Dec 25",
      "tag": "Solid",
-     "note": "Averages 4.3 rebounds in about 14 minutes; starting role with Embiid out."
+     "note": "Averages 4.3 rebounds in about 14 minutes; starting role with Embiid out.",
+     "actual": 2,
+     "hit": false
     },
     {
      "player": "Anfernee Simons",
@@ -142,7 +158,9 @@
      "price": -400,
      "priceNote": "FanDuel betslip, Dec 25",
      "tag": "Solid",
-     "note": "1+ three in 21 of 28 games; 7 of 8 without Embiid."
+     "note": "1+ three in 21 of 28 games; 7 of 8 without Embiid.",
+     "actual": 3,
+     "hit": true
     }
    ]
   },
@@ -160,7 +178,9 @@
      "price": -470,
      "priceNote": "FanDuel betslip, Dec 25",
      "tag": "Solid",
-     "note": "27+ in 17 of 23 games; 4 of 5 without Embiid."
+     "note": "27+ in 17 of 23 games; 4 of 5 without Embiid.",
+     "actual": 42,
+     "hit": true
     },
     {
      "player": "Tyrese Maxey",
@@ -169,7 +189,9 @@
      "price": -490,
      "priceNote": "FanDuel betslip, Dec 25",
      "tag": "Solid",
-     "note": "27+ in 21 of 29 games; 6 of 9 without Embiid."
+     "note": "27+ in 21 of 29 games; 6 of 9 without Embiid.",
+     "actual": 37,
+     "hit": true
     },
     {
      "player": "Jaylen Brown",
@@ -178,7 +200,9 @@
      "price": -450,
      "priceNote": "FanDuel betslip, Dec 25",
      "tag": "Solid",
-     "note": "25+ in 14 of 19 games; 30 and 31 in his last two."
+     "note": "25+ in 14 of 19 games; 30 and 31 in his last two.",
+     "actual": 18,
+     "hit": false
     },
     {
      "player": "VJ Edgecombe",
@@ -187,7 +211,9 @@
      "price": -450,
      "priceNote": "FanDuel betslip, Dec 25",
      "tag": "Solid",
-     "note": "18+ in 23 of 28 games; 11 Wednesday."
+     "note": "18+ in 23 of 28 games; 11 Wednesday.",
+     "actual": 31,
+     "hit": true
     },
     {
      "player": "VJ Edgecombe",
@@ -196,7 +222,9 @@
      "price": -520,
      "priceNote": "FanDuel betslip, Dec 25",
      "tag": "Core",
-     "note": "1+ three in 24 of 28 games."
+     "note": "1+ three in 24 of 28 games.",
+     "actual": 1,
+     "hit": true
     },
     {
      "player": "Tyrese Maxey",
@@ -205,7 +233,9 @@
      "price": -330,
      "priceNote": "FanDuel betslip, Dec 25",
      "tag": "Risky",
-     "note": "1+ steal in 17 of 27 games."
+     "note": "1+ steal in 17 of 27 games.",
+     "actual": 1,
+     "hit": true
     },
     {
      "player": "LeBron James",
@@ -214,7 +244,9 @@
      "price": -250,
      "priceNote": "FanDuel betslip, Dec 25",
      "tag": "Core",
-     "note": "1+ steal in 15 of 21 games; 13 of 14 on our slips."
+     "note": "1+ steal in 15 of 21 games; 13 of 14 on our slips.",
+     "actual": 1,
+     "hit": true
     },
     {
      "player": "Adem Bona",
@@ -223,7 +255,9 @@
      "price": -440,
      "priceNote": "FanDuel betslip, Dec 25",
      "tag": "Solid",
-     "note": "Averages 4.3 rebounds in about 14 minutes; starting role with Embiid out."
+     "note": "Averages 4.3 rebounds in about 14 minutes; starting role with Embiid out.",
+     "actual": 2,
+     "hit": false
     },
     {
      "player": "Anfernee Simons",
@@ -232,7 +266,9 @@
      "price": -400,
      "priceNote": "FanDuel betslip, Dec 25",
      "tag": "Solid",
-     "note": "1+ three in 21 of 28 games; 7 of 8 without Embiid."
+     "note": "1+ three in 21 of 28 games; 7 of 8 without Embiid.",
+     "actual": 3,
+     "hit": true
     },
     {
      "player": "76ers",
@@ -241,7 +277,9 @@
      "price": 104,
      "priceNote": "FanDuel betslip, Dec 25",
      "tag": "Risky",
-     "note": "Sixers are 19-11, but 1-6 in their last seven."
+     "note": "Sixers are 19-11, but 1-6 in their last seven.",
+     "actual": 22,
+     "hit": true
     }
    ]
   }

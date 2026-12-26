@@ -17,7 +17,9 @@
    "when": "2026-12-25T19:55:00-05:00",
    "what": "Grade the slip",
    "detail": "Pulls the final box score, grades each leg, adds the game to the season logs, and drafts the next game.",
-   "status": "scheduled"
+   "status": "done",
+   "doneAt": "2026-12-25T20:10:00-05:00",
+   "result": "Won 126-104; Props only 7 of 9, With moneyline 8 of 10 (missed Brown pts + reb + ast and Bona rebounds)."
   }
  ]
 }

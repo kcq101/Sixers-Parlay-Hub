@@ -3360,6 +3360,165 @@
     }
    ],
    "note": "Won 111-108 over Dallas at home. Missed Brown 19+ pts + reb + ast (11, 25 minutes in his return), Brown 1+ three (0), Maxey 1+ steal (0), Embiid 1+ block (0). The moneyline hit."
+  },
+  {
+   "date": "2026-12-25",
+   "opp": "LAL",
+   "home": false,
+   "final": "W 126-104",
+   "label": "props only",
+   "price": 619,
+   "boost": 30,
+   "boosted": 805,
+   "legs": [
+    {
+     "player": "LeBron James",
+     "stat": "pra",
+     "line": 27,
+     "actual": 42,
+     "hit": true
+    },
+    {
+     "player": "Tyrese Maxey",
+     "stat": "pra",
+     "line": 27,
+     "actual": 37,
+     "hit": true
+    },
+    {
+     "player": "Jaylen Brown",
+     "stat": "pra",
+     "line": 25,
+     "actual": 18,
+     "hit": false
+    },
+    {
+     "player": "VJ Edgecombe",
+     "stat": "pra",
+     "line": 18,
+     "actual": 31,
+     "hit": true
+    },
+    {
+     "player": "VJ Edgecombe",
+     "stat": "tpm",
+     "line": 1,
+     "actual": 1,
+     "hit": true
+    },
+    {
+     "player": "Tyrese Maxey",
+     "stat": "stl",
+     "line": 1,
+     "actual": 1,
+     "hit": true
+    },
+    {
+     "player": "LeBron James",
+     "stat": "stl",
+     "line": 1,
+     "actual": 1,
+     "hit": true
+    },
+    {
+     "player": "Adem Bona",
+     "stat": "reb",
+     "line": 4,
+     "actual": 2,
+     "hit": false
+    },
+    {
+     "player": "Anfernee Simons",
+     "stat": "tpm",
+     "line": 1,
+     "actual": 3,
+     "hit": true
+    }
+   ],
+   "note": "Won 126-104 at the Lakers. Missed Brown 25+ pts + reb + ast (18, 26 minutes), Bona 4+ rebounds (2, 17 minutes)."
+  },
+  {
+   "date": "2026-12-25",
+   "opp": "LAL",
+   "home": false,
+   "final": "W 126-104",
+   "label": "with moneyline",
+   "price": 950,
+   "boost": null,
+   "boosted": null,
+   "legs": [
+    {
+     "player": "LeBron James",
+     "stat": "pra",
+     "line": 27,
+     "actual": 42,
+     "hit": true
+    },
+    {
+     "player": "Tyrese Maxey",
+     "stat": "pra",
+     "line": 27,
+     "actual": 37,
+     "hit": true
+    },
+    {
+     "player": "Jaylen Brown",
+     "stat": "pra",
+     "line": 25,
+     "actual": 18,
+     "hit": false
+    },
+    {
+     "player": "VJ Edgecombe",
+     "stat": "pra",
+     "line": 18,
+     "actual": 31,
+     "hit": true
+    },
+    {
+     "player": "VJ Edgecombe",
+     "stat": "tpm",
+     "line": 1,
+     "actual": 1,
+     "hit": true
+    },
+    {
+     "player": "Tyrese Maxey",
+     "stat": "stl",
+     "line": 1,
+     "actual": 1,
+     "hit": true
+    },
+    {
+     "player": "LeBron James",
+     "stat": "stl",
+     "line": 1,
+     "actual": 1,
+     "hit": true
+    },
+    {
+     "player": "Adem Bona",
+     "stat": "reb",
+     "line": 4,
+     "actual": 2,
+     "hit": false
+    },
+    {
+     "player": "Anfernee Simons",
+     "stat": "tpm",
+     "line": 1,
+     "actual": 3,
+     "hit": true
+    },
+    {
+     "player": "76ers",
+     "stat": "ml",
+     "line": 0,
+     "actual": 22,
+     "hit": true
+    }
+   ],
+   "note": "Won 126-104 at the Lakers. Missed Brown 25+ pts + reb + ast (18, 26 minutes), Bona 4+ rebounds (2, 17 minutes). The moneyline hit."
   }
  ]
 }
