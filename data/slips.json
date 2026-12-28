@@ -3519,6 +3519,165 @@
     }
    ],
    "note": "Won 126-104 at the Lakers. Missed Brown 25+ pts + reb + ast (18, 26 minutes), Bona 4+ rebounds (2, 17 minutes). The moneyline hit."
+  },
+  {
+   "date": "2026-12-27",
+   "opp": "LAC",
+   "home": false,
+   "final": "W 119-117",
+   "label": "props only",
+   "price": 642,
+   "boost": 12,
+   "boosted": 719,
+   "legs": [
+    {
+     "player": "Tyrese Maxey",
+     "stat": "pra",
+     "line": 28,
+     "actual": 52,
+     "hit": true
+    },
+    {
+     "player": "Jaylen Brown",
+     "stat": "pra",
+     "line": 25,
+     "actual": 21,
+     "hit": false
+    },
+    {
+     "player": "Joel Embiid",
+     "stat": "pra",
+     "line": 22,
+     "actual": 30,
+     "hit": true
+    },
+    {
+     "player": "VJ Edgecombe",
+     "stat": "pra",
+     "line": 19,
+     "actual": 25,
+     "hit": true
+    },
+    {
+     "player": "Tyrese Maxey",
+     "stat": "tpm",
+     "line": 2,
+     "actual": 7,
+     "hit": true
+    },
+    {
+     "player": "Anfernee Simons",
+     "stat": "tpm",
+     "line": 1,
+     "actual": 5,
+     "hit": true
+    },
+    {
+     "player": "Jaylen Brown",
+     "stat": "tpm",
+     "line": 1,
+     "actual": 0,
+     "hit": false
+    },
+    {
+     "player": "VJ Edgecombe",
+     "stat": "tpm",
+     "line": 1,
+     "actual": 4,
+     "hit": true
+    },
+    {
+     "player": "Kentavious Caldwell-Pope",
+     "stat": "tpm",
+     "line": 1,
+     "actual": 1,
+     "hit": true
+    }
+   ],
+   "note": "Won 119-117 at the Clippers. Missed Brown 25+ pts + reb + ast (21) and Brown 1+ three (0 of 2)."
+  },
+  {
+   "date": "2026-12-27",
+   "opp": "LAC",
+   "home": false,
+   "final": "W 119-117",
+   "label": "with -7.5",
+   "price": 925,
+   "boost": null,
+   "boosted": null,
+   "legs": [
+    {
+     "player": "Tyrese Maxey",
+     "stat": "pra",
+     "line": 28,
+     "actual": 52,
+     "hit": true
+    },
+    {
+     "player": "Jaylen Brown",
+     "stat": "pra",
+     "line": 25,
+     "actual": 21,
+     "hit": false
+    },
+    {
+     "player": "Joel Embiid",
+     "stat": "pra",
+     "line": 22,
+     "actual": 30,
+     "hit": true
+    },
+    {
+     "player": "VJ Edgecombe",
+     "stat": "pra",
+     "line": 19,
+     "actual": 25,
+     "hit": true
+    },
+    {
+     "player": "Tyrese Maxey",
+     "stat": "tpm",
+     "line": 2,
+     "actual": 7,
+     "hit": true
+    },
+    {
+     "player": "Anfernee Simons",
+     "stat": "tpm",
+     "line": 1,
+     "actual": 5,
+     "hit": true
+    },
+    {
+     "player": "Jaylen Brown",
+     "stat": "tpm",
+     "line": 1,
+     "actual": 0,
+     "hit": false
+    },
+    {
+     "player": "VJ Edgecombe",
+     "stat": "tpm",
+     "line": 1,
+     "actual": 4,
+     "hit": true
+    },
+    {
+     "player": "Kentavious Caldwell-Pope",
+     "stat": "tpm",
+     "line": 1,
+     "actual": 1,
+     "hit": true
+    },
+    {
+     "player": "76ers",
+     "stat": "spread",
+     "line": -7.5,
+     "actual": 2,
+     "hit": false
+    }
+   ],
+   "note": "Won 119-117 at the Clippers. Missed Brown 25+ pts + reb + ast (21), Brown 1+ three (0 of 2) and the -7.5 (won by 2)."
   }
  ]
 }

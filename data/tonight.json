@@ -1,7 +1,7 @@
 {
- "status": "final",
- "statusNote": "Both slips are placed on FanDuel. LeBron is out and Embiid is back in the starting lineup.",
- "updated": "2026-12-27T21:11:33-05:00",
+ "status": "graded",
+ "statusNote": "Final: Sixers 119, Clippers 117. Props only went 7 of 9: the misses were both Brown legs, 25+ pts + reb + ast (21: 12 points on 4-of-13) and 1+ three (0 of 2). With -7.5 went 7 of 10 with the same two misses, and the Sixers won by 2, not 8. Hits: Maxey 52 pts + reb + ast with 7 threes, Embiid 30 in his return, VJ 25 with 4 threes, Simons 5 threes and Caldwell-Pope 1.",
+ "updated": "2026-12-28T09:10:00-05:00",
  "game": {
   "date": "2026-12-27",
   "tip": "9:00 PM ET",
@@ -88,7 +88,9 @@
      "price": -420,
      "priceNote": "FanDuel, just before tip",
      "tag": "Core",
-     "note": "28+ in 20 of 30 games; 5 of 7 without LeBron."
+     "note": "28+ in 20 of 30 games; 5 of 7 without LeBron.",
+     "actual": 52,
+     "hit": true
     },
     {
      "player": "Jaylen Brown",
@@ -97,7 +99,9 @@
      "price": -400,
      "priceNote": "FanDuel, just before tip",
      "tag": "Solid",
-     "note": "25+ in 14 of 20 games; 4 of 5 without LeBron."
+     "note": "25+ in 14 of 20 games; 4 of 5 without LeBron.",
+     "actual": 21,
+     "hit": false
     },
     {
      "player": "Joel Embiid",
@@ -106,7 +110,9 @@
      "price": -450,
      "priceNote": "FanDuel, just before tip",
      "tag": "Risky",
-     "note": "22+ in 19 of 20 games; first game back after missing three."
+     "note": "22+ in 19 of 20 games; first game back after missing three.",
+     "actual": 30,
+     "hit": true
     },
     {
      "player": "VJ Edgecombe",
@@ -115,7 +121,9 @@
      "price": -440,
      "priceNote": "FanDuel, just before tip",
      "tag": "Solid",
-     "note": "19+ in 24 of 29 games; 6 of 7 without LeBron."
+     "note": "19+ in 24 of 29 games; 6 of 7 without LeBron.",
+     "actual": 25,
+     "hit": true
     },
     {
      "player": "Tyrese Maxey",
@@ -124,7 +132,9 @@
      "price": -265,
      "priceNote": "FanDuel, just before tip",
      "tag": "Risky",
-     "note": "2+ threes in 18 of 30 games; 3 of his last 10."
+     "note": "2+ threes in 18 of 30 games; 3 of his last 10.",
+     "actual": 7,
+     "hit": true
     },
     {
      "player": "Anfernee Simons",
@@ -133,7 +143,9 @@
      "price": -670,
      "priceNote": "FanDuel, just before tip",
      "tag": "Solid",
-     "note": "1+ three in 22 of 29 games; 6 of 6 without LeBron."
+     "note": "1+ three in 22 of 29 games; 6 of 6 without LeBron.",
+     "actual": 5,
+     "hit": true
     },
     {
      "player": "Jaylen Brown",
@@ -142,7 +154,9 @@
      "price": -500,
      "priceNote": "FanDuel, just before tip",
      "tag": "Risky",
-     "note": "1+ three in 15 of 20 games; 6 of his last 10."
+     "note": "1+ three in 15 of 20 games; 6 of his last 10.",
+     "actual": 0,
+     "hit": false
     },
     {
      "player": "VJ Edgecombe",
@@ -151,7 +165,9 @@
      "price": -400,
      "priceNote": "FanDuel, just before tip",
      "tag": "Core",
-     "note": "1+ three in 25 of 29 games; 7 of 7 without LeBron."
+     "note": "1+ three in 25 of 29 games; 7 of 7 without LeBron.",
+     "actual": 4,
+     "hit": true
     },
     {
      "player": "Kentavious Caldwell-Pope",
@@ -160,7 +176,9 @@
      "price": -280,
      "priceNote": "FanDuel, just before tip",
      "tag": "Solid",
-     "note": "1+ three in 24 of 29 games; 6 of 7 without LeBron."
+     "note": "1+ three in 24 of 29 games; 6 of 7 without LeBron.",
+     "actual": 1,
+     "hit": true
     }
    ]
   },
@@ -178,7 +196,9 @@
      "price": -420,
      "priceNote": "FanDuel, just before tip",
      "tag": "Core",
-     "note": "28+ in 20 of 30 games; 5 of 7 without LeBron."
+     "note": "28+ in 20 of 30 games; 5 of 7 without LeBron.",
+     "actual": 52,
+     "hit": true
     },
     {
      "player": "Jaylen Brown",
@@ -187,7 +207,9 @@
      "price": -400,
      "priceNote": "FanDuel, just before tip",
      "tag": "Solid",
-     "note": "25+ in 14 of 20 games; 4 of 5 without LeBron."
+     "note": "25+ in 14 of 20 games; 4 of 5 without LeBron.",
+     "actual": 21,
+     "hit": false
     },
     {
      "player": "Joel Embiid",
@@ -196,7 +218,9 @@
      "price": -450,
      "priceNote": "FanDuel, just before tip",
      "tag": "Risky",
-     "note": "22+ in 19 of 20 games; first game back after missing three."
+     "note": "22+ in 19 of 20 games; first game back after missing three.",
+     "actual": 30,
+     "hit": true
     },
     {
      "player": "VJ Edgecombe",
@@ -205,7 +229,9 @@
      "price": -440,
      "priceNote": "FanDuel, just before tip",
      "tag": "Solid",
-     "note": "19+ in 24 of 29 games; 6 of 7 without LeBron."
+     "note": "19+ in 24 of 29 games; 6 of 7 without LeBron.",
+     "actual": 25,
+     "hit": true
     },
     {
      "player": "Tyrese Maxey",
@@ -214,7 +240,9 @@
      "price": -265,
      "priceNote": "FanDuel, just before tip",
      "tag": "Risky",
-     "note": "2+ threes in 18 of 30 games; 3 of his last 10."
+     "note": "2+ threes in 18 of 30 games; 3 of his last 10.",
+     "actual": 7,
+     "hit": true
     },
     {
      "player": "Anfernee Simons",
@@ -223,7 +251,9 @@
      "price": -670,
      "priceNote": "FanDuel, just before tip",
      "tag": "Solid",
-     "note": "1+ three in 22 of 29 games; 6 of 6 without LeBron."
+     "note": "1+ three in 22 of 29 games; 6 of 6 without LeBron.",
+     "actual": 5,
+     "hit": true
     },
     {
      "player": "Jaylen Brown",
@@ -232,7 +262,9 @@
      "price": -500,
      "priceNote": "FanDuel, just before tip",
      "tag": "Risky",
-     "note": "1+ three in 15 of 20 games; 6 of his last 10."
+     "note": "1+ three in 15 of 20 games; 6 of his last 10.",
+     "actual": 0,
+     "hit": false
     },
     {
      "player": "VJ Edgecombe",
@@ -241,7 +273,9 @@
      "price": -400,
      "priceNote": "FanDuel, just before tip",
      "tag": "Core",
-     "note": "1+ three in 25 of 29 games; 7 of 7 without LeBron."
+     "note": "1+ three in 25 of 29 games; 7 of 7 without LeBron.",
+     "actual": 4,
+     "hit": true
     },
     {
      "player": "Kentavious Caldwell-Pope",
@@ -250,7 +284,9 @@
      "price": -280,
      "priceNote": "FanDuel, just before tip",
      "tag": "Solid",
-     "note": "1+ three in 24 of 29 games; 6 of 7 without LeBron."
+     "note": "1+ three in 24 of 29 games; 6 of 7 without LeBron.",
+     "actual": 1,
+     "hit": true
     },
     {
      "player": "76ers",
@@ -259,7 +295,9 @@
      "price": -200,
      "priceNote": "FanDuel, just before tip",
      "tag": "Risky",
-     "note": "Sixers have won by 8 or more in 8 of 31 games."
+     "note": "Sixers have won by 8 or more in 8 of 31 games.",
+     "actual": 2,
+     "hit": false
     }
    ]
   }
