@@ -1,40 +1,46 @@
 {
- "status": "graded",
- "statusNote": "Final: Sixers 128, Kings 85. Props only (placed) went 7 of 9: the misses were Caldwell-Pope 1+ three (0 of 1 in limited minutes) and Wade 3+ rebounds (2). With -7.5 (not placed) went 8 of 10 with the same two misses; the Sixers won by 43. Hits: LeBron's triple-double (37 pts + reb + ast, 3 threes), Embiid 30 on the nose, Maxey 29 on the nose with 3 threes, VJ 24 with 2 threes.",
- "updated": "2026-12-30T09:30:00-05:00",
+ "status": "draft",
+ "statusNote": "Draft, written Wednesday morning by the daily watchdog after grading Tuesday's game. Second night of a back-to-back: Embiid and LeBron weren't on the 6 AM injury report yet and Brown is questionable, so Embiid and Brown are on the bench for now. No FanDuel prices are posted yet. The refresh (12:40 PM) adds prices and the injury report, but it and the final check need Kevin's OK to be scheduled.",
+ "updated": "2026-12-30T09:45:00-05:00",
  "game": {
-  "date": "2026-12-29",
-  "tip": "10:00 PM ET",
-  "opp": "SAC",
-  "oppName": "Sacramento Kings",
+  "date": "2026-12-30",
+  "tip": "9:00 PM ET",
+  "opp": "PHX",
+  "oppName": "Phoenix Suns",
   "home": false,
-  "venue": "Golden 1 Center",
+  "venue": "Mortgage Matchup Center",
   "records": {
-   "PHI": "21-11",
-   "SAC": "4-26"
+   "PHI": "22-11",
+   "PHX": "16-16"
   },
-  "spread": "Alt Sixers -7.5 at -182 (FanDuel)",
-  "line": "FanDuel alternate spread Sixers -7.5 at -182 at 9:51 PM. Main spread and total not checked.",
-  "lastMeeting": "First of two meetings this season. The Sixers won the last one 139-118 on Mar 19, 2026.",
+  "spread": "Sixers +4.5",
+  "line": "Suns -4.5, moneyline Sixers +130 / Suns -150, total 218.5 (Heritage via TheRx, Wednesday morning). bet365 has Sixers +3.5 and 219.5. FanDuel not checked yet.",
+  "lastMeeting": "The Sixers won 109-103 in Phoenix on Feb 7, 2026, behind Embiid's 33; the Suns won 116-110 in Philadelphia on Jan 20.",
   "notes": [
-   "The Sixers (21-11) have won two straight in Los Angeles and are second in the East; they head to Phoenix on Wednesday.",
-   "Maxey scored a season-high 39 with seven threes on Sunday as the Sixers held on 119-117, their 15th win in 16 close games.",
-   "The Kings (4-26) have lost four straight, most recently 122-117 to Utah on Sunday.",
-   "The Sixers have won 8 of the last 10 meetings, including 139-118 in March."
+   "LeBron James turns 42 today, a night after a 16-point, 10-rebound, 11-assist triple-double in 23 minutes at Sacramento.",
+   "The Sixers (22-11, second in the East) close a four-game trip that's 3-0 so far after Tuesday's 128-85 rout of the Kings.",
+   "Devin Booker is averaging 32.8 points over his last five; the Suns (16-16) are 8-9 at home.",
+   "The Sixers split last season's two meetings, winning 109-103 in Phoenix in February."
   ]
  },
  "injuries": [
   {
    "team": "PHI",
-   "player": "LeBron James",
-   "status": "Playing (on Kevin's FanDuel slip)",
-   "note": "low back and sciatica management; missed Sunday"
+   "player": "Jaylen Brown",
+   "status": "Questionable",
+   "note": "left hamstring management; sat Tuesday"
   },
   {
    "team": "PHI",
    "player": "Joel Embiid",
-   "status": "Available (Sunday)",
-   "note": "left ankle sprain and bone bruise; played 31 minutes in his return"
+   "status": "Not listed yet (back-to-back)",
+   "note": "left ankle management; played Tuesday"
+  },
+  {
+   "team": "PHI",
+   "player": "LeBron James",
+   "status": "Not listed yet (back-to-back)",
+   "note": "lower back management; played 23 minutes Tuesday"
   },
   {
    "team": "PHI",
@@ -43,406 +49,390 @@
    "note": "right Achilles"
   },
   {
-   "team": "SAC",
-   "player": "Keegan Murray",
+   "team": "PHX",
+   "player": "Dillon Brooks",
    "status": "Out",
-   "note": "ankle; earliest return Dec 31"
+   "note": "left knee tendon strain"
   },
   {
-   "team": "SAC",
-   "player": "Leaky Black",
+   "team": "PHX",
+   "player": "Mark Williams",
    "status": "Out",
-   "note": "ankle"
+   "note": "left shoulder surgery"
   },
   {
-   "team": "SAC",
-   "player": "Ben Simmons",
-   "status": "Out for season",
-   "note": "Achilles"
+   "team": "PHX",
+   "player": "Koa Peat",
+   "status": "Out",
+   "note": "left ankle bone edema"
+  },
+  {
+   "team": "PHX",
+   "player": "Collin Gillespie",
+   "status": "Doubtful",
+   "note": "right ankle"
   }
  ],
  "slips": [
   {
    "name": "Props only",
    "legsCount": 9,
-   "fdPrice": 649,
-   "boost": 26,
-   "boosted": 820,
+   "fdPrice": null,
+   "boost": null,
+   "boosted": null,
    "legs": [
-    {
-     "player": "LeBron James",
-     "stat": "pra",
-     "line": 26,
-     "price": -420,
-     "priceNote": "FanDuel, at placement 9:51 PM",
-     "tag": "Solid",
-     "note": "26+ in 18 of 24 games; 7 of his last 10.",
-     "actual": 37,
-     "hit": true
-    },
     {
      "player": "Tyrese Maxey",
      "stat": "pra",
-     "line": 29,
-     "price": -390,
-     "priceNote": "FanDuel, at placement 9:51 PM",
+     "line": 27,
+     "price": null,
+     "priceNote": "price unknown",
      "tag": "Core",
-     "note": "29+ in 21 of 31 games; 52 on Sunday.",
-     "actual": 29,
-     "hit": true
+     "note": "27+ in 24 of 32 games; 29 last night."
     },
     {
-     "player": "VJ Edgecombe",
-     "stat": "pra",
-     "line": 20,
-     "price": -420,
-     "priceNote": "FanDuel, at placement 9:51 PM",
+     "player": "Tyrese Maxey",
+     "stat": "stl",
+     "line": 1,
+     "price": null,
+     "priceNote": "price unknown",
      "tag": "Solid",
-     "note": "20+ in 25 of 30 games; 8 of his last 10.",
-     "actual": 24,
-     "hit": true
-    },
-    {
-     "player": "Joel Embiid",
-     "stat": "pra",
-     "line": 30,
-     "price": -360,
-     "priceNote": "FanDuel, at placement 9:51 PM",
-     "tag": "Risky",
-     "note": "30+ in 15 of 21 games; 9 of his last 10.",
-     "actual": 30,
-     "hit": true
+     "note": "1+ steal in 20 of 30 games; 8 of his last 10."
     },
     {
      "player": "Tyrese Maxey",
      "stat": "tpm",
      "line": 2,
-     "price": -350,
-     "priceNote": "FanDuel, at placement 9:51 PM",
+     "price": null,
+     "priceNote": "price unknown",
      "tag": "Risky",
-     "note": "2+ threes in 19 of 31 games; 3 of his last 10.",
-     "actual": 3,
-     "hit": true
+     "note": "2+ threes in 20 of 32 games; 4 of his last 10."
     },
     {
-     "player": "LeBron James",
-     "stat": "tpm",
-     "line": 1,
-     "price": -620,
-     "priceNote": "FanDuel, at placement 9:51 PM",
-     "tag": "Solid",
-     "note": "1+ three in 18 of 24 games; 10 of his last 10.",
-     "actual": 3,
-     "hit": true
+     "player": "VJ Edgecombe",
+     "stat": "pra",
+     "line": 15,
+     "price": null,
+     "priceNote": "price unknown",
+     "tag": "Core",
+     "note": "15+ in 28 of 31 games; 8 of his last 10."
     },
     {
      "player": "VJ Edgecombe",
      "stat": "tpm",
      "line": 1,
-     "price": -620,
-     "priceNote": "FanDuel, at placement 9:51 PM",
+     "price": null,
+     "priceNote": "price unknown",
      "tag": "Core",
-     "note": "1+ three in 26 of 30 games; 8 of his last 10.",
-     "actual": 2,
-     "hit": true
+     "note": "1+ three in 27 of 31 games; 8 of his last 10."
     },
     {
-     "player": "Kentavious Caldwell-Pope",
+     "player": "VJ Edgecombe",
+     "stat": "stl",
+     "line": 1,
+     "price": null,
+     "priceNote": "price unknown",
+     "tag": "Solid",
+     "note": "1+ steal in 28 of 30 games; 10 of his last 10."
+    },
+    {
+     "player": "LeBron James",
+     "stat": "stl",
+     "line": 1,
+     "price": null,
+     "priceNote": "price unknown",
+     "tag": "Risky",
+     "note": "1+ steal in 17 of 23 games; 3 last night. Second night of a back-to-back."
+    },
+    {
+     "player": "LeBron James",
+     "stat": "pra",
+     "line": 25,
+     "price": null,
+     "priceNote": "price unknown",
+     "tag": "Risky",
+     "note": "25+ in 21 of 25 games; 37 last night. Second night of a back-to-back."
+    },
+    {
+     "player": "Anfernee Simons",
      "stat": "tpm",
      "line": 1,
-     "price": -295,
-     "priceNote": "FanDuel, at placement 9:51 PM",
+     "price": null,
+     "priceNote": "price unknown",
      "tag": "Solid",
-     "note": "1+ three in 25 of 30 games; 8 of his last 10.",
-     "actual": 0,
-     "hit": false
-    },
-    {
-     "player": "Dean Wade",
-     "stat": "reb",
-     "line": 3,
-     "price": -360,
-     "priceNote": "FanDuel, at placement 9:51 PM",
-     "tag": "Risky",
-     "note": "3+ rebounds in 10 of the 13 games we have logged; 8 of his last 10.",
-     "actual": 2,
-     "hit": false
+     "note": "1+ three in 24 of 31 games; 7 of his last 10."
     }
    ]
   },
   {
-   "name": "With -7.5",
+   "name": "With +4.5",
    "legsCount": 10,
    "fdPrice": null,
    "boost": null,
    "boosted": null,
    "legs": [
     {
-     "player": "LeBron James",
+     "player": "Tyrese Maxey",
      "stat": "pra",
-     "line": 26,
-     "price": -420,
-     "priceNote": "FanDuel, at placement 9:51 PM",
-     "tag": "Solid",
-     "note": "26+ in 18 of 24 games; 7 of his last 10.",
-     "actual": 37,
-     "hit": true
+     "line": 27,
+     "price": null,
+     "priceNote": "price unknown",
+     "tag": "Core",
+     "note": "27+ in 24 of 32 games; 29 last night."
     },
     {
      "player": "Tyrese Maxey",
-     "stat": "pra",
-     "line": 29,
-     "price": -390,
-     "priceNote": "FanDuel, at placement 9:51 PM",
-     "tag": "Core",
-     "note": "29+ in 21 of 31 games; 52 on Sunday.",
-     "actual": 29,
-     "hit": true
-    },
-    {
-     "player": "VJ Edgecombe",
-     "stat": "pra",
-     "line": 20,
-     "price": -420,
-     "priceNote": "FanDuel, at placement 9:51 PM",
+     "stat": "stl",
+     "line": 1,
+     "price": null,
+     "priceNote": "price unknown",
      "tag": "Solid",
-     "note": "20+ in 25 of 30 games; 8 of his last 10.",
-     "actual": 24,
-     "hit": true
-    },
-    {
-     "player": "Joel Embiid",
-     "stat": "pra",
-     "line": 30,
-     "price": -360,
-     "priceNote": "FanDuel, at placement 9:51 PM",
-     "tag": "Risky",
-     "note": "30+ in 15 of 21 games; 9 of his last 10.",
-     "actual": 30,
-     "hit": true
+     "note": "1+ steal in 20 of 30 games; 8 of his last 10."
     },
     {
      "player": "Tyrese Maxey",
      "stat": "tpm",
      "line": 2,
-     "price": -350,
-     "priceNote": "FanDuel, at placement 9:51 PM",
+     "price": null,
+     "priceNote": "price unknown",
      "tag": "Risky",
-     "note": "2+ threes in 19 of 31 games; 3 of his last 10.",
-     "actual": 3,
-     "hit": true
+     "note": "2+ threes in 20 of 32 games; 4 of his last 10."
     },
     {
-     "player": "LeBron James",
-     "stat": "tpm",
-     "line": 1,
-     "price": -620,
-     "priceNote": "FanDuel, at placement 9:51 PM",
-     "tag": "Solid",
-     "note": "1+ three in 18 of 24 games; 10 of his last 10.",
-     "actual": 3,
-     "hit": true
+     "player": "VJ Edgecombe",
+     "stat": "pra",
+     "line": 15,
+     "price": null,
+     "priceNote": "price unknown",
+     "tag": "Core",
+     "note": "15+ in 28 of 31 games; 8 of his last 10."
     },
     {
      "player": "VJ Edgecombe",
      "stat": "tpm",
      "line": 1,
-     "price": -620,
-     "priceNote": "FanDuel, at placement 9:51 PM",
+     "price": null,
+     "priceNote": "price unknown",
      "tag": "Core",
-     "note": "1+ three in 26 of 30 games; 8 of his last 10.",
-     "actual": 2,
-     "hit": true
+     "note": "1+ three in 27 of 31 games; 8 of his last 10."
     },
     {
-     "player": "Kentavious Caldwell-Pope",
+     "player": "VJ Edgecombe",
+     "stat": "stl",
+     "line": 1,
+     "price": null,
+     "priceNote": "price unknown",
+     "tag": "Solid",
+     "note": "1+ steal in 28 of 30 games; 10 of his last 10."
+    },
+    {
+     "player": "LeBron James",
+     "stat": "stl",
+     "line": 1,
+     "price": null,
+     "priceNote": "price unknown",
+     "tag": "Risky",
+     "note": "1+ steal in 17 of 23 games; 3 last night. Second night of a back-to-back."
+    },
+    {
+     "player": "LeBron James",
+     "stat": "pra",
+     "line": 25,
+     "price": null,
+     "priceNote": "price unknown",
+     "tag": "Risky",
+     "note": "25+ in 21 of 25 games; 37 last night. Second night of a back-to-back."
+    },
+    {
+     "player": "Anfernee Simons",
      "stat": "tpm",
      "line": 1,
-     "price": -295,
-     "priceNote": "FanDuel, at placement 9:51 PM",
+     "price": null,
+     "priceNote": "price unknown",
      "tag": "Solid",
-     "note": "1+ three in 25 of 30 games; 8 of his last 10.",
-     "actual": 0,
-     "hit": false
-    },
-    {
-     "player": "Dean Wade",
-     "stat": "reb",
-     "line": 3,
-     "price": -360,
-     "priceNote": "FanDuel, at placement 9:51 PM",
-     "tag": "Risky",
-     "note": "3+ rebounds in 10 of the 13 games we have logged; 8 of his last 10.",
-     "actual": 2,
-     "hit": false
+     "note": "1+ three in 24 of 31 games; 7 of his last 10."
     },
     {
      "player": "76ers",
      "stat": "spread",
-     "line": -7.5,
-     "price": -182,
-     "priceNote": "FanDuel, at placement 9:51 PM",
+     "line": 4.5,
+     "price": null,
+     "priceNote": "price unknown",
      "tag": "Risky",
-     "note": "Alternate spread; the Sixers won by 2 at the Clippers on Sunday.",
-     "actual": 43,
-     "hit": true
+     "note": "Main line is about Sixers +4.5. They're 22-11, and all 11 losses were by 9 or more."
     }
    ]
   }
  ],
  "bench": [
   {
-   "player": "LeBron James",
-   "stat": "stl",
-   "line": 1,
-   "effect": "If LeBron plays, swap in for Simons 1+ three.",
-   "note": "1+ in 16 of 22."
+   "player": "Jaylen Brown",
+   "stat": "pra",
+   "line": 22,
+   "effect": "If Brown plays and LeBron sits, swap in for LeBron 25+ pts + reb + ast.",
+   "note": "22+ in 16 of 21."
   },
   {
-   "player": "LeBron James",
-   "stat": "pra",
-   "line": 25,
-   "effect": "If LeBron plays, swap in for VJ 15+ pts + reb + ast.",
-   "note": "25+ in 20 of 24."
+   "player": "Joel Embiid",
+   "stat": "reb",
+   "line": 7,
+   "effect": "If Embiid plays, swap in for Maxey 2+ threes (tag Risky).",
+   "note": "7+ in 18 of 23; 9 of his last 10."
   },
   {
    "player": "Dean Wade",
    "stat": "tpm",
    "line": 1,
-   "effect": "If Caldwell-Pope or Simons sits, swap in for his 1+ three.",
-   "note": "1+ in 11 of 13; 9 of his last 10."
+   "effect": "If LeBron sits, swap in for LeBron 1+ steal.",
+   "note": "1+ in 12 of 14; 9 of his last 10."
   },
   {
-   "player": "Tyrese Maxey",
-   "stat": "stl",
-   "line": 1,
-   "effect": "If Embiid sits, swap in for Embiid 7+ rebounds.",
-   "note": "1+ in 19 of 29; 3 on Sunday."
+   "player": "VJ Edgecombe",
+   "stat": "reb",
+   "line": 4,
+   "effect": "If LeBron sits, a second LeBron replacement.",
+   "note": "4+ in 26 of 31; 8 of his last 10."
   }
  ],
  "tuner": [
-  "No prices are posted yet; the refresh adds them Tuesday afternoon.",
-  "If the slips come in well short of +1000, Maxey 28+ (21 of 31) and Brown 25+ (14 of 21) are the next steps up.",
-  "If the moneyline is priced too short to help, Sixers -5.5 can replace it; they've won by 6 or more in 14 of 32 games.",
-  "If LeBron plays, the first two bench swaps put his steals and pts + reb + ast back in."
+  "No FanDuel prices are posted yet; the refresh adds them Wednesday afternoon.",
+  "If the slips come in short of +1000, Maxey 29+ (22 of 32) and VJ 18+ (26 of 31) are the next steps up.",
+  "Every Sixers loss this season has been by 9 or more, so an alternate +8.5 adds little over +4.5; stick with the main line.",
+  "Maxey 2+ threes is the thinnest leg (4 of his last 10); Caldwell-Pope or Wade 1+ three can replace it."
  ],
  "analysis": {
-  "game": "2026-12-29",
-  "written": "2026-12-29T21:55:00-05:00",
-  "summary": "The placed slip leans on four pts + reb + ast legs (LeBron, Maxey, VJ, Embiid) and four threes legs against a 4-26 Kings team. The biggest risks are a blowout cutting starters' fourth-quarter minutes and Embiid on the first night of a back-to-back.",
+  "game": "2026-12-30",
+  "written": "2026-12-30T09:45:00-05:00",
+  "summary": "A guard-heavy slip for the second night of a back-to-back: three Maxey legs, three VJ legs and Simons threes, with LeBron's steals and pts + reb + ast as the swing legs. The main risk is rest: LeBron (42 today) and Embiid both played last night, and Brown is questionable.",
   "slips": {
-   "Props only": "Four pts + reb + ast legs, four threes legs and Dean Wade rebounds; this is the one Kevin placed.",
-   "With -7.5": "Same nine props plus a Sixers win by 8 or more; built but not placed."
+   "Props only": "Nine props built around Maxey and VJ, with LeBron as the risky pair.",
+   "With +4.5": "Adds the Sixers to win or lose by 4 or fewer; all 11 of their losses this season were by 9 or more, so this leg mostly asks them not to get blown out."
   },
   "watch": [
    {
-    "kind": "Blowout",
-    "title": "Starters could sit early",
-    "text": "The Kings are 4-26 and have lost four straight. A big lead can cut the minutes the four pts + reb + ast legs need.",
-    "legs": [
-     "Maxey 29+ pts + reb + ast",
-     "LeBron 26+ pts + reb + ast",
-     "VJ 20+ pts + reb + ast",
-     "Embiid 30+ pts + reb + ast"
-    ],
-    "level": "red"
-   },
-   {
     "kind": "Rest",
-    "title": "Embiid and LeBron with Phoenix tomorrow",
-    "text": "Embiid is two games back from an ankle sprain and LeBron missed Sunday with his back. Either could see a minutes cap tonight.",
+    "title": "Second night of a back-to-back",
+    "text": "LeBron and Embiid both played in Sacramento last night, and Embiid usually sits these. If LeBron sits, both of his legs need a swap from the bench.",
     "legs": [
-     "Embiid 30+ pts + reb + ast",
-     "LeBron 26+ pts + reb + ast",
-     "LeBron 1+ three"
+     "LeBron 1+ steal",
+     "LeBron 25+ pts + reb + ast"
     ],
     "level": "red"
    },
    {
-    "kind": "Overlap",
-    "title": "Four pts + reb + ast legs",
-    "text": "That's one more than the playbook's usual three, and they tend to fail together if the starters sit.",
+    "kind": "Injury",
+    "title": "Brown is questionable",
+    "text": "He sat Tuesday with hamstring management. He's on the bench as LeBron's replacement if one plays and the other doesn't.",
     "legs": [
-     "Maxey 29+ pts + reb + ast",
-     "LeBron 26+ pts + reb + ast",
-     "VJ 20+ pts + reb + ast",
-     "Embiid 30+ pts + reb + ast"
+     "LeBron 25+ pts + reb + ast"
     ],
     "level": "brass"
    },
    {
-    "kind": "Form",
-    "title": "Threes are in good shape",
-    "text": "LeBron has a three in 10 straight, and VJ and Caldwell-Pope are 8 of their last 10. Maxey's 2+ is the thin one at 3 of his last 10.",
+    "kind": "Matchup",
+    "title": "Suns defense is middling",
+    "text": "Phoenix allows 113.5 points a game (19th) and is without Dillon Brooks, a tailwind for the Maxey and VJ legs.",
     "legs": [
-     "LeBron 1+ three",
-     "VJ 1+ three",
-     "KCP 1+ three",
+     "Maxey 27+ pts + reb + ast",
+     "VJ 15+ pts + reb + ast",
      "Maxey 2+ threes"
     ],
     "level": "good"
+   },
+   {
+    "kind": "Form",
+    "title": "Maxey's threes are the thin leg",
+    "text": "He's hit 2+ threes in only 4 of his last 10, even with 3 last night.",
+    "legs": [
+     "Maxey 2+ threes"
+    ],
+    "level": "brass"
    }
   ],
   "legs": [
    {
-    "player": "LeBron James",
+    "player": "Tyrese Maxey",
     "stat": "pra",
-    "line": 26,
-    "why": "26+ in 18 of 24 games and 7 of his last 10, with 42 last time out. Back issue kept him out Sunday."
+    "line": 27,
+    "why": "27+ in 24 of 32 games and 6 of his last 10; 29 last night with 9 assists."
    },
    {
     "player": "Tyrese Maxey",
-    "stat": "pra",
-    "line": 29,
-    "why": "29+ in 21 of 31 games; 52 on Sunday but 22 and 25 in two of the three games before."
-   },
-   {
-    "player": "VJ Edgecombe",
-    "stat": "pra",
-    "line": 20,
-    "why": "20+ in 25 of 30 games and 8 of his last 10."
-   },
-   {
-    "player": "Joel Embiid",
-    "stat": "pra",
-    "line": 30,
-    "why": "30+ in 15 of 21 games and 9 of his last 10, but it's his second game back from an ankle sprain."
+    "stat": "stl",
+    "line": 1,
+    "why": "1+ steal in 20 of 30 games and 8 of his last 10, with 2 last night."
    },
    {
     "player": "Tyrese Maxey",
     "stat": "tpm",
     "line": 2,
-    "why": "2+ threes in 19 of 31 games but only 3 of his last 10, even after 7 on Sunday."
+    "why": "2+ threes in 20 of 32 games but only 4 of his last 10."
    },
    {
-    "player": "LeBron James",
-    "stat": "tpm",
-    "line": 1,
-    "why": "1+ three in 18 of 24 games and 10 straight."
+    "player": "VJ Edgecombe",
+    "stat": "pra",
+    "line": 15,
+    "why": "15+ in 28 of 31 games; 24 last night."
    },
    {
     "player": "VJ Edgecombe",
     "stat": "tpm",
     "line": 1,
-    "why": "1+ three in 26 of 30 games and 8 of his last 10."
+    "why": "1+ three in 27 of 31 games and 8 of his last 10."
    },
    {
-    "player": "Kentavious Caldwell-Pope",
+    "player": "VJ Edgecombe",
+    "stat": "stl",
+    "line": 1,
+    "why": "1+ steal in 28 of 30 games and all of his last 10."
+   },
+   {
+    "player": "LeBron James",
+    "stat": "stl",
+    "line": 1,
+    "why": "1+ steal in 17 of 23 games, 3 last night; only if he plays the back end of the back-to-back."
+   },
+   {
+    "player": "LeBron James",
+    "stat": "pra",
+    "line": 25,
+    "why": "25+ in 21 of 25 games and 8 of his last 10; 37 in 23 minutes last night."
+   },
+   {
+    "player": "Anfernee Simons",
     "stat": "tpm",
     "line": 1,
-    "why": "1+ three in 25 of 30 games and 8 of his last 10."
-   },
-   {
-    "player": "Dean Wade",
-    "stat": "reb",
-    "line": 3,
-    "why": "3+ rebounds in 10 of the 13 games we have logged and 8 of his last 10; bench minutes swing with the score."
+    "why": "1+ three in 24 of 31 games and 7 of his last 10."
    },
    {
     "player": "76ers",
     "stat": "spread",
-    "line": -7.5,
-    "why": "The Kings are 4-26, but the Sixers won by only 2 on Sunday and have Phoenix tomorrow."
+    "line": 4.5,
+    "why": "The Sixers are 22-11 and every loss was by 9 or more; they're 4-4 in their last eight road games."
+   },
+   {
+    "player": "Jaylen Brown",
+    "stat": "pra",
+    "line": 22,
+    "why": "22+ in 16 of 21 games; questionable with hamstring management."
+   },
+   {
+    "player": "Joel Embiid",
+    "stat": "reb",
+    "line": 7,
+    "why": "7+ rebounds in 18 of 23 games and 9 of his last 10; likely rests on the back-to-back."
+   },
+   {
+    "player": "Dean Wade",
+    "stat": "tpm",
+    "line": 1,
+    "why": "1+ three in 12 of 14 logged games and 9 of his last 10."
+   },
+   {
+    "player": "VJ Edgecombe",
+    "stat": "reb",
+    "line": 4,
+    "why": "4+ rebounds in 26 of 31 games and 8 of his last 10."
    }
   ]
  }
