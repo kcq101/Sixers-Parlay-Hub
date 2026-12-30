@@ -1,7 +1,7 @@
 {
- "status": "final",
- "statusNote": "Kevin placed the Props only slip on FanDuel at 9:51 PM (+649, boosted to about +820). LeBron is back on the slip. The With -7.5 slip was built (+946) but not placed. The refresh and final check didn't run tonight, so the injury list below is from Monday morning.",
- "updated": "2026-12-29T21:55:00-05:00",
+ "status": "graded",
+ "statusNote": "Final: Sixers 128, Kings 85. Props only (placed) went 7 of 9: the misses were Caldwell-Pope 1+ three (0 of 1 in limited minutes) and Wade 3+ rebounds (2). With -7.5 (not placed) went 8 of 10 with the same two misses; the Sixers won by 43. Hits: LeBron's triple-double (37 pts + reb + ast, 3 threes), Embiid 30 on the nose, Maxey 29 on the nose with 3 threes, VJ 24 with 2 threes.",
+ "updated": "2026-12-30T09:30:00-05:00",
  "game": {
   "date": "2026-12-29",
   "tip": "10:00 PM ET",
@@ -76,7 +76,9 @@
      "price": -420,
      "priceNote": "FanDuel, at placement 9:51 PM",
      "tag": "Solid",
-     "note": "26+ in 18 of 24 games; 7 of his last 10."
+     "note": "26+ in 18 of 24 games; 7 of his last 10.",
+     "actual": 37,
+     "hit": true
     },
     {
      "player": "Tyrese Maxey",
@@ -85,7 +87,9 @@
      "price": -390,
      "priceNote": "FanDuel, at placement 9:51 PM",
      "tag": "Core",
-     "note": "29+ in 21 of 31 games; 52 on Sunday."
+     "note": "29+ in 21 of 31 games; 52 on Sunday.",
+     "actual": 29,
+     "hit": true
     },
     {
      "player": "VJ Edgecombe",
@@ -94,7 +98,9 @@
      "price": -420,
      "priceNote": "FanDuel, at placement 9:51 PM",
      "tag": "Solid",
-     "note": "20+ in 25 of 30 games; 8 of his last 10."
+     "note": "20+ in 25 of 30 games; 8 of his last 10.",
+     "actual": 24,
+     "hit": true
     },
     {
      "player": "Joel Embiid",
@@ -103,7 +109,9 @@
      "price": -360,
      "priceNote": "FanDuel, at placement 9:51 PM",
      "tag": "Risky",
-     "note": "30+ in 15 of 21 games; 9 of his last 10."
+     "note": "30+ in 15 of 21 games; 9 of his last 10.",
+     "actual": 30,
+     "hit": true
     },
     {
      "player": "Tyrese Maxey",
@@ -112,7 +120,9 @@
      "price": -350,
      "priceNote": "FanDuel, at placement 9:51 PM",
      "tag": "Risky",
-     "note": "2+ threes in 19 of 31 games; 3 of his last 10."
+     "note": "2+ threes in 19 of 31 games; 3 of his last 10.",
+     "actual": 3,
+     "hit": true
     },
     {
      "player": "LeBron James",
@@ -121,7 +131,9 @@
      "price": -620,
      "priceNote": "FanDuel, at placement 9:51 PM",
      "tag": "Solid",
-     "note": "1+ three in 18 of 24 games; 10 of his last 10."
+     "note": "1+ three in 18 of 24 games; 10 of his last 10.",
+     "actual": 3,
+     "hit": true
     },
     {
      "player": "VJ Edgecombe",
@@ -130,7 +142,9 @@
      "price": -620,
      "priceNote": "FanDuel, at placement 9:51 PM",
      "tag": "Core",
-     "note": "1+ three in 26 of 30 games; 8 of his last 10."
+     "note": "1+ three in 26 of 30 games; 8 of his last 10.",
+     "actual": 2,
+     "hit": true
     },
     {
      "player": "Kentavious Caldwell-Pope",
@@ -139,7 +153,9 @@
      "price": -295,
      "priceNote": "FanDuel, at placement 9:51 PM",
      "tag": "Solid",
-     "note": "1+ three in 25 of 30 games; 8 of his last 10."
+     "note": "1+ three in 25 of 30 games; 8 of his last 10.",
+     "actual": 0,
+     "hit": false
     },
     {
      "player": "Dean Wade",
@@ -148,7 +164,9 @@
      "price": -360,
      "priceNote": "FanDuel, at placement 9:51 PM",
      "tag": "Risky",
-     "note": "3+ rebounds in 10 of the 13 games we have logged; 8 of his last 10."
+     "note": "3+ rebounds in 10 of the 13 games we have logged; 8 of his last 10.",
+     "actual": 2,
+     "hit": false
     }
    ]
   },
@@ -166,7 +184,9 @@
      "price": -420,
      "priceNote": "FanDuel, at placement 9:51 PM",
      "tag": "Solid",
-     "note": "26+ in 18 of 24 games; 7 of his last 10."
+     "note": "26+ in 18 of 24 games; 7 of his last 10.",
+     "actual": 37,
+     "hit": true
     },
     {
      "player": "Tyrese Maxey",
@@ -175,7 +195,9 @@
      "price": -390,
      "priceNote": "FanDuel, at placement 9:51 PM",
      "tag": "Core",
-     "note": "29+ in 21 of 31 games; 52 on Sunday."
+     "note": "29+ in 21 of 31 games; 52 on Sunday.",
+     "actual": 29,
+     "hit": true
     },
     {
      "player": "VJ Edgecombe",
@@ -184,7 +206,9 @@
      "price": -420,
      "priceNote": "FanDuel, at placement 9:51 PM",
      "tag": "Solid",
-     "note": "20+ in 25 of 30 games; 8 of his last 10."
+     "note": "20+ in 25 of 30 games; 8 of his last 10.",
+     "actual": 24,
+     "hit": true
     },
     {
      "player": "Joel Embiid",
@@ -193,7 +217,9 @@
      "price": -360,
      "priceNote": "FanDuel, at placement 9:51 PM",
      "tag": "Risky",
-     "note": "30+ in 15 of 21 games; 9 of his last 10."
+     "note": "30+ in 15 of 21 games; 9 of his last 10.",
+     "actual": 30,
+     "hit": true
     },
     {
      "player": "Tyrese Maxey",
@@ -202,7 +228,9 @@
      "price": -350,
      "priceNote": "FanDuel, at placement 9:51 PM",
      "tag": "Risky",
-     "note": "2+ threes in 19 of 31 games; 3 of his last 10."
+     "note": "2+ threes in 19 of 31 games; 3 of his last 10.",
+     "actual": 3,
+     "hit": true
     },
     {
      "player": "LeBron James",
@@ -211,7 +239,9 @@
      "price": -620,
      "priceNote": "FanDuel, at placement 9:51 PM",
      "tag": "Solid",
-     "note": "1+ three in 18 of 24 games; 10 of his last 10."
+     "note": "1+ three in 18 of 24 games; 10 of his last 10.",
+     "actual": 3,
+     "hit": true
     },
     {
      "player": "VJ Edgecombe",
@@ -220,7 +250,9 @@
      "price": -620,
      "priceNote": "FanDuel, at placement 9:51 PM",
      "tag": "Core",
-     "note": "1+ three in 26 of 30 games; 8 of his last 10."
+     "note": "1+ three in 26 of 30 games; 8 of his last 10.",
+     "actual": 2,
+     "hit": true
     },
     {
      "player": "Kentavious Caldwell-Pope",
@@ -229,7 +261,9 @@
      "price": -295,
      "priceNote": "FanDuel, at placement 9:51 PM",
      "tag": "Solid",
-     "note": "1+ three in 25 of 30 games; 8 of his last 10."
+     "note": "1+ three in 25 of 30 games; 8 of his last 10.",
+     "actual": 0,
+     "hit": false
     },
     {
      "player": "Dean Wade",
@@ -238,7 +272,9 @@
      "price": -360,
      "priceNote": "FanDuel, at placement 9:51 PM",
      "tag": "Risky",
-     "note": "3+ rebounds in 10 of the 13 games we have logged; 8 of his last 10."
+     "note": "3+ rebounds in 10 of the 13 games we have logged; 8 of his last 10.",
+     "actual": 2,
+     "hit": false
     },
     {
      "player": "76ers",
@@ -247,7 +283,9 @@
      "price": -182,
      "priceNote": "FanDuel, at placement 9:51 PM",
      "tag": "Risky",
-     "note": "Alternate spread; the Sixers won by 2 at the Clippers on Sunday."
+     "note": "Alternate spread; the Sixers won by 2 at the Clippers on Sunday.",
+     "actual": 43,
+     "hit": true
     }
    ]
   }

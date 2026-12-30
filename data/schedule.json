@@ -19,7 +19,9 @@
    "when": "2026-12-30T00:55:00-05:00",
    "what": "Grade the slip",
    "detail": "Pulls the final box score, grades each leg, adds the game to the season logs, and drafts the next game. Waiting on Kevin's OK: scheduled runs can't create this task themselves.",
-   "status": "scheduled"
+   "status": "done",
+   "doneAt": "2026-12-30T09:30:00-05:00",
+   "result": "Graded late by the daily watchdog (the grade task was never created): Props only 7 of 9, With -7.5 8 of 10."
   }
  ]
 }

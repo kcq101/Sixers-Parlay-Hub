@@ -3678,6 +3678,82 @@
     }
    ],
    "note": "Won 119-117 at the Clippers. Missed Brown 25+ pts + reb + ast (21), Brown 1+ three (0 of 2) and the -7.5 (won by 2)."
+  },
+  {
+   "date": "2026-12-29",
+   "opp": "SAC",
+   "home": false,
+   "final": "W 128-85",
+   "label": "props only",
+   "price": 649,
+   "boost": 26,
+   "boosted": 820,
+   "legs": [
+    {
+     "player": "LeBron James",
+     "stat": "pra",
+     "line": 26,
+     "actual": 37,
+     "hit": true
+    },
+    {
+     "player": "Tyrese Maxey",
+     "stat": "pra",
+     "line": 29,
+     "actual": 29,
+     "hit": true
+    },
+    {
+     "player": "VJ Edgecombe",
+     "stat": "pra",
+     "line": 20,
+     "actual": 24,
+     "hit": true
+    },
+    {
+     "player": "Joel Embiid",
+     "stat": "pra",
+     "line": 30,
+     "actual": 30,
+     "hit": true
+    },
+    {
+     "player": "Tyrese Maxey",
+     "stat": "tpm",
+     "line": 2,
+     "actual": 3,
+     "hit": true
+    },
+    {
+     "player": "LeBron James",
+     "stat": "tpm",
+     "line": 1,
+     "actual": 3,
+     "hit": true
+    },
+    {
+     "player": "VJ Edgecombe",
+     "stat": "tpm",
+     "line": 1,
+     "actual": 2,
+     "hit": true
+    },
+    {
+     "player": "Kentavious Caldwell-Pope",
+     "stat": "tpm",
+     "line": 1,
+     "actual": 0,
+     "hit": false
+    },
+    {
+     "player": "Dean Wade",
+     "stat": "reb",
+     "line": 3,
+     "actual": 2,
+     "hit": false
+    }
+   ],
+   "note": "Won 128-85 at the Kings. Missed Caldwell-Pope 1+ three (0) and Wade 3+ rebounds (2)."
   }
  ]
 }
