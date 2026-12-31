@@ -1,46 +1,52 @@
 {
- "status": "graded",
- "statusNote": "Lost 117-123 at Phoenix. Props only: 5 legs hit, VJ 22+ pts + reb + ast missed (14; he left late after a hard foul), and Maxey steals, Wade points and both Barlow legs are pending until a full box score is found. With ML: the same, plus the moneyline missed. Both slips lost on VJ's leg.",
- "updated": "2026-12-31T00:30:00-05:00",
+ "status": "draft",
+ "statusNote": "Draft written right after the Phoenix game. No line or prices are posted yet, and Embiid, LeBron and VJ's status for Friday isn't set. The refresh runs Friday at 12:40 PM ET with prices and the injury report; the final check is at 7:20 PM.",
+ "updated": "2026-12-31T00:45:00-05:00",
  "game": {
-  "date": "2026-12-30",
-  "tip": "9:00 PM ET",
-  "opp": "PHX",
-  "oppName": "Phoenix Suns",
+  "date": "2027-01-01",
+  "tip": "8:00 PM ET",
+  "opp": "MIL",
+  "oppName": "Milwaukee Bucks",
   "home": false,
-  "venue": "Mortgage Matchup Center",
+  "venue": "Fiserv Forum",
   "records": {
-   "PHI": "22-11",
-   "PHX": "16-16"
+   "PHI": "22-12",
+   "MIL": "5-29"
   },
-  "spread": "Sixers +4.5",
-  "line": "Suns -4.5, moneyline Sixers +130 / Suns -150, total 218.5 (Heritage via TheRx, Wednesday morning). bet365 has Sixers +3.5 and 219.5. FanDuel not checked yet.",
-  "lastMeeting": "The Sixers won 109-103 in Phoenix on Feb 7, 2026, behind Embiid's 33; the Suns won 116-110 in Philadelphia on Jan 20.",
+  "spread": "not posted yet",
+  "line": "No sportsbook line posted yet (checked just after midnight Thursday).",
+  "lastMeeting": "The Sixers won 132-129 at home on Nov 21 and 127-116 at home on Oct 24.",
   "notes": [
-   "LeBron James turns 42 today, a night after a 16-point, 10-rebound, 11-assist triple-double in 23 minutes at Sacramento.",
-   "The Sixers (22-11, second in the East) close a four-game trip that's 3-0 so far after Tuesday's 128-85 rout of the Kings.",
-   "Devin Booker is averaging 32.8 points over his last five; the Suns (16-16) are 8-9 at home.",
-   "The Sixers split last season's two meetings, winning 109-103 in Phoenix in February."
+   "The Sixers close their road trip in Milwaukee on New Year's Day after a 117-123 loss at Phoenix.",
+   "Jaylen Brown scored a season-high 36 at Phoenix, and Maxey added 34.",
+   "The Bucks (5-29) have lost 11 straight and play at Atlanta the night before.",
+   "The Sixers won both meetings this season, 127-116 in October and 132-129 in November."
   ]
  },
  "injuries": [
   {
    "team": "PHI",
-   "player": "Jaylen Brown",
-   "status": "Playing",
-   "note": "left hamstring management; played and scored 36"
-  },
-  {
-   "team": "PHI",
    "player": "Joel Embiid",
-   "status": "Out",
-   "note": "left ankle management (sat the back-to-back)"
+   "status": "Not set for Friday",
+   "note": "left ankle management; sat Wednesday's back-to-back"
   },
   {
    "team": "PHI",
    "player": "LeBron James",
-   "status": "Out",
-   "note": "lower back management (sat the back-to-back)"
+   "status": "Not set for Friday",
+   "note": "lower back/sciatica management; sat Wednesday's back-to-back"
+  },
+  {
+   "team": "PHI",
+   "player": "VJ Edgecombe",
+   "status": "Day-to-day",
+   "note": "head; left Wednesday's game late after a hard fall"
+  },
+  {
+   "team": "PHI",
+   "player": "Jaylen Brown",
+   "status": "Not listed",
+   "note": "left hamstring management; played Wednesday"
   },
   {
    "team": "PHI",
@@ -49,266 +55,208 @@
    "note": "right Achilles"
   },
   {
-   "team": "PHX",
-   "player": "Dillon Brooks",
+   "team": "MIL",
+   "player": "Myles Turner",
    "status": "Out",
-   "note": "left knee tendon strain"
+   "note": "knee"
   },
   {
-   "team": "PHX",
-   "player": "Mark Williams",
+   "team": "MIL",
+   "player": "Jaime Jaquez Jr.",
    "status": "Out",
-   "note": "left shoulder surgery"
+   "note": "ankle"
   },
   {
-   "team": "PHX",
-   "player": "Koa Peat",
-   "status": "Out",
-   "note": "left ankle bone edema"
+   "team": "MIL",
+   "player": "Kyle Kuzma",
+   "status": "Out Thursday",
+   "note": "abdomen; Friday not set"
   },
   {
-   "team": "PHX",
-   "player": "Collin Gillespie",
-   "status": "Doubtful",
-   "note": "right ankle"
+   "team": "MIL",
+   "player": "Ryan Rollins",
+   "status": "Out Thursday",
+   "note": "back; Friday not set"
   }
  ],
  "slips": [
   {
    "name": "Props only",
-   "legsCount": 10,
-   "fdPrice": 976,
-   "boost": 12,
-   "boosted": 1093,
-   "legs": [
-    {
-     "player": "Tyrese Maxey",
-     "stat": "pra",
-     "line": 30,
-     "price": null,
-     "priceNote": "price unknown",
-     "tag": "Core",
-     "note": "Final: 34 pts, 5 reb, 8 ast = 47.",
-     "actual": 47,
-     "hit": true
-    },
-    {
-     "player": "VJ Edgecombe",
-     "stat": "pra",
-     "line": 22,
-     "price": null,
-     "priceNote": "price unknown",
-     "tag": "Solid",
-     "note": "Final: 8 pts, 4 reb, 2 ast = 14. Left late after Booker's flagrant foul.",
-     "actual": 14,
-     "hit": false
-    },
-    {
-     "player": "Jaylen Brown",
-     "stat": "pra",
-     "line": 27,
-     "price": null,
-     "priceNote": "price unknown",
-     "tag": "Risky",
-     "note": "Season-high 36 pts and 7 reb; assist total not found yet, but the leg is already over.",
-     "actual": "43+",
-     "hit": true
-    },
-    {
-     "player": "Tyrese Maxey",
-     "stat": "stl",
-     "line": 1,
-     "price": null,
-     "priceNote": "price unknown",
-     "tag": "Solid",
-     "note": "Steals total not found yet; grade pending.",
-     "actual": null,
-     "hit": null
-    },
-    {
-     "player": "Jaylen Brown",
-     "stat": "tpm",
-     "line": 1,
-     "price": null,
-     "priceNote": "price unknown",
-     "tag": "Risky",
-     "note": "Hit a three in the first half (1 of 4 at halftime); final total not found yet.",
-     "actual": "1+",
-     "hit": true
-    },
-    {
-     "player": "Dean Wade",
-     "stat": "reb",
-     "line": 3,
-     "price": null,
-     "priceNote": "price unknown",
-     "tag": "Risky",
-     "note": "Had 3 rebounds by halftime; final total not found yet.",
-     "actual": "3+",
-     "hit": true
-    },
-    {
-     "player": "Dominick Barlow",
-     "stat": "reb",
-     "line": 3,
-     "price": null,
-     "priceNote": "price unknown",
-     "tag": "Risky",
-     "note": "1 rebound at halftime; final total not found yet, grade pending.",
-     "actual": null,
-     "hit": null
-    },
-    {
-     "player": "Dominick Barlow",
-     "stat": "pts",
-     "line": 5,
-     "price": null,
-     "priceNote": "price unknown",
-     "tag": "Risky",
-     "note": "0 points at halftime; final total not found yet, grade pending.",
-     "actual": null,
-     "hit": null
-    },
-    {
-     "player": "Dean Wade",
-     "stat": "pts",
-     "line": 5,
-     "price": null,
-     "priceNote": "price unknown",
-     "tag": "Solid",
-     "note": "0 at halftime, then a three after the break; final total not found yet, grade pending.",
-     "actual": null,
-     "hit": null
-    },
-    {
-     "player": "VJ Edgecombe",
-     "stat": "stl",
-     "line": 1,
-     "price": null,
-     "priceNote": "price unknown",
-     "tag": "Core",
-     "note": "Final: 1 steal.",
-     "actual": 1,
-     "hit": true
-    }
-   ]
-  },
-  {
-   "name": "With ML",
-   "legsCount": 11,
-   "fdPrice": 1603,
+   "legsCount": 9,
+   "fdPrice": null,
    "boost": null,
    "boosted": null,
    "legs": [
     {
      "player": "Tyrese Maxey",
      "stat": "pra",
-     "line": 30,
+     "line": 28,
      "price": null,
      "priceNote": "price unknown",
      "tag": "Core",
-     "note": "Final: 34 pts, 5 reb, 8 ast = 47.",
-     "actual": 47,
-     "hit": true
+     "note": "28+ in 23 of 33 games; 6 of his last 10."
+    },
+    {
+     "player": "Tyrese Maxey",
+     "stat": "pts",
+     "line": 20,
+     "price": null,
+     "priceNote": "price unknown",
+     "tag": "Solid",
+     "note": "20+ points in 22 of 33 games; 34 at Phoenix."
     },
     {
      "player": "VJ Edgecombe",
      "stat": "pra",
-     "line": 22,
-     "price": null,
-     "priceNote": "price unknown",
-     "tag": "Solid",
-     "note": "Final: 8 pts, 4 reb, 2 ast = 14. Left late after Booker's flagrant foul.",
-     "actual": 14,
-     "hit": false
-    },
-    {
-     "player": "Jaylen Brown",
-     "stat": "pra",
-     "line": 27,
+     "line": 15,
      "price": null,
      "priceNote": "price unknown",
      "tag": "Risky",
-     "note": "Season-high 36 pts and 7 reb; assist total not found yet, but the leg is already over.",
-     "actual": "43+",
-     "hit": true
+     "note": "15+ in 28 of 32 games; left Phoenix late after a hard fall."
     },
     {
-     "player": "Tyrese Maxey",
-     "stat": "stl",
-     "line": 1,
-     "price": null,
-     "priceNote": "price unknown",
-     "tag": "Solid",
-     "note": "Steals total not found yet; grade pending.",
-     "actual": null,
-     "hit": null
-    },
-    {
-     "player": "Jaylen Brown",
+     "player": "VJ Edgecombe",
      "stat": "tpm",
      "line": 1,
      "price": null,
      "priceNote": "price unknown",
-     "tag": "Risky",
-     "note": "Hit a three in the first half (1 of 4 at halftime); final total not found yet.",
-     "actual": "1+",
-     "hit": true
+     "tag": "Core",
+     "note": "1+ three in 27 of 31 games; 8 of his last 10."
     },
     {
-     "player": "Dean Wade",
-     "stat": "reb",
-     "line": 3,
+     "player": "Jaylen Brown",
+     "stat": "pra",
+     "line": 22,
      "price": null,
      "priceNote": "price unknown",
-     "tag": "Risky",
-     "note": "Had 3 rebounds by halftime; final total not found yet.",
-     "actual": "3+",
-     "hit": true
+     "tag": "Core",
+     "note": "22+ in 16 of 21 games we have logged; 43+ at Phoenix."
     },
     {
-     "player": "Dominick Barlow",
-     "stat": "reb",
-     "line": 3,
-     "price": null,
-     "priceNote": "price unknown",
-     "tag": "Risky",
-     "note": "1 rebound at halftime; final total not found yet, grade pending.",
-     "actual": null,
-     "hit": null
-    },
-    {
-     "player": "Dominick Barlow",
-     "stat": "pts",
-     "line": 5,
-     "price": null,
-     "priceNote": "price unknown",
-     "tag": "Risky",
-     "note": "0 points at halftime; final total not found yet, grade pending.",
-     "actual": null,
-     "hit": null
-    },
-    {
-     "player": "Dean Wade",
-     "stat": "pts",
-     "line": 5,
-     "price": null,
-     "priceNote": "price unknown",
-     "tag": "Solid",
-     "note": "0 at halftime, then a three after the break; final total not found yet, grade pending.",
-     "actual": null,
-     "hit": null
-    },
-    {
-     "player": "VJ Edgecombe",
+     "player": "LeBron James",
      "stat": "stl",
      "line": 1,
      "price": null,
      "priceNote": "price unknown",
      "tag": "Core",
-     "note": "Final: 1 steal.",
-     "actual": 1,
-     "hit": true
+     "note": "1+ steal in 17 of 23 games; 7 of his last 10."
+    },
+    {
+     "player": "LeBron James",
+     "stat": "tpm",
+     "line": 1,
+     "price": null,
+     "priceNote": "price unknown",
+     "tag": "Solid",
+     "note": "1+ three in 19 of 25 games; 10 of his last 10."
+    },
+    {
+     "player": "Anfernee Simons",
+     "stat": "tpm",
+     "line": 1,
+     "price": null,
+     "priceNote": "price unknown",
+     "tag": "Solid",
+     "note": "1+ three in 24 of 31 games; 7 of his last 10."
+    },
+    {
+     "player": "Joel Embiid",
+     "stat": "reb",
+     "line": 6,
+     "price": null,
+     "priceNote": "price unknown",
+     "tag": "Risky",
+     "note": "6+ rebounds in 20 of 23 games; 9 of his last 10."
+    }
+   ]
+  },
+  {
+   "name": "With ML",
+   "legsCount": 10,
+   "fdPrice": null,
+   "boost": null,
+   "boosted": null,
+   "legs": [
+    {
+     "player": "Tyrese Maxey",
+     "stat": "pra",
+     "line": 28,
+     "price": null,
+     "priceNote": "price unknown",
+     "tag": "Core",
+     "note": "28+ in 23 of 33 games; 6 of his last 10."
+    },
+    {
+     "player": "Tyrese Maxey",
+     "stat": "pts",
+     "line": 20,
+     "price": null,
+     "priceNote": "price unknown",
+     "tag": "Solid",
+     "note": "20+ points in 22 of 33 games; 34 at Phoenix."
+    },
+    {
+     "player": "VJ Edgecombe",
+     "stat": "pra",
+     "line": 15,
+     "price": null,
+     "priceNote": "price unknown",
+     "tag": "Risky",
+     "note": "15+ in 28 of 32 games; left Phoenix late after a hard fall."
+    },
+    {
+     "player": "VJ Edgecombe",
+     "stat": "tpm",
+     "line": 1,
+     "price": null,
+     "priceNote": "price unknown",
+     "tag": "Core",
+     "note": "1+ three in 27 of 31 games; 8 of his last 10."
+    },
+    {
+     "player": "Jaylen Brown",
+     "stat": "pra",
+     "line": 22,
+     "price": null,
+     "priceNote": "price unknown",
+     "tag": "Core",
+     "note": "22+ in 16 of 21 games we have logged; 43+ at Phoenix."
+    },
+    {
+     "player": "LeBron James",
+     "stat": "stl",
+     "line": 1,
+     "price": null,
+     "priceNote": "price unknown",
+     "tag": "Core",
+     "note": "1+ steal in 17 of 23 games; 7 of his last 10."
+    },
+    {
+     "player": "LeBron James",
+     "stat": "tpm",
+     "line": 1,
+     "price": null,
+     "priceNote": "price unknown",
+     "tag": "Solid",
+     "note": "1+ three in 19 of 25 games; 10 of his last 10."
+    },
+    {
+     "player": "Anfernee Simons",
+     "stat": "tpm",
+     "line": 1,
+     "price": null,
+     "priceNote": "price unknown",
+     "tag": "Solid",
+     "note": "1+ three in 24 of 31 games; 7 of his last 10."
+    },
+    {
+     "player": "Joel Embiid",
+     "stat": "reb",
+     "line": 6,
+     "price": null,
+     "priceNote": "price unknown",
+     "tag": "Risky",
+     "note": "6+ rebounds in 20 of 23 games; 9 of his last 10."
     },
     {
      "player": "76ers",
@@ -316,10 +264,8 @@
      "line": 0,
      "price": null,
      "priceNote": "price unknown",
-     "tag": "Risky",
-     "note": "Lost 117-123.",
-     "actual": -6,
-     "hit": false
+     "tag": "Solid",
+     "note": "Sixers to win; they're 22-12 and the Bucks are 5-29."
     }
    ]
   }
@@ -327,79 +273,87 @@
  "bench": [
   {
    "player": "VJ Edgecombe",
-   "stat": "tpm",
-   "line": 1,
-   "effect": "Already placed; for reference only.",
-   "note": "1+ in 27 of 31."
-  },
-  {
-   "player": "Anfernee Simons",
-   "stat": "tpm",
-   "line": 1,
-   "effect": "Already placed; for reference only.",
-   "note": "1+ in 24 of 31."
-  },
-  {
-   "player": "VJ Edgecombe",
    "stat": "reb",
-   "line": 4,
-   "effect": "Already placed; for reference only.",
-   "note": "4+ in 26 of 31."
+   "line": 3,
+   "effect": "Safer VJ leg if he plays but you want to drop his pts + reb + ast.",
+   "note": "3+ in 31 of 32."
+  },
+  {
+   "player": "Kentavious Caldwell-Pope",
+   "stat": "tpm",
+   "line": 1,
+   "effect": "Swap for VJ's three if VJ sits.",
+   "note": "1+ in 25 of 31."
+  },
+  {
+   "player": "Tyrese Maxey",
+   "stat": "stl",
+   "line": 1,
+   "effect": "Swap for LeBron's steal if LeBron sits.",
+   "note": "1+ in 20 of 30; 8 of his last 10."
+  },
+  {
+   "player": "Dean Wade",
+   "stat": "reb",
+   "line": 3,
+   "effect": "Swap for Embiid's rebounds if Embiid sits.",
+   "note": "3+ in 10 of 14 logged."
   }
  ],
  "tuner": [
-  "Both slips are placed; nothing to tune tonight."
+  "Brown 25+ pts + reb + ast instead of 22+ raises the price (14 of 21).",
+  "Maxey 30+ instead of 28+ raises the price (20 of 33).",
+  "Embiid 8+ rebounds instead of 6+ raises the price (14 of 23) but adds risk.",
+  "If the Sixers are big favorites, a blowout could cut starters' fourth-quarter minutes; keep lines modest."
  ],
  "analysis": {
-  "game": "2026-12-30",
-  "written": "2026-12-30T21:20:00-05:00",
-  "summary": "Kevin's slips lean on Maxey, VJ and a returning Jaylen Brown, plus four bench legs on Wade and Barlow. The thin spots are Maxey 30+ (4 of his last 10), Brown 27+ in his first game back from hamstring management, and the Barlow legs, where we have only seven logged games.",
+  "game": "2027-01-01",
+  "written": "2026-12-31T00:45:00-05:00",
+  "summary": "A soft matchup on paper: the Bucks are 5-29, on an 11-game skid, on the second night of a back-to-back, and last in the league in defensive rating. The slips lean on Maxey, Brown, VJ's three and LeBron. The main risks are who plays (Embiid, LeBron and VJ are all uncertain) and a blowout that sits the starters early.",
   "slips": {
-   "Props only": "Ten props, three of them pts + reb + ast; placed with a profit boost on part of the bet.",
-   "With ML": "Same ten props plus a Sixers win as roughly 4-point underdogs."
+   "Props only": "Nine props: three pts + reb + ast legs, three threes, a LeBron steal and Embiid rebounds.",
+   "With ML": "Adds a Sixers win; it should be a short price against a 5-29 team."
   },
   "watch": [
    {
-    "kind": "Overlap",
-    "title": "Three pts + reb + ast legs",
-    "text": "Maxey 30+, VJ 22+ and Brown 27+ all sit near the top of their ranges and tend to miss together in a slow game.",
+    "kind": "Injury",
+    "title": "Three players not set for Friday",
+    "text": "Embiid and LeBron sat Wednesday's back-to-back, and VJ left late after a hard fall. The refresh swaps any leg whose player is out.",
     "legs": [
-     "Maxey 30+ pts + reb + ast",
-     "VJ 22+ pts + reb + ast",
-     "Brown 27+ pts + reb + ast"
+     "Embiid 6+ rebounds",
+     "LeBron 1+ steal",
+     "LeBron 1+ three",
+     "VJ 15+ pts + reb + ast",
+     "VJ 1+ three"
     ],
     "level": "red"
    },
    {
-    "kind": "Injury",
-    "title": "Brown back from hamstring management",
-    "text": "He sat Tuesday. A minutes limit would hurt both of his legs.",
+    "kind": "Blowout",
+    "title": "Starters could sit early",
+    "text": "Milwaukee has lost 11 straight. A big lead would cut fourth-quarter minutes, which hurts the pts + reb + ast legs most.",
     "legs": [
-     "Brown 27+ pts + reb + ast",
-     "Brown 1+ three"
-    ],
-    "level": "brass"
-   },
-   {
-    "kind": "Bench",
-    "title": "Wade and Barlow carry four legs",
-    "text": "With LeBron and Embiid off the slips, the bench bigs should get minutes, but Wade had 2 rebounds last night and Barlow's sample is small.",
-    "legs": [
-     "Wade 3+ rebounds",
-     "Wade 5+ points",
-     "Barlow 3+ rebounds",
-     "Barlow 5+ points"
+     "Maxey 28+ pts + reb + ast",
+     "Brown 22+ pts + reb + ast"
     ],
     "level": "brass"
    },
    {
     "kind": "Matchup",
-    "title": "Suns defense is middling",
-    "text": "Phoenix allows 113.5 points a game (19th) and is without Dillon Brooks.",
+    "title": "Worst defense in the league",
+    "text": "The Bucks rank 30th in defensive rating and allow about 120 points a game.",
     "legs": [
-     "Maxey 30+ pts + reb + ast",
-     "VJ 22+ pts + reb + ast"
+     "Maxey 20+ points",
+     "Maxey 28+ pts + reb + ast",
+     "Brown 22+ pts + reb + ast"
     ],
+    "level": "good"
+   },
+   {
+    "kind": "Rest",
+    "title": "Bucks on a back-to-back",
+    "text": "Milwaukee plays at Atlanta Thursday; the Sixers had Thursday off.",
+    "legs": [],
     "level": "good"
    }
   ],
@@ -407,20 +361,74 @@
    {
     "player": "Tyrese Maxey",
     "stat": "pra",
-    "line": 30,
-    "why": "30+ in 19 of 32 games but only 4 of his last 10; 29 last night."
+    "line": 28,
+    "why": "28+ in 23 of 33 games and 6 of his last 10; 47 at Phoenix."
+   },
+   {
+    "player": "Tyrese Maxey",
+    "stat": "pts",
+    "line": 20,
+    "why": "20+ points in 22 of 33 games; scored 34 at Phoenix, and the Bucks allow about 120 a game."
    },
    {
     "player": "VJ Edgecombe",
     "stat": "pra",
-    "line": 22,
-    "why": "22+ in 20 of 31 games and 6 of his last 10; 24 last night."
+    "line": 15,
+    "why": "15+ in 28 of 32 games, but he had 14 at Phoenix and left late after a hard fall."
+   },
+   {
+    "player": "VJ Edgecombe",
+    "stat": "tpm",
+    "line": 1,
+    "why": "1+ three in 27 of 31 games and 8 of his last 10; only if he's cleared."
    },
    {
     "player": "Jaylen Brown",
     "stat": "pra",
-    "line": 27,
-    "why": "27+ in 12 of 21 games and 4 of his last 10; first game back after sitting Tuesday."
+    "line": 22,
+    "why": "22+ in 16 of 21 logged games; season-high 36 points with 7 rebounds at Phoenix."
+   },
+   {
+    "player": "LeBron James",
+    "stat": "stl",
+    "line": 1,
+    "why": "1+ steal in 17 of 23 games and 7 of his last 10; 3 steals against Sacramento."
+   },
+   {
+    "player": "LeBron James",
+    "stat": "tpm",
+    "line": 1,
+    "why": "1+ three in 19 of 25 games and all of his last 10."
+   },
+   {
+    "player": "Anfernee Simons",
+    "stat": "tpm",
+    "line": 1,
+    "why": "1+ three in 24 of 31 games and 7 of his last 10."
+   },
+   {
+    "player": "Joel Embiid",
+    "stat": "reb",
+    "line": 6,
+    "why": "6+ rebounds in 20 of 23 games and 9 of his last 10; Milwaukee is without Myles Turner."
+   },
+   {
+    "player": "76ers",
+    "stat": "ml",
+    "line": 0,
+    "why": "The Sixers are 22-12 and won both meetings; the Bucks are 5-29 and have lost 11 straight."
+   },
+   {
+    "player": "VJ Edgecombe",
+    "stat": "reb",
+    "line": 3,
+    "why": "3+ rebounds in 31 of 32 games."
+   },
+   {
+    "player": "Kentavious Caldwell-Pope",
+    "stat": "tpm",
+    "line": 1,
+    "why": "1+ three in 25 of 31 games."
    },
    {
     "player": "Tyrese Maxey",
@@ -429,46 +437,10 @@
     "why": "1+ steal in 20 of 30 games and 8 of his last 10."
    },
    {
-    "player": "Jaylen Brown",
-    "stat": "tpm",
-    "line": 1,
-    "why": "1+ three in 15 of 21 games but 5 of his last 10, and 0 in his last two games."
-   },
-   {
     "player": "Dean Wade",
     "stat": "reb",
     "line": 3,
-    "why": "3+ rebounds in 10 of 14 logged games and 7 of his last 10; this leg missed with 2 last night."
-   },
-   {
-    "player": "Dominick Barlow",
-    "stat": "reb",
-    "line": 3,
-    "why": "3+ rebounds in 4 of 7 logged games; should start or play big minutes with Embiid off the slip."
-   },
-   {
-    "player": "Dominick Barlow",
-    "stat": "pts",
-    "line": 5,
-    "why": "5+ points in 4 of 7 logged games, and he scored a season-high 22 last night."
-   },
-   {
-    "player": "Dean Wade",
-    "stat": "pts",
-    "line": 5,
-    "why": "5+ points in 11 of 14 logged games and 8 of his last 10."
-   },
-   {
-    "player": "VJ Edgecombe",
-    "stat": "stl",
-    "line": 1,
-    "why": "1+ steal in 28 of 30 games and all of his last 10."
-   },
-   {
-    "player": "76ers",
-    "stat": "ml",
-    "line": 0,
-    "why": "The Sixers are 22-11 and 4-4 in their last eight road games; they're about 4-point underdogs."
+    "why": "3+ rebounds in 10 of 14 logged games; more minutes if Embiid sits."
    }
   ]
  }
