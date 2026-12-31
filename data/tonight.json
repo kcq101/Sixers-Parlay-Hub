@@ -1,7 +1,7 @@
 {
- "status": "draft",
- "statusNote": "Draft, written Wednesday morning by the daily watchdog after grading Tuesday's game. Second night of a back-to-back: Embiid and LeBron weren't on the 6 AM injury report yet and Brown is questionable, so Embiid and Brown are on the bench for now. No FanDuel prices are posted yet. The refresh (12:40 PM) adds prices and the injury report, but it and the final check need Kevin's OK to be scheduled.",
- "updated": "2026-12-30T09:45:00-05:00",
+ "status": "final",
+ "statusNote": "Kevin placed both slips on FanDuel: Props only (10 legs, +976, with a profit boost to about +1093) and With ML (11 legs, +1603). Brown is back and on both slips. LeBron and Embiid aren't on either. The refresh and final check didn't run, so leg prices and the injury list are from Wednesday morning.",
+ "updated": "2026-12-30T21:20:00-05:00",
  "game": {
   "date": "2026-12-30",
   "tip": "9:00 PM ET",
@@ -27,19 +27,19 @@
   {
    "team": "PHI",
    "player": "Jaylen Brown",
-   "status": "Questionable",
+   "status": "Playing",
    "note": "left hamstring management; sat Tuesday"
   },
   {
    "team": "PHI",
    "player": "Joel Embiid",
-   "status": "Not listed yet (back-to-back)",
+   "status": "Not on Kevin's slips (back-to-back)",
    "note": "left ankle management; played Tuesday"
   },
   {
    "team": "PHI",
    "player": "LeBron James",
-   "status": "Not listed yet (back-to-back)",
+   "status": "Not on Kevin's slips (back-to-back)",
    "note": "lower back management; played 23 minutes Tuesday"
   },
   {
@@ -76,19 +76,37 @@
  "slips": [
   {
    "name": "Props only",
-   "legsCount": 9,
-   "fdPrice": null,
-   "boost": null,
-   "boosted": null,
+   "legsCount": 10,
+   "fdPrice": 976,
+   "boost": 12,
+   "boosted": 1093,
    "legs": [
     {
      "player": "Tyrese Maxey",
      "stat": "pra",
-     "line": 27,
+     "line": 30,
      "price": null,
      "priceNote": "price unknown",
      "tag": "Core",
-     "note": "27+ in 24 of 32 games; 29 last night."
+     "note": "30+ in 19 of 32 games; 4 of his last 10."
+    },
+    {
+     "player": "VJ Edgecombe",
+     "stat": "pra",
+     "line": 22,
+     "price": null,
+     "priceNote": "price unknown",
+     "tag": "Solid",
+     "note": "22+ in 20 of 31 games; 6 of his last 10."
+    },
+    {
+     "player": "Jaylen Brown",
+     "stat": "pra",
+     "line": 27,
+     "price": null,
+     "priceNote": "price unknown",
+     "tag": "Risky",
+     "note": "27+ in 12 of 21 games; back from hamstring management."
     },
     {
      "player": "Tyrese Maxey",
@@ -100,31 +118,49 @@
      "note": "1+ steal in 20 of 30 games; 8 of his last 10."
     },
     {
-     "player": "Tyrese Maxey",
-     "stat": "tpm",
-     "line": 2,
-     "price": null,
-     "priceNote": "price unknown",
-     "tag": "Risky",
-     "note": "2+ threes in 20 of 32 games; 4 of his last 10."
-    },
-    {
-     "player": "VJ Edgecombe",
-     "stat": "pra",
-     "line": 15,
-     "price": null,
-     "priceNote": "price unknown",
-     "tag": "Core",
-     "note": "15+ in 28 of 31 games; 8 of his last 10."
-    },
-    {
-     "player": "VJ Edgecombe",
+     "player": "Jaylen Brown",
      "stat": "tpm",
      "line": 1,
      "price": null,
      "priceNote": "price unknown",
-     "tag": "Core",
-     "note": "1+ three in 27 of 31 games; 8 of his last 10."
+     "tag": "Risky",
+     "note": "1+ three in 15 of 21 games; 5 of his last 10."
+    },
+    {
+     "player": "Dean Wade",
+     "stat": "reb",
+     "line": 3,
+     "price": null,
+     "priceNote": "price unknown",
+     "tag": "Risky",
+     "note": "3+ rebounds in 10 of the 14 games we have logged; 2 last night."
+    },
+    {
+     "player": "Dominick Barlow",
+     "stat": "reb",
+     "line": 3,
+     "price": null,
+     "priceNote": "price unknown",
+     "tag": "Risky",
+     "note": "3+ rebounds in 4 of the 7 games we have logged."
+    },
+    {
+     "player": "Dominick Barlow",
+     "stat": "pts",
+     "line": 5,
+     "price": null,
+     "priceNote": "price unknown",
+     "tag": "Risky",
+     "note": "5+ points in 4 of the 7 games we have logged; 22 last night."
+    },
+    {
+     "player": "Dean Wade",
+     "stat": "pts",
+     "line": 5,
+     "price": null,
+     "priceNote": "price unknown",
+     "tag": "Solid",
+     "note": "5+ points in 11 of the 14 games we have logged; 8 of his last 10."
     },
     {
      "player": "VJ Edgecombe",
@@ -132,53 +168,44 @@
      "line": 1,
      "price": null,
      "priceNote": "price unknown",
-     "tag": "Solid",
+     "tag": "Core",
      "note": "1+ steal in 28 of 30 games; 10 of his last 10."
-    },
-    {
-     "player": "LeBron James",
-     "stat": "stl",
-     "line": 1,
-     "price": null,
-     "priceNote": "price unknown",
-     "tag": "Risky",
-     "note": "1+ steal in 17 of 23 games; 3 last night. Second night of a back-to-back."
-    },
-    {
-     "player": "LeBron James",
-     "stat": "pra",
-     "line": 25,
-     "price": null,
-     "priceNote": "price unknown",
-     "tag": "Risky",
-     "note": "25+ in 21 of 25 games; 37 last night. Second night of a back-to-back."
-    },
-    {
-     "player": "Anfernee Simons",
-     "stat": "tpm",
-     "line": 1,
-     "price": null,
-     "priceNote": "price unknown",
-     "tag": "Solid",
-     "note": "1+ three in 24 of 31 games; 7 of his last 10."
     }
    ]
   },
   {
-   "name": "With +4.5",
-   "legsCount": 10,
-   "fdPrice": null,
+   "name": "With ML",
+   "legsCount": 11,
+   "fdPrice": 1603,
    "boost": null,
    "boosted": null,
    "legs": [
     {
      "player": "Tyrese Maxey",
      "stat": "pra",
-     "line": 27,
+     "line": 30,
      "price": null,
      "priceNote": "price unknown",
      "tag": "Core",
-     "note": "27+ in 24 of 32 games; 29 last night."
+     "note": "30+ in 19 of 32 games; 4 of his last 10."
+    },
+    {
+     "player": "VJ Edgecombe",
+     "stat": "pra",
+     "line": 22,
+     "price": null,
+     "priceNote": "price unknown",
+     "tag": "Solid",
+     "note": "22+ in 20 of 31 games; 6 of his last 10."
+    },
+    {
+     "player": "Jaylen Brown",
+     "stat": "pra",
+     "line": 27,
+     "price": null,
+     "priceNote": "price unknown",
+     "tag": "Risky",
+     "note": "27+ in 12 of 21 games; back from hamstring management."
     },
     {
      "player": "Tyrese Maxey",
@@ -190,31 +217,49 @@
      "note": "1+ steal in 20 of 30 games; 8 of his last 10."
     },
     {
-     "player": "Tyrese Maxey",
-     "stat": "tpm",
-     "line": 2,
-     "price": null,
-     "priceNote": "price unknown",
-     "tag": "Risky",
-     "note": "2+ threes in 20 of 32 games; 4 of his last 10."
-    },
-    {
-     "player": "VJ Edgecombe",
-     "stat": "pra",
-     "line": 15,
-     "price": null,
-     "priceNote": "price unknown",
-     "tag": "Core",
-     "note": "15+ in 28 of 31 games; 8 of his last 10."
-    },
-    {
-     "player": "VJ Edgecombe",
+     "player": "Jaylen Brown",
      "stat": "tpm",
      "line": 1,
      "price": null,
      "priceNote": "price unknown",
-     "tag": "Core",
-     "note": "1+ three in 27 of 31 games; 8 of his last 10."
+     "tag": "Risky",
+     "note": "1+ three in 15 of 21 games; 5 of his last 10."
+    },
+    {
+     "player": "Dean Wade",
+     "stat": "reb",
+     "line": 3,
+     "price": null,
+     "priceNote": "price unknown",
+     "tag": "Risky",
+     "note": "3+ rebounds in 10 of the 14 games we have logged; 2 last night."
+    },
+    {
+     "player": "Dominick Barlow",
+     "stat": "reb",
+     "line": 3,
+     "price": null,
+     "priceNote": "price unknown",
+     "tag": "Risky",
+     "note": "3+ rebounds in 4 of the 7 games we have logged."
+    },
+    {
+     "player": "Dominick Barlow",
+     "stat": "pts",
+     "line": 5,
+     "price": null,
+     "priceNote": "price unknown",
+     "tag": "Risky",
+     "note": "5+ points in 4 of the 7 games we have logged; 22 last night."
+    },
+    {
+     "player": "Dean Wade",
+     "stat": "pts",
+     "line": 5,
+     "price": null,
+     "priceNote": "price unknown",
+     "tag": "Solid",
+     "note": "5+ points in 11 of the 14 games we have logged; 8 of his last 10."
     },
     {
      "player": "VJ Edgecombe",
@@ -222,163 +267,154 @@
      "line": 1,
      "price": null,
      "priceNote": "price unknown",
-     "tag": "Solid",
+     "tag": "Core",
      "note": "1+ steal in 28 of 30 games; 10 of his last 10."
     },
     {
-     "player": "LeBron James",
-     "stat": "stl",
-     "line": 1,
-     "price": null,
-     "priceNote": "price unknown",
-     "tag": "Risky",
-     "note": "1+ steal in 17 of 23 games; 3 last night. Second night of a back-to-back."
-    },
-    {
-     "player": "LeBron James",
-     "stat": "pra",
-     "line": 25,
-     "price": null,
-     "priceNote": "price unknown",
-     "tag": "Risky",
-     "note": "25+ in 21 of 25 games; 37 last night. Second night of a back-to-back."
-    },
-    {
-     "player": "Anfernee Simons",
-     "stat": "tpm",
-     "line": 1,
-     "price": null,
-     "priceNote": "price unknown",
-     "tag": "Solid",
-     "note": "1+ three in 24 of 31 games; 7 of his last 10."
-    },
-    {
      "player": "76ers",
-     "stat": "spread",
-     "line": 4.5,
+     "stat": "ml",
+     "line": 0,
      "price": null,
      "priceNote": "price unknown",
      "tag": "Risky",
-     "note": "Main line is about Sixers +4.5. They're 22-11, and all 11 losses were by 9 or more."
+     "note": "Sixers to win as about 4-point underdogs; they're 22-11."
     }
    ]
   }
  ],
  "bench": [
   {
-   "player": "Jaylen Brown",
-   "stat": "pra",
-   "line": 22,
-   "effect": "If Brown plays and LeBron sits, swap in for LeBron 25+ pts + reb + ast.",
-   "note": "22+ in 16 of 21."
-  },
-  {
-   "player": "Joel Embiid",
-   "stat": "reb",
-   "line": 7,
-   "effect": "If Embiid plays, swap in for Maxey 2+ threes (tag Risky).",
-   "note": "7+ in 18 of 23; 9 of his last 10."
-  },
-  {
-   "player": "Dean Wade",
+   "player": "VJ Edgecombe",
    "stat": "tpm",
    "line": 1,
-   "effect": "If LeBron sits, swap in for LeBron 1+ steal.",
-   "note": "1+ in 12 of 14; 9 of his last 10."
+   "effect": "Already placed; for reference only.",
+   "note": "1+ in 27 of 31."
+  },
+  {
+   "player": "Anfernee Simons",
+   "stat": "tpm",
+   "line": 1,
+   "effect": "Already placed; for reference only.",
+   "note": "1+ in 24 of 31."
   },
   {
    "player": "VJ Edgecombe",
    "stat": "reb",
    "line": 4,
-   "effect": "If LeBron sits, a second LeBron replacement.",
-   "note": "4+ in 26 of 31; 8 of his last 10."
+   "effect": "Already placed; for reference only.",
+   "note": "4+ in 26 of 31."
   }
  ],
  "tuner": [
-  "No FanDuel prices are posted yet; the refresh adds them Wednesday afternoon.",
-  "If the slips come in short of +1000, Maxey 29+ (22 of 32) and VJ 18+ (26 of 31) are the next steps up.",
-  "Every Sixers loss this season has been by 9 or more, so an alternate +8.5 adds little over +4.5; stick with the main line.",
-  "Maxey 2+ threes is the thinnest leg (4 of his last 10); Caldwell-Pope or Wade 1+ three can replace it."
+  "Both slips are placed; nothing to tune tonight."
  ],
  "analysis": {
   "game": "2026-12-30",
-  "written": "2026-12-30T09:45:00-05:00",
-  "summary": "A guard-heavy slip for the second night of a back-to-back: three Maxey legs, three VJ legs and Simons threes, with LeBron's steals and pts + reb + ast as the swing legs. The main risk is rest: LeBron (42 today) and Embiid both played last night, and Brown is questionable.",
+  "written": "2026-12-30T21:20:00-05:00",
+  "summary": "Kevin's slips lean on Maxey, VJ and a returning Jaylen Brown, plus four bench legs on Wade and Barlow. The thin spots are Maxey 30+ (4 of his last 10), Brown 27+ in his first game back from hamstring management, and the Barlow legs, where we have only seven logged games.",
   "slips": {
-   "Props only": "Nine props built around Maxey and VJ, with LeBron as the risky pair.",
-   "With +4.5": "Adds the Sixers to win or lose by 4 or fewer; all 11 of their losses this season were by 9 or more, so this leg mostly asks them not to get blown out."
+   "Props only": "Ten props, three of them pts + reb + ast; placed with a profit boost on part of the bet.",
+   "With ML": "Same ten props plus a Sixers win as roughly 4-point underdogs."
   },
   "watch": [
    {
-    "kind": "Rest",
-    "title": "Second night of a back-to-back",
-    "text": "LeBron and Embiid both played in Sacramento last night, and Embiid usually sits these. If LeBron sits, both of his legs need a swap from the bench.",
+    "kind": "Overlap",
+    "title": "Three pts + reb + ast legs",
+    "text": "Maxey 30+, VJ 22+ and Brown 27+ all sit near the top of their ranges and tend to miss together in a slow game.",
     "legs": [
-     "LeBron 1+ steal",
-     "LeBron 25+ pts + reb + ast"
+     "Maxey 30+ pts + reb + ast",
+     "VJ 22+ pts + reb + ast",
+     "Brown 27+ pts + reb + ast"
     ],
     "level": "red"
    },
    {
     "kind": "Injury",
-    "title": "Brown is questionable",
-    "text": "He sat Tuesday with hamstring management. He's on the bench as LeBron's replacement if one plays and the other doesn't.",
+    "title": "Brown back from hamstring management",
+    "text": "He sat Tuesday. A minutes limit would hurt both of his legs.",
     "legs": [
-     "LeBron 25+ pts + reb + ast"
+     "Brown 27+ pts + reb + ast",
+     "Brown 1+ three"
+    ],
+    "level": "brass"
+   },
+   {
+    "kind": "Bench",
+    "title": "Wade and Barlow carry four legs",
+    "text": "With LeBron and Embiid off the slips, the bench bigs should get minutes, but Wade had 2 rebounds last night and Barlow's sample is small.",
+    "legs": [
+     "Wade 3+ rebounds",
+     "Wade 5+ points",
+     "Barlow 3+ rebounds",
+     "Barlow 5+ points"
     ],
     "level": "brass"
    },
    {
     "kind": "Matchup",
     "title": "Suns defense is middling",
-    "text": "Phoenix allows 113.5 points a game (19th) and is without Dillon Brooks, a tailwind for the Maxey and VJ legs.",
+    "text": "Phoenix allows 113.5 points a game (19th) and is without Dillon Brooks.",
     "legs": [
-     "Maxey 27+ pts + reb + ast",
-     "VJ 15+ pts + reb + ast",
-     "Maxey 2+ threes"
+     "Maxey 30+ pts + reb + ast",
+     "VJ 22+ pts + reb + ast"
     ],
     "level": "good"
-   },
-   {
-    "kind": "Form",
-    "title": "Maxey's threes are the thin leg",
-    "text": "He's hit 2+ threes in only 4 of his last 10, even with 3 last night.",
-    "legs": [
-     "Maxey 2+ threes"
-    ],
-    "level": "brass"
    }
   ],
   "legs": [
    {
     "player": "Tyrese Maxey",
     "stat": "pra",
+    "line": 30,
+    "why": "30+ in 19 of 32 games but only 4 of his last 10; 29 last night."
+   },
+   {
+    "player": "VJ Edgecombe",
+    "stat": "pra",
+    "line": 22,
+    "why": "22+ in 20 of 31 games and 6 of his last 10; 24 last night."
+   },
+   {
+    "player": "Jaylen Brown",
+    "stat": "pra",
     "line": 27,
-    "why": "27+ in 24 of 32 games and 6 of his last 10; 29 last night with 9 assists."
+    "why": "27+ in 12 of 21 games and 4 of his last 10; first game back after sitting Tuesday."
    },
    {
     "player": "Tyrese Maxey",
     "stat": "stl",
     "line": 1,
-    "why": "1+ steal in 20 of 30 games and 8 of his last 10, with 2 last night."
+    "why": "1+ steal in 20 of 30 games and 8 of his last 10."
    },
    {
-    "player": "Tyrese Maxey",
-    "stat": "tpm",
-    "line": 2,
-    "why": "2+ threes in 20 of 32 games but only 4 of his last 10."
-   },
-   {
-    "player": "VJ Edgecombe",
-    "stat": "pra",
-    "line": 15,
-    "why": "15+ in 28 of 31 games; 24 last night."
-   },
-   {
-    "player": "VJ Edgecombe",
+    "player": "Jaylen Brown",
     "stat": "tpm",
     "line": 1,
-    "why": "1+ three in 27 of 31 games and 8 of his last 10."
+    "why": "1+ three in 15 of 21 games but 5 of his last 10, and 0 in his last two games."
+   },
+   {
+    "player": "Dean Wade",
+    "stat": "reb",
+    "line": 3,
+    "why": "3+ rebounds in 10 of 14 logged games and 7 of his last 10; this leg missed with 2 last night."
+   },
+   {
+    "player": "Dominick Barlow",
+    "stat": "reb",
+    "line": 3,
+    "why": "3+ rebounds in 4 of 7 logged games; should start or play big minutes with Embiid off the slip."
+   },
+   {
+    "player": "Dominick Barlow",
+    "stat": "pts",
+    "line": 5,
+    "why": "5+ points in 4 of 7 logged games, and he scored a season-high 22 last night."
+   },
+   {
+    "player": "Dean Wade",
+    "stat": "pts",
+    "line": 5,
+    "why": "5+ points in 11 of 14 logged games and 8 of his last 10."
    },
    {
     "player": "VJ Edgecombe",
@@ -387,52 +423,10 @@
     "why": "1+ steal in 28 of 30 games and all of his last 10."
    },
    {
-    "player": "LeBron James",
-    "stat": "stl",
-    "line": 1,
-    "why": "1+ steal in 17 of 23 games, 3 last night; only if he plays the back end of the back-to-back."
-   },
-   {
-    "player": "LeBron James",
-    "stat": "pra",
-    "line": 25,
-    "why": "25+ in 21 of 25 games and 8 of his last 10; 37 in 23 minutes last night."
-   },
-   {
-    "player": "Anfernee Simons",
-    "stat": "tpm",
-    "line": 1,
-    "why": "1+ three in 24 of 31 games and 7 of his last 10."
-   },
-   {
     "player": "76ers",
-    "stat": "spread",
-    "line": 4.5,
-    "why": "The Sixers are 22-11 and every loss was by 9 or more; they're 4-4 in their last eight road games."
-   },
-   {
-    "player": "Jaylen Brown",
-    "stat": "pra",
-    "line": 22,
-    "why": "22+ in 16 of 21 games; questionable with hamstring management."
-   },
-   {
-    "player": "Joel Embiid",
-    "stat": "reb",
-    "line": 7,
-    "why": "7+ rebounds in 18 of 23 games and 9 of his last 10; likely rests on the back-to-back."
-   },
-   {
-    "player": "Dean Wade",
-    "stat": "tpm",
-    "line": 1,
-    "why": "1+ three in 12 of 14 logged games and 9 of his last 10."
-   },
-   {
-    "player": "VJ Edgecombe",
-    "stat": "reb",
-    "line": 4,
-    "why": "4+ rebounds in 26 of 31 games and 8 of his last 10."
+    "stat": "ml",
+    "line": 0,
+    "why": "The Sixers are 22-11 and 4-4 in their last eight road games; they're about 4-point underdogs."
    }
   ]
  }
