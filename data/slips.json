@@ -3754,6 +3754,179 @@
     }
    ],
    "note": "Won 128-85 at the Kings. Missed Caldwell-Pope 1+ three (0) and Wade 3+ rebounds (2)."
+  },
+  {
+   "date": "2026-12-30",
+   "opp": "PHX",
+   "home": false,
+   "final": "L 117-123",
+   "label": "props only",
+   "price": 976,
+   "boost": 12,
+   "boosted": 1093,
+   "legs": [
+    {
+     "player": "Tyrese Maxey",
+     "stat": "pra",
+     "line": 30,
+     "actual": 47,
+     "hit": true
+    },
+    {
+     "player": "VJ Edgecombe",
+     "stat": "pra",
+     "line": 22,
+     "actual": 14,
+     "hit": false
+    },
+    {
+     "player": "Jaylen Brown",
+     "stat": "pra",
+     "line": 27,
+     "actual": "43+",
+     "hit": true
+    },
+    {
+     "player": "Tyrese Maxey",
+     "stat": "stl",
+     "line": 1,
+     "actual": null,
+     "hit": null
+    },
+    {
+     "player": "Jaylen Brown",
+     "stat": "tpm",
+     "line": 1,
+     "actual": "1+",
+     "hit": true
+    },
+    {
+     "player": "Dean Wade",
+     "stat": "reb",
+     "line": 3,
+     "actual": "3+",
+     "hit": true
+    },
+    {
+     "player": "Dominick Barlow",
+     "stat": "reb",
+     "line": 3,
+     "actual": null,
+     "hit": null
+    },
+    {
+     "player": "Dominick Barlow",
+     "stat": "pts",
+     "line": 5,
+     "actual": null,
+     "hit": null
+    },
+    {
+     "player": "Dean Wade",
+     "stat": "pts",
+     "line": 5,
+     "actual": null,
+     "hit": null
+    },
+    {
+     "player": "VJ Edgecombe",
+     "stat": "stl",
+     "line": 1,
+     "actual": 1,
+     "hit": true
+    }
+   ],
+   "note": "Lost 117-123 at the Suns. Missed VJ 22+ pts + reb + ast (14). Maxey 1+ steal, Wade 5+ points and both Barlow legs are pending (no final box score yet)."
+  },
+  {
+   "date": "2026-12-30",
+   "opp": "PHX",
+   "home": false,
+   "final": "L 117-123",
+   "label": "with ml",
+   "price": 1603,
+   "boost": null,
+   "boosted": null,
+   "legs": [
+    {
+     "player": "Tyrese Maxey",
+     "stat": "pra",
+     "line": 30,
+     "actual": 47,
+     "hit": true
+    },
+    {
+     "player": "VJ Edgecombe",
+     "stat": "pra",
+     "line": 22,
+     "actual": 14,
+     "hit": false
+    },
+    {
+     "player": "Jaylen Brown",
+     "stat": "pra",
+     "line": 27,
+     "actual": "43+",
+     "hit": true
+    },
+    {
+     "player": "Tyrese Maxey",
+     "stat": "stl",
+     "line": 1,
+     "actual": null,
+     "hit": null
+    },
+    {
+     "player": "Jaylen Brown",
+     "stat": "tpm",
+     "line": 1,
+     "actual": "1+",
+     "hit": true
+    },
+    {
+     "player": "Dean Wade",
+     "stat": "reb",
+     "line": 3,
+     "actual": "3+",
+     "hit": true
+    },
+    {
+     "player": "Dominick Barlow",
+     "stat": "reb",
+     "line": 3,
+     "actual": null,
+     "hit": null
+    },
+    {
+     "player": "Dominick Barlow",
+     "stat": "pts",
+     "line": 5,
+     "actual": null,
+     "hit": null
+    },
+    {
+     "player": "Dean Wade",
+     "stat": "pts",
+     "line": 5,
+     "actual": null,
+     "hit": null
+    },
+    {
+     "player": "VJ Edgecombe",
+     "stat": "stl",
+     "line": 1,
+     "actual": 1,
+     "hit": true
+    },
+    {
+     "player": "76ers",
+     "stat": "ml",
+     "line": 0,
+     "actual": -6,
+     "hit": false
+    }
+   ],
+   "note": "Lost 117-123 at the Suns. Missed VJ 22+ pts + reb + ast (14) and the moneyline. Maxey 1+ steal, Wade 5+ points and both Barlow legs are pending (no final box score yet)."
   }
  ]
 }
