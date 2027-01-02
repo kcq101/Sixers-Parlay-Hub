@@ -2,26 +2,22 @@
  "note": "Claude does the research on a schedule. Kevin builds and locks the final slip in FanDuel.",
  "updates": [
   {
-   "when": "2027-01-01T12:40:00-05:00",
+   "when": "2027-01-04T12:40:00-05:00",
    "what": "Refresh the picks",
-   "detail": "Adds FanDuel prices, the injury report (Embiid, LeBron, VJ) and the line. Waiting on Kevin's OK: scheduled runs can't create this task themselves.",
-   "status": "failed",
-   "result": "Didn't run: the task was never created (needed Kevin's OK)."
+   "detail": "Adds FanDuel prices, the injury report (VJ, Caldwell-Pope) and the line, and settles the game-line leg. Waiting on Kevin's OK: scheduled runs can't create this task themselves.",
+   "status": "scheduled"
   },
   {
-   "when": "2027-01-01T19:20:00-05:00",
+   "when": "2027-01-04T18:20:00-05:00",
    "what": "Final check before tip",
    "detail": "Checks the final injury report and starting lineups 40 minutes before tip and swaps any leg whose player is out or limited. Waiting on Kevin's OK: scheduled runs can't create this task themselves.",
-   "status": "failed",
-   "result": "Didn't run: the task was never created. Kevin placed both slips at 7:50 PM."
+   "status": "scheduled"
   },
   {
-   "when": "2027-01-01T23:05:00-05:00",
+   "when": "2027-01-04T21:55:00-05:00",
    "what": "Grade the slip",
-   "detail": "Pulls the final box score, grades each leg, adds the game to the season logs, and drafts the next game. Waiting on Kevin's OK to schedule it.",
-   "status": "done",
-   "doneAt": "2027-01-02T09:35:00-05:00",
-   "result": "Graded by the daily watchdog (the grade task was never created): won 113-101, both slips missed on Wade, Simons and LeBron's steal."
+   "detail": "Pulls the final box score, grades each leg, adds the game to the season logs, and drafts the next game. Waiting on Kevin's OK: scheduled runs can't create this task themselves.",
+   "status": "scheduled"
   }
  ]
 }
