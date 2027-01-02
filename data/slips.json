@@ -3927,6 +3927,165 @@
     }
    ],
    "note": "Lost 117-123 at the Suns. Missed VJ 22+ pts + reb + ast (14) and the moneyline. Maxey 1+ steal, Wade 5+ points and both Barlow legs are pending (no final box score yet)."
+  },
+  {
+   "date": "2027-01-01",
+   "opp": "MIL",
+   "home": false,
+   "final": "W 113-101",
+   "label": "props only",
+   "price": 953,
+   "boost": null,
+   "boosted": null,
+   "legs": [
+    {
+     "player": "Tyrese Maxey",
+     "stat": "pra",
+     "line": 28,
+     "actual": 37,
+     "hit": true
+    },
+    {
+     "player": "Jaylen Brown",
+     "stat": "pra",
+     "line": 25,
+     "actual": 37,
+     "hit": true
+    },
+    {
+     "player": "LeBron James",
+     "stat": "pra",
+     "line": 26,
+     "actual": 39,
+     "hit": true
+    },
+    {
+     "player": "Joel Embiid",
+     "stat": "pra",
+     "line": 29,
+     "actual": 35,
+     "hit": true
+    },
+    {
+     "player": "Dean Wade",
+     "stat": "pra",
+     "line": 8,
+     "actual": 4,
+     "hit": false
+    },
+    {
+     "player": "Anfernee Simons",
+     "stat": "pra",
+     "line": 11,
+     "actual": 2,
+     "hit": false
+    },
+    {
+     "player": "Tyrese Maxey",
+     "stat": "stl",
+     "line": 1,
+     "actual": 2,
+     "hit": true
+    },
+    {
+     "player": "LeBron James",
+     "stat": "stl",
+     "line": 1,
+     "actual": 0,
+     "hit": false
+    },
+    {
+     "player": "Tyrese Maxey",
+     "stat": "tpm",
+     "line": 2,
+     "actual": 3,
+     "hit": true
+    }
+   ],
+   "note": "Won 113-101 at the Bucks. Missed Wade 8+ pts + reb + ast (4), Simons 11+ pts + reb + ast (2) and LeBron 1+ steal (0)."
+  },
+  {
+   "date": "2027-01-01",
+   "opp": "MIL",
+   "home": false,
+   "final": "W 113-101",
+   "label": "with -6.5",
+   "price": 1350,
+   "boost": null,
+   "boosted": null,
+   "legs": [
+    {
+     "player": "Tyrese Maxey",
+     "stat": "pra",
+     "line": 28,
+     "actual": 37,
+     "hit": true
+    },
+    {
+     "player": "Jaylen Brown",
+     "stat": "pra",
+     "line": 25,
+     "actual": 37,
+     "hit": true
+    },
+    {
+     "player": "LeBron James",
+     "stat": "pra",
+     "line": 26,
+     "actual": 39,
+     "hit": true
+    },
+    {
+     "player": "Joel Embiid",
+     "stat": "pra",
+     "line": 29,
+     "actual": 35,
+     "hit": true
+    },
+    {
+     "player": "Dean Wade",
+     "stat": "pra",
+     "line": 8,
+     "actual": 4,
+     "hit": false
+    },
+    {
+     "player": "Anfernee Simons",
+     "stat": "pra",
+     "line": 11,
+     "actual": 2,
+     "hit": false
+    },
+    {
+     "player": "Tyrese Maxey",
+     "stat": "stl",
+     "line": 1,
+     "actual": 2,
+     "hit": true
+    },
+    {
+     "player": "LeBron James",
+     "stat": "stl",
+     "line": 1,
+     "actual": 0,
+     "hit": false
+    },
+    {
+     "player": "Tyrese Maxey",
+     "stat": "tpm",
+     "line": 2,
+     "actual": 3,
+     "hit": true
+    },
+    {
+     "player": "76ers",
+     "stat": "spread",
+     "line": -6.5,
+     "actual": 12,
+     "hit": true
+    }
+   ],
+   "note": "Won 113-101 at the Bucks. Missed Wade 8+ pts + reb + ast (4), Simons 11+ pts + reb + ast (2) and LeBron 1+ steal (0). The -6.5 spread hit (won by 12)."
   }
  ]
 }

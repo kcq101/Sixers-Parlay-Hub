@@ -19,7 +19,9 @@
    "when": "2027-01-01T23:05:00-05:00",
    "what": "Grade the slip",
    "detail": "Pulls the final box score, grades each leg, adds the game to the season logs, and drafts the next game. Waiting on Kevin's OK to schedule it.",
-   "status": "scheduled"
+   "status": "done",
+   "doneAt": "2027-01-02T09:35:00-05:00",
+   "result": "Graded by the daily watchdog (the grade task was never created): won 113-101, both slips missed on Wade, Simons and LeBron's steal."
   }
  ]
 }
